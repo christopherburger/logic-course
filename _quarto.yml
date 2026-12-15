@@ -16,7 +16,7 @@ website:
           
       - section: "Lectures"
         contents:
-          - lectures/M01_Claims_Reasons_and_Conclusions.qmd
+          - M01_Claims_Reasons_and_Conclusions.qmd
 
 format:
   html:
