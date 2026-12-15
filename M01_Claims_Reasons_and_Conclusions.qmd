@@ -1,0 +1,620 @@
+---
+title: "Claims, reasons, and conclusions"
+subtitle: "Module 01 · Reasoning and evidence"
+lang: en
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+---
+
+## 1.1 Should we open another section?
+
+At 9 a.m. on Monday, registration opens for an evening programming course. At noon, the department chair receives this email.
+
+> We should open a second evening section. All 40 seats in the first section filled in three hours.
+
+You have a minute before a meeting with the chair. What would you say?
+
+Write down your answer, even if it is only a sentence. Then write down the first question you would ask the person who sent the email. Save both answers. We will come back to them when we have more information.
+
+One student reading this email might say, “Of course we need another section. Look how fast the first one filled.” Another might ask, “What if exactly 40 people wanted the course?” A third might ask who is available to teach it.
+
+These students are attending to different parts of the problem. The first sees a reason to expect additional demand. The second has found a way the enrollment figures could be accurate even if another section would sit empty. The third wants to know whether the department can act on the proposal.
+
+All three have something useful to contribute. We can make much better use of their contributions once we know which question each one answers.
+
+::: core-box
+**Our central question is simple. What am I being asked to accept, and why?**
+:::
+
+### How to work through this chapter
+
+Keep a sheet of paper or a document open. For each exercise, try an answer before opening the hint. Write enough that you can compare your reasoning with the solution. If you get the same answer for a different reason, check whether your reason works too. These notes are for you.
+
+For the cases in this chapter, take the supplied records as accurate unless the exercise asks you to question them. This lets us focus on what follows from the records. Later we will examine how much confidence those records deserve.
+
+By the end of the chapter, you should be able to
+
+- state a writer’s main claim in your own words without changing its strength,
+- distinguish a reported observation, an inference and a recommendation,
+- identify the reasons offered for a conclusion wherever it appears,
+- distinguish an argument from a report or an explanation,
+- separate relevant evidence from background detail, and
+- identify a question the available information leaves open and show why it remains open.
+
+## 1.2 Statements and claims
+
+Imagine you are standing outside a classroom. Someone asks, “Is the room empty?” You open the door, look inside and say, “The room is empty.”
+
+Your reply makes a **statement**. It expresses something that can be true or false. The **claim** is what you are putting forward for someone to accept. In everyday use these terms often overlap. We will speak of identifying a statement in a passage and restating the claim it makes.
+
+A question asks for information. A command directs someone to act. Neither ordinarily makes a statement on its own. Still, a writer can use a question or a command to convey a point. If someone writes “Open another section” in a proposal, we can usually express the recommendation as “The department should open another section.”
+
+Be careful when making that translation. A genuine question about the possibility of opening a section does not commit the speaker to supporting it.
+
+### Worked example 1 · What did the speaker commit to?
+
+| Original wording | A faithful reading |
+|------------------------------------|------------------------------------|
+| “Can the library stay open later?” | The speaker asks whether a change is possible. |
+| “The library can stay open later.” | A change is possible. |
+| “The library should stay open later.” | The speaker favors a change. |
+| “The library will stay open later.” | The speaker says a change is going to occur. |
+
+::: note-box
+Try replacing *can* with *will* in a message from a supervisor. The difference could determine whether you show up for an extra shift. A one-word change can turn a statement about an available option into a prediction or commitment.
+:::
+
+### Worked example 2 · One sentence, two claims
+
+> The replacement part arrived on Tuesday and will fit our oldest machine.
+
+The delivery record could settle the first claim. Checking the second might require a part number or a test fit. If someone asks whether you have verified the sentence, “I checked the delivery record” leaves half the work undone.
+
+A useful way to find separate claims is to ask whether one part could be correct while the other is mistaken. Here the part could arrive on Tuesday and still be the wrong size.
+
+::: practice-box
+### Practice 1 · A tentative announcement
+
+> The dean is considering a Saturday orientation. No date has been selected.
+
+A classmate writes, “Saturday orientation has been approved, but we don’t know when it will happen.” Which part of the message goes beyond the announcement? Write a more faithful version.
+
+<details>
+
+<summary>Hint</summary>
+
+Could the dean issue the original announcement and decide tomorrow to keep orientation on Friday?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+“Has been approved” changes the status of the proposal. “When it will happen” also takes for granted that it will happen. A faithful message would be “Saturday is under consideration for orientation. No date has been selected.” The announcement leaves open whether Saturday will be chosen.
+
+</details>
+:::
+
+## 1.3 Observations and inferences
+
+An **observation** is something someone notices or records. A **reported observation** tells us what someone says they noticed or recorded. An **inference** is a step from information we have to a further claim. We also use the word informally for the conclusion reached by that step.
+
+Suppose a friend texts, “I counted twelve people outside the theater at 7 p.m.” You have observed the text on your phone. Your friend reports the count. If you conclude that the show is popular, you have gone beyond the count.
+
+::: note-box
+Moving beyond observation is a normal part of reasoning. We use what we see to work out what happened earlier, what might happen next and what we cannot see directly. The important question is how much support the observation provides.
+:::
+
+### Worked example 3 · A quiet room
+
+A librarian walks through a study room at noon, 2 p.m. and 4 p.m. Each time, the room is empty.
+
+| Claim | What supports it? |
+|------------------------------------|------------------------------------|
+| The librarian found the room empty at 2 p.m. | A reported observation. |
+| All three visits found the room empty. | A summary of the three observations. |
+| Nobody used the room that afternoon. | An inference extending the visits to the intervals between them. |
+| Students dislike the room. | A further inference about a possible reason for low use. |
+
+Suppose a group studied there from 12:15 to 1:45. Every entry in the librarian’s notes could still be accurate. The notes give us a reason to investigate room use, but they cannot settle whether the room was empty throughout the afternoon.
+
+::: practice-box
+### Practice 2 · A delivery notice
+
+A tracking page displays “Delivered, 2:14 p.m.” At 2:30 p.m. you look outside and see no package on your porch.
+
+Which of the following can you report from your own observations? Which would require an inference?
+
+1.  The tracking page displayed a delivery notice.
+2.  The driver left the package on your porch at 2:14.
+3.  No package was visible on the porch when you looked.
+4.  Someone removed the package between 2:14 and 2:30.
+
+<details>
+
+<summary>Hint</summary>
+
+Distinguish what you saw on a screen from the event the screen describes.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+You directly observed 1 and 3. Claim 2 requires trusting the notice and adding a location the notice does not specify. Claim 4 also assumes the package was on the porch in the first place. Delivery to a side door could account for everything you observed without anyone removing a package from the porch.
+
+</details>
+:::
+
+::: practice-box
+### Practice 3 · The first person in line
+
+At 8 a.m. you see one person waiting outside a ticket office. A friend says, “She must have been waiting for hours.”
+
+Give two possible arrival times that fit what you saw. What could you reasonably tell someone about the line?
+
+<details>
+
+<summary>Hint</summary>
+
+How much of the morning did you actually observe?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+She could have arrived at 5 a.m. or at 7:59 a.m. You can report that one person was waiting at 8 a.m. The observation alone gives no way to choose between those arrival times. The friend might turn out to be right. That would leave the original gap in the reasoning intact.
+
+</details>
+:::
+
+## 1.4 Premises and conclusions
+
+::: core-box
+In this course, an **argument** is an attempt to support a claim by offering one or more reasons for accepting it. A **premise** is a statement offered as a reason. The **conclusion** is the claim those reasons are intended to support.
+:::
+
+You can present an argument without disagreeing with anyone. You can also have quite a disagreement without either person giving a single reason.
+
+::: reference-box
+When reading a passage, try completing this sentence in your own words.
+
+> The writer wants me to accept \_\_\_\_\_ on the grounds that \_\_\_\_\_.
+
+Put the proposed conclusion in the first space. Put the reasons in the second. Read the result back to yourself. Does it capture what the writer was trying to do?
+:::
+
+### Worked example 4 · The conclusion moves
+
+> We should use Room B for the workshop. We expect 36 people, Room A seats 24 and Room B seats 40.
+
+Now read a different version.
+
+> We expect 36 people. Room A seats 24 and Room B seats 40. Therefore, we should use Room B for the workshop.
+
+The writer offers three premises to support the same recommendation in both versions. The word *therefore* helps in the second version. In the first, you have to work out which statement the others support.
+
+The numbers make a good case for Room B on seating grounds. They leave other concerns open. If the workshop requires equipment available only in Room A, we may need to reconsider the choice. We can accurately describe the writer’s argument before deciding whether we agree with it.
+
+### Worked example 5 · A claim can do two jobs
+
+> The last bus departs at 8:10. Rehearsal ends at 8:30. Anyone who stays until the end will miss the last bus. We should arrange a ride home for students who depend on it.
+
+The two times support the claim about missing the bus. That claim in turn supports the recommendation to arrange a ride. We call it an **intermediate conclusion**. It is a conclusion relative to the times and a premise relative to the recommendation.
+
+The **main conclusion** is the point the whole passage is working toward. If you summarize this passage as “Rehearsal ends too late,” you have quietly changed the proposal. The writer might be perfectly happy with the rehearsal schedule.
+
+::: practice-box
+### Practice 4 · Reorder the memo
+
+> Move the review session to Thursday. The instructor will be away on Wednesday. Thursday is the only other day this week when the instructor and every registered student are available.
+
+Write the proposal as a statement. Then rewrite the memo with the proposal last. Which premises did you preserve?
+
+<details>
+
+<summary>Hint</summary>
+
+Try beginning the last sentence with “For these reasons.”
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+“The instructor will be away on Wednesday. Thursday is the only other day this week when the instructor and every registered student are available. For these reasons, we should move the review session to Thursday.” Both scheduling claims remain. Replacing *should move* with *has been moved* would turn a proposal into an announcement.
+
+</details>
+:::
+
+::: practice-box
+### Practice 5 · A short chain
+
+> The printer produces 20 pages per minute at its fastest setting. We need 600 pages in 15 minutes. This printer cannot finish the job in time, so we should ask the copy center for help.
+
+Identify the main conclusion and the intermediate conclusion. Does the passage establish that the copy center can meet the deadline?
+
+<details>
+
+<summary>Hint</summary>
+
+At maximum speed, the printer could produce 300 pages in 15 minutes. Which claim does that support first?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The speed and deadline establish that this printer cannot finish in time. That intermediate conclusion gives a reason to ask the copy center for help. The recommendation to ask is the main conclusion. We have no information about the center’s speed or availability. Asking may be worthwhile precisely because we do not yet know the answer.
+
+</details>
+:::
+
+## 1.5 Arguments, reports and explanations
+
+Suppose you walk into a meeting and hear, “The afternoon section was canceled because the instructor is away.” What is the speaker doing?
+
+That depends on the conversation you missed. Perhaps everyone received a cancellation notice and wants to know why the course was canceled. Perhaps someone doubts that it was canceled at all. The same words can play different roles in those conversations.
+
+A **report** tells us what happened or what someone recorded. An **explanation** offers an account of why or how something happened. An argument offers reasons to accept a claim that is at issue. The easiest way to tell them apart is to reconstruct the question the speaker is answering.
+
+### Worked example 6 · Three calls to the registrar
+
+| Caller’s question | Registrar’s reply | Main purpose |
+|------------------------|------------------------|------------------------|
+| How many seats are taken? | “All 40 seats are taken.” | Report the enrollment. |
+| Are you sure the course is full? | “Yes. The roster shows 40 enrolled and the section has a 40-seat limit.” | Give reasons to accept that it is full. |
+| We know it filled. Why did it fill so quickly? | “The afternoon section was canceled, and many of its students transferred into the evening section.” | Explain the rapid enrollment. |
+
+We can ask whether the proposed explanation is accurate. We might request the transfer records. Once the registrar cites those records to persuade us that the explanation is correct, the registrar is giving an argument in support of an explanation.
+
+::: note-box
+This is why circling every occurrence of *because* will only get you so far. Look for what the speaker treats as settled and what you are being asked to accept.
+:::
+
+::: practice-box
+### Practice 6 · Same words, different work
+
+A technician says, “The lights went out because the timer reached midnight.”
+
+In the first conversation, everyone saw the lights go out and someone asks why. In the second, a colleague asks why the technician believes the lights went out at all. The technician knows the timer reliably switches them off at midnight.
+
+What role does the timer play in each reply?
+
+<details>
+
+<summary>Hint</summary>
+
+In which conversation do the participants already agree that the lights went out?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+In the first conversation the technician offers a cause of an accepted event. In the second, the timer reaching midnight and its reliable operation are reasons to believe the event occurred. The technician can offer that argument even without having seen the lights go out.
+
+</details>
+:::
+
+::: practice-box
+### Practice 7 · Two purposes in one note
+
+> Yesterday’s delivery arrived late because a bridge was closed. The bridge will remain closed through Friday, so we should use the northern route tomorrow.
+
+Assume everyone already knows that the delivery arrived late. Which part offers an explanation? Which part makes an argument? What would you check before following the advice?
+
+<details>
+
+<summary>Hint</summary>
+
+Separate the question about yesterday from the question about tomorrow.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The closure explains the accepted delay. The continuing closure gives a reason to use the northern route tomorrow. Before acting, you might check that the northern route avoids the closed bridge and can accommodate the delivery vehicle. Explaining yesterday’s problem does not establish that the proposed solution will work.
+
+</details>
+:::
+
+## 1.6 Descriptions and recommendations
+
+A **descriptive claim** says how things are, were or will be. A **recommendation** says what someone should do. A prediction about what someone will do is descriptive even if the predicted action has yet to occur.
+
+Consider “The town will close the pool in September” and “The town should close the pool in September.” You could believe the first and oppose the second. You could also favor closing the pool while expecting the town to keep it open.
+
+::: core-box
+To understand how a writer gets from a description to a recommendation, look for a goal, a preference or a rule. Sometimes it is stated. Often you have to infer it. If you supply a goal yourself, label it as your interpretation.
+:::
+
+### Worked example 7 · Two routes to the same place
+
+| Route      | Travel time | Toll |
+|------------|------------:|-----:|
+| River Road |  25 minutes |  \$4 |
+| Hill Road  |  35 minutes |  \$0 |
+
+A passenger says, “Take River Road. It saves ten minutes.” Another says, “Take Hill Road. We can save four dollars.”
+
+They agree about every entry in the table. Their recommendations emphasize different benefits. If the driver has to arrive within 30 minutes and the times are dependable, only River Road meets the deadline. If the driver has 45 minutes and wants the lowest toll, Hill Road meets that objective.
+
+In each version, you can explain the recommendation by identifying both a fact about the route and a goal. Merely repeating the travel times more emphatically would do little to resolve the original disagreement.
+
+::: practice-box
+### Practice 8 · A purchase request
+
+> Model A costs \$60 less than Model B. The office will probably buy Model A. We should buy Model B because it is the only one that fits the existing cabinet.
+
+Identify the price comparison, prediction, recommendation and reason offered for the recommendation. What question would tell you whether the reason matters?
+
+<details>
+
+<summary>Hint</summary>
+
+The writer might be disappointed by what they expect the office to do.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The price comparison favors A on purchase price. The writer predicts a purchase of A while recommending B. The reason offered for B is that only B fits the existing cabinet. Ask whether the office needs to use that cabinet. If it is being removed next week, the reason loses much of its force.
+
+</details>
+:::
+
+## 1.7 Relevant information and background detail
+
+A piece of information is **relevant** to a claim if it bears on whether we should accept that claim. It may strengthen the case or weaken it. A true, memorable fact can have little bearing on the question in front of us.
+
+Try changing the detail while holding the rest of the case fixed. Would that change how strongly the evidence supports the claim? If you think it would, describe the connection. If the connection requires extra facts, say what they are.
+
+### Worked example 8 · The traveling exhibit
+
+A museum is deciding whether a crate will fit through a doorway. The crate is 90 cm wide in its required upright orientation. The clear doorway is 95 cm wide. A celebrated artist painted the crate bright orange for the exhibition.
+
+For the question of width, the two measurements matter. The artist’s reputation and the color add interest. Repainting the crate blue would leave the width comparison unchanged.
+
+Now suppose the new question is how to identify this crate among twenty plain wooden crates. The bright orange paint becomes useful. And if the original question was whether the crate can pass through the doorway, we would also want to check height and the space available to maneuver.
+
+::: note-box
+The wording of the question determines which details earn a place in the answer.
+:::
+
+::: practice-box
+### Practice 9 · Edit the memo
+
+> We should move Friday’s seminar to Room 12. Last year our seminar won a national award. Room 12 has working caption displays. The displays in our current room are broken. Friday’s speaker requires live captions.
+
+Cross out one sentence without weakening the stated case for moving. Identify a new fact that would weaken the case.
+
+<details>
+
+<summary>Hint</summary>
+
+Which details connect the speaker’s requirement to the choice of room?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Remove the award. The need for captions and the condition of the displays remain unchanged. A confirmed repair in the current room before Friday would weaken the reason to move. An award is background here. A repair bears directly on the choice, even though it counts against the proposal.
+
+</details>
+:::
+
+## 1.8 When is there insufficient information?
+
+Suppose someone asks whether a particular claim is true. You can often make progress by classifying the claim in light of the available facts.
+
+::: core-box
+| Judgment | What you can show |
+|------------------------------------|------------------------------------|
+| Established | Given the stated facts, the claim must be true. |
+| Contradicted | Given the stated facts, the claim must be false. |
+| Insufficient information | The stated facts allow the claim to be true and also allow it to be false. |
+:::
+
+These judgments concern what the facts **settle**. Sometimes the facts favor one answer considerably without settling it. If a question asks which answer is better supported, you must consider the relative support. If it asks what must be true, even a very plausible alternative can fall short.
+
+### Worked example 9 · An incomplete vote
+
+A club has 50 members. Each may vote once. At noon, 24 members have voted in favor of a proposal and 10 have voted against it. The 16 remaining members may vote before the deadline. Votes already cast cannot change. Approval requires at least 26 votes in favor.
+
+- **Established.** More members have voted in favor than against so far. We can compare 24 with 10 directly.
+- **Contradicted.** The proposal has already received the 26 votes required. It has received 24.
+- **Insufficient information.** The proposal will pass. If two more members vote in favor, it passes. If all 16 vote against it, it fails.
+
+::: core-box
+The last answer gives us a practical way to demonstrate insufficiency. **Describe two possible situations that preserve every supplied fact and give different answers to the question.** You do not have to believe they are equally likely.
+:::
+
+### Worked example 10 · Two more votes
+
+At 12:05 two more members vote in favor. Fourteen votes remain outstanding. Has the proposal secured approval under the stated rule?
+
+Yes. It now has 26 favorable votes. Even if every remaining vote goes against it, the requirement has been met. We still cannot report the final vote count.
+
+::: note-box
+Notice how little information we needed to change one answer. Waiting for the final tally would tell us more, but the outcome is already settled.
+:::
+
+::: practice-box
+### Practice 10 · A reservation list
+
+A van has 12 passenger seats. Ten people have confirmed that they will ride. Four others will answer later. Each person needs one seat, confirmed riders will travel, and nobody else can join.
+
+Classify each statement as established, contradicted or unresolved. For an unresolved claim, describe two possible outcomes.
+
+1.  At least ten seats will be needed.
+2.  A single van will have enough seats.
+3.  A single van can carry all fourteen people at once.
+4.  At most fourteen seats will be needed.
+
+<details>
+
+<summary>Hint</summary>
+
+Try having all four undecided riders decline. Then have all four accept.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Claims 1 and 4 are established by the minimum and maximum possible attendance. Claim 2 is unresolved. Ten riders fit and fourteen do not. Claim 3 is contradicted by the 12-seat capacity. You can settle claim 2 early if three more people confirm, since thirteen riders already exceed capacity. Two declines would also settle it, this time in favor of one van.
+
+</details>
+:::
+
+::: practice-box
+### Practice 11 · Criticizing an argument
+
+> “The café must be closed. Nobody answered when I called.”
+
+Your friend replies, “They might have been busy, so the café must be open.”
+
+Evaluate both conclusions. What did the friend actually accomplish?
+
+<details>
+
+<summary>Hint</summary>
+
+Can an unanswered call occur when the café is closed? Can it occur when the café is open?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Both situations can produce an unanswered call. The friend has supplied a possible alternative to closure. That is enough to challenge the word *must* in the first conclusion. To establish that the café is open, the friend would need further evidence, such as seeing staff serving customers there now. Finding a weakness in one argument does not establish the opposite conclusion.
+
+</details>
+:::
+
+## 1.9 Integrated practice
+
+For each case, write a short response before opening the solution. Aim for three or four sentences that someone could use to understand the issue without rereading the entire case.
+
+::: practice-box
+### Case A · Back to the evening course
+
+Retrieve the answer you wrote at the beginning of the chapter. Here is the original email again.
+
+> We should open a second evening section. All 40 seats in the first section filled in three hours.
+
+The registrar now adds the following information.
+
+> At 1 p.m., 18 additional students were on the waiting list. Each is a different student, and none holds a seat in the evening course. The afternoon section was canceled last week. Several students told us they switched to the evening course because of the cancellation. The department started teaching programming in 1986.
+
+1.  Identify the original conclusion and premise.
+2.  What can you now say about interest beyond the first 40 seats? Can you promise that 18 students will enroll in another section?
+3.  Which detail helps explain why enrollment moved quickly? Which detail could you remove without weakening the case for another section?
+4.  Write a reply to the chair. Identify one question about demand and one about the department’s ability to offer the course.
+
+<details>
+
+<summary>Hint</summary>
+
+Distinguish a place on a waiting list for the existing course from a commitment to attend a new section at a particular time.
+
+</details>
+
+<details>
+
+<summary>Solution and sample reply</summary>
+
+The original email recommends a second evening section on the strength of the rapid enrollment. We now know that at least 18 people beyond the enrolled group expressed interest by joining the waiting list. The possibility that exactly 40 people expressed interest no longer fits the record. The proposed section might meet on a different evening, and some students may have made other arrangements.
+
+The cancellation and reported transfers help explain the speed of enrollment. They do not tell us how many of the 40 switched or whether the same pattern will recur next term. The year the department began teaching programming has no evident bearing on the current proposal.
+
+> All 40 seats filled in three hours, and 18 additional students joined the waiting list. I recommend checking a second section’s feasibility now. How many of those students can attend the proposed time, and do we have an instructor available then?
+
+Other recommendations are possible. Compare your opening answer with your reply now. If your recommendation stayed the same, check whether your reasons became stronger or more precise.
+
+</details>
+:::
+
+::: practice-box
+### Case B · The refund desk
+
+A store supervisor writes the following note.
+
+> We should keep the second refund desk open every Saturday. Last Saturday, all 32 customers who requested a refund before noon were served before noon. We opened a second desk that morning. The extra desk must have prevented a backlog. Our store has been in the same family for three generations.
+
+A colleague objects that a single desk might have served everyone. The supervisor asks whether the colleague has proved that the extra desk was unnecessary.
+
+Write your assessment. Identify the main recommendation, the intermediate claim and the observations. Answer the supervisor’s question. Then consider a new record showing that during the same morning one desk alone could have completed at most 24 refunds. Assume every request required one completed refund and only the desks could process them. Which conclusion changes?
+
+<details>
+
+<summary>Hint</summary>
+
+Separate what was needed to finish last Saturday’s work by noon from what will be needed every Saturday.
+
+</details>
+
+<details>
+
+<summary>Solution and sample reply</summary>
+
+The supervisor recommends keeping the second desk open every Saturday. The supervisor uses the opening of the second desk and the completion of all 32 requests by noon to support the intermediate claim that the second desk prevented unfinished work at noon. The family history adds nothing to that comparison.
+
+Initially, one desk might have been capable of serving 32 customers or it might have fallen short. The colleague raised a possibility. The new capacity record rules it out. At least eight refunds would have remained unfinished at noon with one desk alone.
+
+> We needed more than one desk to complete all 32 refunds by noon last Saturday. The capacity record settles that question. I would check the volume on other Saturdays and the cost of staffing the desk before committing to every Saturday.
+
+We still cannot tell whether anyone waited in line during the morning. Finishing by noon and avoiding a line at every moment are different claims.
+
+</details>
+:::
+
+## 1.10 Summary and mastery checklist
+
+::: reference-box
+When you read an unfamiliar argument, start by giving the writer a fair hearing. State the point as precisely as you can. Then identify the reasons the writer actually offered. If you find yourself adding a helpful assumption, make clear that you supplied it.
+:::
+
+Before moving on, check that you can do each of the following without opening a solution.
+
+- Restate a claim while preserving words such as *can*, *will*, *should* and *must*.
+- Separate an observation from a conclusion drawn from it.
+- Locate the main conclusion even when it appears first.
+- Explain how a statement can serve as both a conclusion and a premise.
+- Tell whether a speaker is reporting an event, explaining it or arguing that it occurred.
+- Identify which details matter to a particular question and explain why.
+- Show that information is insufficient by giving two compatible accounts with different outcomes.
+- Recognize when incomplete information already settles the question.
+
+**Before Blackboard practice**, try one last check. In the opening case, suppose the department’s only rule for *starting a staffing review* is that at least 15 additional students join the waiting list. Has the requirement been met? Has another section been approved?
+
+<details>
+
+<summary>Check your answer</summary>
+
+The 18 students meet the requirement for starting a review. We have no decision on approval. If you answered the two questions differently, you noticed exactly what the rule authorizes.
+
+</details>
+
+Complete the Module 01 practice assignment in Blackboard. You may repeat it as often as you like. When you miss a question, read the feedback, then identify the smallest change to the facts that would make your original answer defensible.
+
+In the next chapter, we will look more closely at how much can change when a writer replaces a single word. “All evening seats were filled” and “all interested students found evening seats” sound much alike. The 18 people on the waiting list have a good reason to care about the difference.

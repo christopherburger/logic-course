@@ -1,33 +1,35 @@
----
 title: "Content Conventions"
----
 
-These labels indicate how to use the material in the course notes. They distinguish what you should study independently, what you may consult as a reference, and where you can explore or practice further.
+The labels in these notes tell you what to do as you read. The learning objectives and the checklist in each module describe what you should be able to do on your own. You will also find important ideas in the ordinary text and worked examples.
 
-The labels are a guide, not a substitute for the course learning objectives or instructions for a particular assessment.
-
-## Learning expectations
+Learning expectations
 
 ::: core-box
-The central concepts, definitions, and methods of the course. You should be able to **explain and apply** this material independently, including the reasoning behind a result rather than just its final form. Unless an assessment specifies otherwise, prepare to work with these ideas without consulting the notes.
+You should be able to explain and apply these ideas independently, even when the example is unfamiliar. For instance, if you conclude that the information is insufficient, be prepared to show how the same facts could lead to two different answers to the question.
 :::
 
 ::: reference-box
-Supporting tools, formulas, syntax, and concepts that you should **recognize, interpret, and know when to use**. You are not generally expected to recall every detail from memory, but you should be able to find and use the relevant reference when needed.
+These are aids you can consult while studying, such as a checklist for reading an argument. Practice using the questions on the checklist until you can examine a new argument on your own. You do not need to reproduce the wording of a study aid from memory.
 :::
 
-## Context and additional depth
+Follow the instructions for each assessment to determine which resources you may use.
+
+Context and additional depth
 
 ::: note-box
-Short explanations of assumptions, terminology, exceptions, or common sources of confusion. A note may clarify core material, so **do not assume that a note is optional** simply because it appears in a separate box.
+Read these short clarifications as you encounter them. A note may point out an assumption, explain a term, or draw attention to a distinction that affects your answer. A note can clarify a required idea.
 :::
 
 ::: extended-box
-Optional connections, deeper explanations, and applications beyond the course's required scope. These sections are **not assessed directly**, but they may help you build intuition or explore a subject in greater depth.
+These optional passages explore a connection or take an idea further. You will not be assessed directly on the additional material. You can return to it after you have worked through the required examples and practice.
 :::
 
-## Applying what you learn
+Applying what you learn
+
+In a worked example, follow the reasoning one step at a time. Pause before the conclusion and try to predict what comes next. If your answer differs, find the first point where your reasoning and the author’s diverge.
 
 ::: practice-box
-Questions and small tasks that let you check your understanding and apply the ideas from nearby sections. Some ask for calculations; others ask you to explain a choice, interpret a result, or examine an assumption.
+Try the problem before opening a hint or solution. Write a brief answer and give your reason. If you get stuck, open the hint and try again. When you check the solution, compare the reasons as well as the conclusions. For questions that allow more than one defensible answer, check whether your answer respects all the facts and makes any additional assumptions clear.
 :::
+
+The exercises in the notes are for your own use. You do not need to submit your written responses. Complete the independent practice in Blackboard, where you can review feedback and try again as often as you like.
