@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.20">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Assumptions and argument repair – COURSE</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-17888a1159294d3eb470f19f6f52f5a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-7f2fd26b669c19c010417720255ddf26.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./M01_Claims_Reasons_and_Conclusions.html">Lectures</a></li><li class="breadcrumb-item"><a href="./M04_Assumptions_and_Argument_Repair.html">Assumptions and argument repair</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">COURSE</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Course Info</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Course Template</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./conventions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Content Conventions</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Lectures</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M01_Claims_Reasons_and_Conclusions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Claims, reasons, and conclusions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M02_Meaning_Precision_and_Scope.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Meaning, precision, and scope</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M03_Conditions_Validity_and_Counterexamples.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Conditions, validity, and counterexamples</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M04_Assumptions_and_Argument_Repair.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Assumptions and argument repair</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M05_Sources_Credibility_and_Corroboration.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Sources, credibility, and corroboration</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#what-makes-a-proposal-competitive" id="toc-what-makes-a-proposal-competitive" class="nav-link active" data-scroll-target="#what-makes-a-proposal-competitive">4.1 What makes a proposal competitive?</a></li>
+  <li><a href="#explicit-and-implicit-premises" id="toc-explicit-and-implicit-premises" class="nav-link" data-scroll-target="#explicit-and-implicit-premises">4.2 Explicit and implicit premises</a></li>
+  <li><a href="#identifying-unstated-assumptions" id="toc-identifying-unstated-assumptions" class="nav-link" data-scroll-target="#identifying-unstated-assumptions">4.3 Identifying unstated assumptions</a></li>
+  <li><a href="#necessary-assumptions-and-the-denial-test" id="toc-necessary-assumptions-and-the-denial-test" class="nav-link" data-scroll-target="#necessary-assumptions-and-the-denial-test">4.4 Necessary assumptions and the denial test</a></li>
+  <li><a href="#deductive-and-inductive-reasoning" id="toc-deductive-and-inductive-reasoning" class="nav-link" data-scroll-target="#deductive-and-inductive-reasoning">4.5 Deductive and inductive reasoning</a></li>
+  <li><a href="#degrees-of-evidentiary-support" id="toc-degrees-of-evidentiary-support" class="nav-link" data-scroll-target="#degrees-of-evidentiary-support">4.6 Degrees of evidentiary support</a></li>
+  <li><a href="#strengthening-and-weakening-arguments" id="toc-strengthening-and-weakening-arguments" class="nav-link" data-scroll-target="#strengthening-and-weakening-arguments">4.7 Strengthening and weakening arguments</a></li>
+  <li><a href="#circular-reasoning-and-false-dilemmas" id="toc-circular-reasoning-and-false-dilemmas" class="nav-link" data-scroll-target="#circular-reasoning-and-false-dilemmas">4.8 Circular reasoning and false dilemmas</a></li>
+  <li><a href="#repairing-arguments-and-qualifying-conclusions" id="toc-repairing-arguments-and-qualifying-conclusions" class="nav-link" data-scroll-target="#repairing-arguments-and-qualifying-conclusions">4.9 Repairing arguments and qualifying conclusions</a></li>
+  <li><a href="#integrated-practice" id="toc-integrated-practice" class="nav-link" data-scroll-target="#integrated-practice">4.10 Integrated practice</a></li>
+  <li><a href="#summary-and-mastery-checklist" id="toc-summary-and-mastery-checklist" class="nav-link" data-scroll-target="#summary-and-mastery-checklist">4.11 Summary and mastery checklist</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./M01_Claims_Reasons_and_Conclusions.html">Lectures</a></li><li class="breadcrumb-item"><a href="./M04_Assumptions_and_Argument_Repair.html">Assumptions and argument repair</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Assumptions and argument repair</h1>
+<p class="subtitle lead">Module 04 · Reasoning and evidence</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="what-makes-a-proposal-competitive" class="level2">
+<h2 class="anchored" data-anchor-id="what-makes-a-proposal-competitive">4.1 What makes a proposal competitive?</h2>
+<p>The results of a student project competition are sitting in the director’s inbox. You and a teammate are waiting for the announcement. Your teammate has a reason to feel confident.</p>
+<blockquote class="blockquote">
+<p>Every winning proposal in this round included a budget. Our proposal included a budget. Therefore, we should expect to win.</p>
+</blockquote>
+<p>You saw this argument at the end of Module 03. This time you have a little more information. There were 200 proposals and exactly one winner. The director confirms that only four proposals included a budget. Yours was one of the four.</p>
+<p>Write a brief reply to your teammate. In particular, decide which of these sentences you are willing to say.</p>
+<ol type="1">
+<li>We can rule out 196 proposals.</li>
+<li>Our proposal has a one-in-four chance of winning.</li>
+<li>Our proposal is more likely to win than any of the other three.</li>
+<li>We still need to know something about how the winner was selected.</li>
+</ol>
+<p>The first statement follows. A proposal without a budget cannot be the winner under the facts we have been given. We have gone from a list of 200 names to a list of four. That seems like useful progress.</p>
+<p>What about the second statement? Imagine that the director used a fair drawing among the four budgeted proposals. Each would have had the same chance. Now imagine that a panel ranked the four on originality and selected the highest-ranked proposal. If you learned that three of the teams had proposed nearly identical projects and the fourth had developed an entirely new idea, you might want to know which of those teams was yours.</p>
+<p>The count alone gives us no reason to favor our proposal over the other three. It also leaves the selection procedure open. You might choose to give the four proposals equal chances while you know nothing else about them. If you do, say what you are assuming.</p>
+<p>There is a temptation here, especially after the last chapter, to write “invalid” and move on. That would answer a question about whether we <strong>must</strong> have won. Your teammate used the word <em>expect</em>. How much confidence do the reasons actually warrant?</p>
+<div class="core-box">
+<p><strong>What connects the evidence to the conclusion, and how strong is that connection?</strong></p>
+<p>A useful assessment tells the writer what the reasons establish, what they make more plausible, and what additional information would justify going further.</p>
+</div>
+<section id="how-to-work-through-this-chapter" class="level3">
+<h3 class="anchored" data-anchor-id="how-to-work-through-this-chapter">How to work through this chapter</h3>
+<p>For each argument, leave room on your page for three entries.</p>
+<ul>
+<li><strong>As written.</strong> What reasons and conclusion did the writer supply?</li>
+<li><strong>My reconstruction.</strong> What would I have to add to make sense of the reasoning?</li>
+<li><strong>My revision.</strong> What can I responsibly say with the information available?</li>
+</ul>
+<p>Keep the second entry separate from the first. An assumption that occurs to you while reading can easily find its way into your account of what the writer actually said.</p>
+<p>By the end of this chapter, you should be able to</p>
+<ul>
+<li>distinguish an explicit premise from an assumption you have supplied,</li>
+<li>test whether an argument depends on a particular assumption,</li>
+<li>distinguish a guarantee from support for a prediction,</li>
+<li>identify information that strengthens, weakens or leaves an argument substantially unchanged,</li>
+<li>explain what goes wrong when a reason repeats the conclusion or a choice leaves out a relevant option, and</li>
+<li>repair an argument while preserving as much of its original point as the evidence permits.</li>
+</ul>
+</section>
+</section>
+<section id="explicit-and-implicit-premises" class="level2">
+<h2 class="anchored" data-anchor-id="explicit-and-implicit-premises">4.2 Explicit and implicit premises</h2>
+<p>A classmate sends a message from the hallway.</p>
+<blockquote class="blockquote">
+<p>The seminar has already started. I can hear the introduction.</p>
+</blockquote>
+<p>The second sentence gives a reason for the first. Imagine asking, “How does hearing the introduction tell you that the seminar has started?” Your classmate might reply, “They introduce the speaker as soon as the seminar begins.”</p>
+<p>The observation was an <strong>explicit premise</strong>. It appeared in the message. The connection between the introduction and the start of the seminar was left for you to supply. A premise that plays this role is often called an <strong>implicit premise</strong> or an <strong>unstated assumption</strong>.</p>
+<p>Leaving something unsaid is common. If two people have attended the same seminar for a year, neither may see much point in describing the usual order of events. A first-time visitor may need exactly that information.</p>
+<section id="worked-example-1-the-last-train" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-1-the-last-train">Worked example 1 · The last train</h3>
+<blockquote class="blockquote">
+<p>We have missed the last train. It is already 10:15.</p>
+</blockquote>
+<p>Suppose you have just arrived at the station with the speaker. The clock reads 10:15 p.m. What might the speaker know that you do not?</p>
+<p>A natural first guess is that the last train on your route is scheduled to depart at 10 p.m. Put that premise into the argument.</p>
+<ol type="1">
+<li>The last train on our route is scheduled to depart at 10 p.m.</li>
+<li>It is now 10:15 p.m.</li>
+<li>Therefore, we have missed the last train.</li>
+</ol>
+<p>The reasoning is easier to follow. Yet a delayed train could still be at the platform. The schedule and the clock support concern about missing it. If you want to settle whether you can board, an employee’s confirmation that the last train has already left would be more useful.</p>
+<p>Notice the difference between two things you might say to your companion.</p>
+<blockquote class="blockquote">
+<p>“I think you’re using the 10 p.m. schedule. Is that right?”</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>“You said the train left at 10.”</p>
+</blockquote>
+<p>The first invites a correction. The second attributes an observation to someone who never reported it.</p>
+<div class="note-box">
+<p>An <strong>assumption</strong> is something the reasoning takes for granted. The word tells us about the role of a claim. Whether the claim is true, well supported or worth checking is a further question.</p>
+</div>
+</section>
+<section id="practice-1-a-room-reservation" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-1-a-room-reservation">Practice 1 · A room reservation</h3>
+<blockquote class="blockquote">
+<p>We can release our reservation for the large room. Only twelve people signed up.</p>
+</blockquote>
+<p>Identify the explicit premise and the proposed action. Give a plausible unstated assumption about the alternative arrangement. Then describe one fact that would make you hesitate to release the room.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Imagine the twelve people arriving after you cancel the reservation. Where will they go?</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The sign-up count is the explicit reason. The writer proposes giving up the large room. One plausible assumption is that another suitable space can accommodate the group. You might hesitate if the smaller room is already booked, if several guests can attend without signing up, or if only the larger room has the equipment needed. The message does not say which alternative the writer had in mind.</p>
+</details>
+</section>
+</section>
+<section id="identifying-unstated-assumptions" class="level2">
+<h2 class="anchored" data-anchor-id="identifying-unstated-assumptions">4.3 Identifying unstated assumptions</h2>
+<p>A fair reconstruction starts with a simple courtesy. Try to understand why a reasonable person in the speaker’s position might offer this particular reason. Preserve the words that determine the strength of the claim. Someone who says “probably” has given you a different job from someone who says “certainly.”</p>
+<p>A reconstruction can go wrong in either direction. You can make the argument too easy to criticize by giving the writer a stronger conclusion than they offered. You can also make it too easy to defend by inventing evidence the writer would have liked to have.</p>
+<section id="worked-example-2-the-shorter-route" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-2-the-shorter-route">Worked example 2 · The shorter route</h3>
+<blockquote class="blockquote">
+<p>Take the canal path. It is half a mile shorter.</p>
+</blockquote>
+<p>Why would distance matter? Perhaps you and the speaker want to walk as little as possible. Perhaps you are late and want to arrive quickly. The same observation could serve either purpose, but the second interpretation needs more information.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Possible goal</th>
+<th>What the shorter distance contributes</th>
+<th>A useful follow-up</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Minimize distance walked</td>
+<td>It settles the distance comparison between the two routes.</td>
+<td>Can we walk the entire canal path today?</td>
+</tr>
+<tr class="even">
+<td>Arrive sooner</td>
+<td>It gives a reason to expect a shorter trip at comparable walking speeds.</td>
+<td>Is the path clear, or will we need to slow down?</td>
+</tr>
+<tr class="odd">
+<td>Avoid stairs</td>
+<td>Distance alone tells us little about stairs.</td>
+<td>Which route has steps?</td>
+</tr>
+</tbody>
+</table>
+<p>If your companion is pulling a suitcase and has just asked about stairs, it would be unhelpful to insist that everyone prefers the shorter route. An appropriate response might be, “I understand it’s shorter. Do you know whether we can get the suitcase down there?”</p>
+</section>
+<section id="worked-example-3-recovering-a-missing-rule" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-3-recovering-a-missing-rule">Worked example 3 · Recovering a missing rule</h3>
+<blockquote class="blockquote">
+<p>Nia completed both workshops, so she qualifies for the equipment loan program.</p>
+</blockquote>
+<p>Here are three rules you might find in the handbook.</p>
+<ol type="1">
+<li>Everyone who qualifies completed both workshops.</li>
+<li>Everyone who completed both workshops qualifies.</li>
+<li>Everyone who completed both workshops qualifies if they also have a current membership.</li>
+</ol>
+<p>The second rule supplies the exact direction needed to reach the conclusion from the stated fact. The first gives a requirement. The third adds a condition we have yet to check.</p>
+<p>If a colleague asks which rule <em>would make the inference valid</em>, you can select the second. If the colleague asks which rule <em>the program actually uses</em>, the original sentence is insufficient. You would need to consult the handbook or another reliable account of the policy.</p>
+</section>
+<section id="practice-2-a-more-generous-interpretation" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-2-a-more-generous-interpretation">Practice 2 · A more generous interpretation</h3>
+<p>A colleague says, “The morning shift will probably finish early. We have fewer orders than usual.”</p>
+<p>Which reconstruction best preserves the colleague’s reasoning? Explain the problem with each of the other two.</p>
+<ol type="1">
+<li>Whenever the number of orders falls, the shift is guaranteed to finish early.</li>
+<li>With roughly comparable orders and staffing, fewer orders generally take less time to finish.</li>
+<li>The supervisor has already confirmed that everyone may leave at noon.</li>
+</ol>
+<details>
+<summary>
+Hint
+</summary>
+<p>Check the word <em>probably</em>. Then ask whether any proposed premise introduces a new report from an outside source.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The second reconstruction makes the connection intelligible and preserves room for exceptions. The first turns an expectation into an exceptionless rule. The third invents a report and changes the issue from finishing the work to having permission to leave. We should still check whether today’s orders and staffing really are comparable.</p>
+</details>
+</section>
+</section>
+<section id="necessary-assumptions-and-the-denial-test" class="level2">
+<h2 class="anchored" data-anchor-id="necessary-assumptions-and-the-denial-test">4.4 Necessary assumptions and the denial test</h2>
+<p>Suppose you have found something that would make a conclusion easier to defend. Have you found something the argument actually needs?</p>
+<p>An assumption is <strong>necessary for a particular line of reasoning</strong> if that reasoning depends on it. A <strong>sufficient addition</strong> supplies enough information, together with the stated premises, to establish the conclusion. There may be several different ways to supply enough information.</p>
+<p>The distinction from Module 03 applies here too. A particularly convenient way to finish an argument may be only one of several ways it could work.</p>
+<div class="core-box">
+<p><strong>The denial test.</strong> State the proposed assumption precisely. Write its exact negation. Keep the original reasons fixed and ask whether they could still support the conclusion in the proposed way.</p>
+<p>If the reasoning can still work in even one case where the assumption is false, the assumption is too strong to be necessary. To show necessity, explain why every way of denying it breaks the step you are testing.</p>
+</div>
+<section id="worked-example-4-the-cheaper-maintenance-plan" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-4-the-cheaper-maintenance-plan">Worked example 4 · The cheaper maintenance plan</h3>
+<p>A buyer must choose between two one-year plans. The total cost of each plan consists of its annual fee plus all charges for maintenance during the year. Both figures are in dollars.</p>
+<blockquote class="blockquote">
+<p>Plan A has the lower annual fee. It will therefore cost less for the year.</p>
+</blockquote>
+<p>The fee for A is 100. The fee for B is 140. A colleague suggests that the missing assumption is “Maintenance costs are equal under the two plans.”</p>
+<p>Equal maintenance costs would settle the comparison. But does the buyer need equality? Deny it carefully. <strong>The maintenance costs differ.</strong> That leaves open which plan costs more to maintain and by how much.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Case</th>
+<th style="text-align: right;">A maintenance</th>
+<th style="text-align: right;">B maintenance</th>
+<th style="text-align: right;">A total</th>
+<th style="text-align: right;">B total</th>
+<th>Lower total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">160</td>
+<td>A</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">160</td>
+<td>A</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">160</td>
+<td style="text-align: right;">160</td>
+<td>Neither</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td style="text-align: right;">75</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">175</td>
+<td style="text-align: right;">160</td>
+<td>B</td>
+</tr>
+</tbody>
+</table>
+<p>Case 2 is especially useful. A costs more to maintain and still costs less overall. Equal charges would suffice, but they are unnecessary. The buyer can even tolerate a modest maintenance disadvantage.</p>
+<p>How large a disadvantage? A starts 40 dollars ahead. If A’s maintenance costs exceed B’s by exactly 40 dollars, the plans tie. A has a strictly lower total precisely when its maintenance cost is <strong>less than B’s maintenance cost plus 40 dollars</strong>.</p>
+<p>We can now ask the seller a much better question. Instead of asking whether the maintenance charges happen to be identical, ask whether the extra amount we might pay under A could reach 40 dollars.</p>
+</section>
+<section id="worked-example-5-a-reason-can-fail-while-the-conclusion-survives" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-5-a-reason-can-fail-while-the-conclusion-survives">Worked example 5 · A reason can fail while the conclusion survives</h3>
+<blockquote class="blockquote">
+<p>This map shows a footbridge across the creek. We can use that bridge to reach the campsite tonight.</p>
+</blockquote>
+<p>One assumption is that the mapped bridge still exists. Deny it. Suppose the bridge was washed away last month. The proposed route over that bridge is gone. The map can no longer justify using it.</p>
+<p>Someone replies, “But there’s a road to the campsite.” That may be excellent news. It gives us another way to reach the campsite. It does nothing to restore the argument about the footbridge.</p>
+<p>Now test a different assumption. “The bridge was built this year.” Suppose it was built ten years ago. We might still be able to cross it. The proposed construction date was unnecessary.</p>
+<div class="note-box">
+<p>Keep the original claim in view during the denial test. “We can reach the campsite” is broader than “We can reach it using that bridge.” Also distinguish losing one reason from losing every reason. An argument may contain several independent sources of support.</p>
+</div>
+</section>
+<section id="practice-3-exactly-enough-room" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-3-exactly-enough-room">Practice 3 · Exactly enough room</h3>
+<p>A cart will pass through a doorway in a fixed orientation. Its width is 78 cm. The clear opening is 80 cm. For this problem, passing requires the cart’s full width to be strictly less than the opening. All other dimensions are adequate.</p>
+<p>A coworker points out that side attachments were omitted from the 78 cm measurement. The attachments can only add width. Consider two proposed assumptions.</p>
+<ol type="1">
+<li>The attachments add no width.</li>
+<li>The attachments add less than 2 cm in total.</li>
+</ol>
+<p>Which assumptions would be sufficient for passage? Which are necessary? Use the denial test and include the case of exactly 2 cm.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Try adding 1 cm, then 2 cm. Denying “no width” allows even a very small increase.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Both assumptions suffice. Adding no width leaves the cart at 78 cm. Any addition below 2 cm keeps it under 80 cm. The first assumption is unnecessary because an extra 1 cm still permits passage. The second is necessary under the stipulated rule. Its denial allows only additions of 2 cm or more, all of which make the cart too wide for the strict requirement.</p>
+</details>
+</section>
+<section id="practice-4-does-the-whole-argument-collapse" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-4-does-the-whole-argument-collapse">Practice 4 · Does the whole argument collapse?</h3>
+<p>A reviewer says, “There are two reasons I think the shop is open. The posted hours include this time, and I just spoke to the clerk inside, who told me they are serving customers.”</p>
+<p>A friend claims that the reviewer must assume the posted hours are current. Test that claim for the first reason alone and then for the argument as a whole.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Suppose the sign is left over from last season. Decide what you can still learn from the conversation.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The sign’s value as a guide to the current schedule depends on its being applicable today. If you learn that it lists an obsolete schedule with no known connection to today’s hours, you lose that reason. The clerk’s report remains. The posted hours could be out of date while the reviewer still has good grounds for believing the shop is open.</p>
+</details>
+</section>
+</section>
+<section id="deductive-and-inductive-reasoning" class="level2">
+<h2 class="anchored" data-anchor-id="deductive-and-inductive-reasoning">4.5 Deductive and inductive reasoning</h2>
+<p>Imagine that a ferry operator has to tell passengers whether the last boat will leave before sunset. Two employees offer reasons.</p>
+<blockquote class="blockquote">
+<p><strong>Employee 1.</strong> The last boat always leaves at least ten minutes before the harbor closes. Today the harbor closes at sunset. So the last boat will leave before sunset.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Employee 2.</strong> On each of the last twenty trips with this schedule, the boat left at least ten minutes before sunset. The same crew is working today under similar conditions. I expect it to leave before sunset again.</p>
+</blockquote>
+<p>The first employee offers a <strong>deductive argument</strong>. The premises are presented as guaranteeing the conclusion. If the first premise really is an exceptionless rule covering today and the second is accurate, the conclusion follows. You might reasonably ask whether the employee has grounds for <em>always</em>.</p>
+<p>The second offers an <strong>inductive argument</strong>. Past experience and similarity between cases are offered as reasons to expect a particular outcome. A mechanical delay today would fit everything the second employee said about the earlier trips.</p>
+<section id="worked-example-6-the-late-ferry" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-6-the-late-ferry">Worked example 6 · The late ferry</h3>
+<p>Suppose the boat actually leaves five minutes after sunset. What should each employee reconsider?</p>
+<p>For the first employee, the late departure conflicts with the premises taken together. If the harbor really did close at sunset, the claimed rule has an exception. The form of the argument is still valid.</p>
+<p>For the second employee, today’s result adds an exception to the record. We might ask what caused the delay and whether the same difficulty is likely to recur. A single failed prediction does not settle whether the employee had good grounds for making that prediction beforehand.</p>
+<div class="core-box">
+<p>For a <strong>deductive</strong> argument, ask whether the premises guarantee the conclusion. For an <strong>inductive</strong> argument, ask how much more reasonable the conclusion becomes in light of the evidence and what could weaken that support.</p>
+<p>A possible exception defeats a guarantee. To judge its importance for a prediction, ask what reason you have to expect the exception in this case.</p>
+</div>
+<p>Words such as <em>must</em>, <em>probably</em> and <em>usually</em> help you identify the strength a speaker intends. They cannot do the evaluation for you. Adding <em>probably</em> to an unsupported claim leaves you with the same task of finding a reason to favor it.</p>
+</section>
+<section id="practice-5-two-ways-to-read-the-log" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-5-two-ways-to-read-the-log">Practice 5 · Two ways to read the log</h3>
+<p>A pump completed all 30 scheduled cycles yesterday. A technician has a complete log for those cycles. Consider two conclusions.</p>
+<ol type="1">
+<li>Every scheduled cycle before noon yesterday was completed.</li>
+<li>The first scheduled cycle tomorrow will probably be completed.</li>
+</ol>
+<p>Assume some of yesterday’s cycles took place before noon. Which conclusion follows deductively? What would you want to know before relying on the other one?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Which cycles are included in the group of 30? Imagine a change to the equipment overnight.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The first conclusion follows because yesterday’s scheduled morning cycles are a subset of the 30 completed cycles. Tomorrow’s cycle lies outside that group. Yesterday’s results can inform a prediction if the pump, load and operating conditions are sufficiently similar. A report of new damage would make the prediction much less persuasive without changing yesterday’s log.</p>
+</details>
+</section>
+</section>
+<section id="degrees-of-evidentiary-support" class="level2">
+<h2 class="anchored" data-anchor-id="degrees-of-evidentiary-support">4.6 Degrees of evidentiary support</h2>
+<p>A friend says, “I can give you evidence that the bakery will have bread left at 5 p.m.” Here are four things the friend might tell you.</p>
+<ol type="1">
+<li>The bakery has a blue awning.</li>
+<li>The bakery had bread left at 5 p.m. on one Friday last spring.</li>
+<li>The bakery had bread left at 5 p.m. on nine of the last ten Fridays with today’s hours and delivery schedule.</li>
+<li>The clerk has just put a loaf aside in your name and agreed to hold it until 5:15 p.m.</li>
+</ol>
+<p>Suppose it is Friday at 4:50 p.m. Which fact would you most like to have before walking across town?</p>
+<p>The awning helps you find the shop. We have no reason here to connect its color to stock. A single Friday tells us that late availability has occurred. The recent pattern gives us better grounds for expecting it under comparable conditions. The clerk’s action bears directly on the particular loaf you hope to collect.</p>
+<p>Even that last piece of evidence leaves room for a mistake. If your only test were “Can I imagine something going wrong?” you would put all four reasons into the same category. That would discard information useful for deciding whether to make the trip.</p>
+<section id="worked-example-7-evidence-for-which-claim" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-7-evidence-for-which-claim">Worked example 7 · Evidence for which claim?</h3>
+<p>Consider the record of nine Fridays with bread left and one without. Assume the record is complete and accurate.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Claim</th>
+<th>What the record contributes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bread remained at 5 p.m. on most of those ten Fridays.</td>
+<td>Establishes the claim. Nine is more than half.</td>
+</tr>
+<tr class="even">
+<td>Bread remained at 5 p.m. on every one of those Fridays.</td>
+<td>Contradicts the claim. One exception is recorded.</td>
+</tr>
+<tr class="odd">
+<td>Bread will remain at 5 p.m. today.</td>
+<td>Supports an expectation if the Fridays are comparable.</td>
+</tr>
+<tr class="even">
+<td>Rye bread will remain at 5 p.m. today.</td>
+<td>Leaves an important gap. The record does not identify the varieties.</td>
+</tr>
+<tr class="odd">
+<td>The bakery has more bread left than its competitor.</td>
+<td>Supplies no corresponding information about the other bakery.</td>
+</tr>
+</tbody>
+</table>
+<p>The data never changed. What changed was the claim. In particular, an unresolved question can have evidence favoring one answer. It can also be unresolved because the available facts give us no useful way to choose.</p>
+<div class="reference-box">
+<p>When reporting your judgment, use language that tells the reader how far the evidence goes.</p>
+<ul>
+<li><strong>Established.</strong> “Given these facts, the claim must hold because …”</li>
+<li><strong>Contradicted.</strong> “This recorded case rules the claim out because …”</li>
+<li><strong>Supported with uncertainty.</strong> “I would expect this outcome, provided …”</li>
+<li><strong>Unresolved without a clear preference.</strong> “The observations fit both accounts. To distinguish them, I would check …”</li>
+</ul>
+<p>These phrases are aids to explanation. The words after them do most of the work.</p>
+</div>
+</section>
+<section id="practice-6-one-slow-trip" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-6-one-slow-trip">Practice 6 · One slow trip</h3>
+<p>A bus reached campus before 8 a.m. on 19 of the last 20 weekdays. One trip arrived at 8:07. Tomorrow is a weekday with the same timetable.</p>
+<p>Evaluate these statements separately.</p>
+<ol type="1">
+<li>The bus always reached campus before 8 on those 20 weekdays.</li>
+<li>We have a reason to expect arrival before 8 tomorrow.</li>
+<li>Tomorrow’s arrival before 8 is guaranteed.</li>
+<li>Tomorrow’s chance of arriving before 8 is exactly 95 percent.</li>
+</ol>
+<details>
+<summary>
+Hint
+</summary>
+<p>A historical fraction, a prediction and a guaranteed outcome answer different questions. Which one can you calculate directly?</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The first statement is false because of the 8:07 trip. The second is reasonable if conditions are comparable. The third exceeds the evidence. An unexpected delay remains possible. The observed proportion is 19 out of 20, or 95 percent. Turning that historical fraction into an exact chance for tomorrow would require additional assumptions about how trip times arise and how well the record represents tomorrow.</p>
+</details>
+</section>
+</section>
+<section id="strengthening-and-weakening-arguments" class="level2">
+<h2 class="anchored" data-anchor-id="strengthening-and-weakening-arguments">4.7 Strengthening and weakening arguments</h2>
+<p>To decide what a new fact does to an argument, first record your judgment without it. Then add that fact alone. Keep the claim, population and time fixed.</p>
+<p>Suppose a student argues that a campus café will sell out of sandwiches before 1 p.m. today. It sold out before 1 on the last four days of a visiting student program. Today is the fifth day.</p>
+<section id="worked-example-8-keep-the-forecast-fixed" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-8-keep-the-forecast-fixed">Worked example 8 · Keep the forecast fixed</h3>
+<p>Consider each update independently.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>New information</th>
+<th>Effect on the forecast</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Today the same group has the same lunch break, and the café prepared the same number of sandwiches.</td>
+<td>Strengthens the comparison with earlier days.</td>
+</tr>
+<tr class="even">
+<td>The visiting group left for a field trip before lunch today.</td>
+<td>Weakens the comparison by removing a likely source of demand.</td>
+</tr>
+<tr class="odd">
+<td>A second staff member is operating the register.</td>
+<td>Ambiguous without more information. Faster sales may matter if lines previously limited purchases.</td>
+</tr>
+<tr class="even">
+<td>The owner attended this university twenty years ago.</td>
+<td>No evident bearing on today’s supply or demand.</td>
+</tr>
+</tbody>
+</table>
+<p>A particularly good answer identifies <em>which connection</em> the new information changes. “The field trip weakens the prediction” is a start. “The earlier sellouts may have depended on a group that will be absent today” explains why.</p>
+<p>There is another distinction worth keeping. Evidence that weakens a forecast does not necessarily give you enough reason to predict the opposite. Regular customers could still buy every sandwich.</p>
+</section>
+<section id="practice-7-which-update-matters-most" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-7-which-update-matters-most">Practice 7 · Which update matters most?</h3>
+<p>A workshop organizer expects about 40 people to attend because the last three sessions drew between 38 and 42. The room seats 50. Consider each update independently.</p>
+<ol type="1">
+<li>Today’s event has the same instructor, audience and registration process as the last three.</li>
+<li>All three earlier sessions were required for a class. Today’s session is optional.</li>
+<li>The venue changed its logo last week.</li>
+<li>The organizer has just counted 36 people in the room ten minutes before the start.</li>
+</ol>
+<p>Which update weakens the analogy? Which strengthens it? Which provides useful evidence through a different route? Does any update establish the final count?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>An update may improve the comparison with the past or tell you something directly about the current event. These are different reasons to revise a forecast.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The same instructor, audience and process strengthen the comparison. Removing the attendance requirement weakens it. The logo has no evident connection to attendance. The count of 36 gives direct evidence about today, assuming those present are participants. Some could leave and others could arrive. None of these facts settles the final attendance count.</p>
+</details>
+</section>
+<section id="practice-8-a-true-fact-that-does-little-work" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-8-a-true-fact-that-does-little-work">Practice 8 · A true fact that does little work</h3>
+<p>A team expects its application to rank highly because it includes a detailed project calendar. You learn that the organizers supplied a single calendar and verified that every application being ranked included that exact calendar.</p>
+<p>What happens to the team’s reason for expecting a high rank? What can you now conclude about its actual rank?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Could you use the calendar to separate the highest-ranked application from the lowest-ranked one?</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The organizers verified that every ranked application had it, so its presence gives no comparative advantage. The team could still rank first for other reasons. We need a feature that varies among the proposals and matters to the judges.</p>
+</details>
+</section>
+</section>
+<section id="circular-reasoning-and-false-dilemmas" class="level2">
+<h2 class="anchored" data-anchor-id="circular-reasoning-and-false-dilemmas">4.8 Circular reasoning and false dilemmas</h2>
+<p>Two problems are worth studying together because each can make an argument look complete at first glance. In one, the writer appears to supply a reason but asks us to accept the disputed point along the way. In the other, the writer appears to eliminate every alternative while leaving an option out.</p>
+<section id="worked-example-9-a-trustworthy-guide" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-9-a-trustworthy-guide">Worked example 9 · A trustworthy guide</h3>
+<blockquote class="blockquote">
+<p>We can trust the rankings in this guide because its recommendations are reliable.</p>
+</blockquote>
+<p>Ask someone who doubts the rankings whether they are ready to grant the premise. In this context, calling the same recommendations <em>reliable</em> restates precisely what is at issue. This is <strong>circular reasoning</strong>. The language changes, but a reader still needs a reason to believe the rankings.</p>
+<p>A circular argument can even pass a deductive validity test. “The rankings are reliable, therefore the rankings are reliable” leaves no possible case with a true premise and false conclusion. It also gives a skeptical reader nothing new to check.</p>
+<p>Here is one way to start a repair.</p>
+<blockquote class="blockquote">
+<p>The guide listed Saturday opening hours for 12 public swimming pools. We checked the posted hours at all 12 that morning, and 11 matched the guide.</p>
+</blockquote>
+<p>That gives someone a reason to trust a limited portion of the guide’s information. It would be a stretch to claim that this check establishes the accuracy of the guide’s rankings of pool quality. A good repair may require you to narrow the claim as well as supply new evidence.</p>
+</section>
+<section id="worked-example-10-are-there-really-only-two-choices" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-10-are-there-really-only-two-choices">Worked example 10 · Are there really only two choices?</h3>
+<blockquote class="blockquote">
+<p>Either we buy a new copier or we stop providing printed handouts. We cannot afford the copier. Therefore, we have to stop providing printed handouts.</p>
+</blockquote>
+<p>If those really are the only two options, eliminating the first does leave the second. The question is whether the speaker has earned the first premise. Could we repair the old machine, use another department’s copier, or order the handouts from a print shop?</p>
+<p>A <strong>false dilemma</strong> presents a restricted list of alternatives as exhaustive when another relevant alternative exists. To make a convincing objection in this case, show that at least one alternative is feasible under the actual cost and deadline constraints.</p>
+<p>Compare a different question. “At the noon deadline, had the office received the file or had it not received the file?” Assume the office has a precise definition of receipt. These two possibilities cover every outcome. If the server log is missing, we may be unable to choose between them. Our uncertainty adds no third outcome to the file’s history.</p>
+<div class="note-box">
+<p>It is possible to make a valid deduction from an inaccurate list of alternatives. Check both steps. Did the writer include every relevant option? If we grant that list, did the writer actually eliminate the alternatives to the proposed conclusion?</p>
+</div>
+</section>
+<section id="practice-9-review-the-reviewer" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-9-review-the-reviewer">Practice 9 · Review the reviewer</h3>
+<blockquote class="blockquote">
+<p>We know the panel judged fairly because it chose the most deserving entry. We know the entry was the most deserving because the panel judged fairly.</p>
+</blockquote>
+<p>Trace the support for the claim about the winning entry. What would you ask for if you wanted to check the panel’s decision independently?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Imagine that the panel’s fairness is the very issue under investigation. Which part of the defense would you be able to accept without settling that question first?</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The defense uses the winner’s supposed merit to justify the decision, then relies on the panel’s fairness to establish that merit. If the only reason offered for trusting the panel is this same decision, the reasoning goes in a circle. A published scoring rule, the entries and independent scores could help check whether the rule was applied consistently. That would answer a more precise question about fairness.</p>
+</details>
+</section>
+<section id="practice-10-a-real-constraint-or-an-overlooked-option" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-10-a-real-constraint-or-an-overlooked-option">Practice 10 · A real constraint or an overlooked option?</h3>
+<p>A lab must transport a display by Friday. A coordinator says, “We either rent a van or carry it by hand.” The display is too heavy to carry. A colleague suggests using a university truck.</p>
+<p>Evaluate the argument in each version.</p>
+<ol type="1">
+<li>A suitable truck and driver are confirmed available on Thursday at no charge, and the lab has permission to use them.</li>
+<li>The truck is unavailable. A complete review establishes that the van and hand carrying are the only permitted ways to move the display by Friday. The van is available and within budget.</li>
+</ol>
+<details>
+<summary>
+Hint
+</summary>
+<p>First test whether the list of feasible choices is complete. Then ask what the weight restriction eliminates.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>In the first version, the truck gives a third permitted option. Renting a van could still be reasonable, but the argument has not established that it is required. In the second version, the stated constraints exhaust the permitted methods. The weight eliminates hand carrying. Meeting the stated transport requirement therefore requires the van.</p>
+</details>
+</section>
+</section>
+<section id="repairing-arguments-and-qualifying-conclusions" class="level2">
+<h2 class="anchored" data-anchor-id="repairing-arguments-and-qualifying-conclusions">4.9 Repairing arguments and qualifying conclusions</h2>
+<p>Suppose a manager tells you, “This report overstates what we know. Please fix it.” You could delete every claim that involves uncertainty. You would also lose much of what makes the report useful.</p>
+<p>Instead, identify the precise step that needs attention. Sometimes the writer has evidence for a narrower claim. Sometimes the needed fact is readily available. Sometimes you can tell the reader exactly what the conclusion depends on and leave the condition visible.</p>
+<div class="reference-box">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Repair</th>
+<th>When to use it</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Narrow the conclusion</td>
+<td>The evidence settles a smaller question.</td>
+<td>“A has the lower annual fee.”</td>
+</tr>
+<tr class="even">
+<td>State a condition</td>
+<td>A deciding fact is unknown, but you can specify what would be enough.</td>
+<td>“A costs less overall if its extra maintenance charges stay below 40 dollars.”</td>
+</tr>
+<tr class="odd">
+<td>Supply verified evidence</td>
+<td>A missing fact can be checked.</td>
+<td>“The plans cover the same service and the written quotes include all charges. A totals 130 dollars and B totals 160.”</td>
+</tr>
+<tr class="even">
+<td>Qualify a prediction</td>
+<td>A relevant pattern supports an expectation with exceptions.</td>
+<td>“With the usual crew and route, I expect a departure before sunset.”</td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="worked-example-11-keep-the-useful-part-of-the-claim" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-11-keep-the-useful-part-of-the-claim">Worked example 11 · Keep the useful part of the claim</h3>
+<blockquote class="blockquote">
+<p>Our tutoring center answered every question within a day last week. You will get an answer within a day if you write today.</p>
+</blockquote>
+<p>A cautious editor proposes, “The tutoring center exists.” This is easy to defend and almost useless to the person deciding whether to write.</p>
+<p>A better revision preserves the recent record and distinguishes it from the forecast.</p>
+<blockquote class="blockquote">
+<p>Last week the center answered every question within a day. If this week’s staffing and workload are similar, I would expect a reply within a day. If your deadline is firm, check whether the center offers a guaranteed response time.</p>
+</blockquote>
+<p>The revision has kept the reason for writing and made the uncertainty visible. It also tells the reader which fact matters if a delay would be costly.</p>
+</section>
+<section id="practice-11-the-tempting-repair" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-11-the-tempting-repair">Practice 11 · The tempting repair</h3>
+<p>A manager writes, “We received no complaints about the new chairs, so everyone liked them.” Consider three revisions.</p>
+<ol type="1">
+<li>Everyone who disliked the chairs would certainly have complained. Therefore, everyone liked them.</li>
+<li>We received no complaints about the new chairs during the first week.</li>
+<li>Eighteen of the twenty users described the chairs as comfortable on a questionnaire.</li>
+</ol>
+<p>The only record you have is the first week’s complete complaint log, which contains no chair complaints. Which revision can you publish now? What are the problems with the others? Would revision 1 establish the original conclusion even if you verified the added premise?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>A person might feel indifferent about a chair. Use the exact negation of “liked” from Module 02. Also ask where the questionnaire came from.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Revision 2 accurately reports the available evidence. Revision 3 introduces a questionnaire we have never seen. Even if the survey existed, comfort and overall liking might differ.</p>
+<p>Revision 1 adds an unsupported rule. Even granting it for the relevant users and week, the absence of complaints would exclude dislike. An indifferent user might neither like nor dislike the chairs. To guarantee the original conclusion from this log, we would need a rule covering everyone who did not like the chairs, including indifferent users, and a reason to believe they would all have complained through the recorded channel during the week.</p>
+</details>
+</section>
+</section>
+<section id="integrated-practice" class="level2">
+<h2 class="anchored" data-anchor-id="integrated-practice">4.10 Integrated practice</h2>
+<p>These two cases bring together the first four modules. For each case, write a short response before opening the solution. Include at least one sentence you would be comfortable sending to the person who requested your judgment.</p>
+<section id="case-a-the-four-proposals" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="case-a-the-four-proposals">Case A · The four proposals</h3>
+<p>Return to the project competition. There are 200 proposals and exactly one winner. Every winning proposal in this round included a budget. Only four proposals included a budget, and yours is one of them.</p>
+<p>The director now confirms that all four budgeted proposals reached the final round. For the previous six years, the winner was the proposal with the highest score in a preliminary technical review. This year the same reviewers used the same preliminary criteria. Your proposal earned the highest preliminary score, with no tie.</p>
+<p>Your teammate drafts a message to the department.</p>
+<blockquote class="blockquote">
+<p>We won. Every previous winner for six years led the technical review, and this year we led it. The other teams can stop preparing.</p>
+</blockquote>
+<ol type="1">
+<li><p>Explain what the budget information establishes. Does it establish that each finalist had an equal chance?</p></li>
+<li><p>Identify the unstated connection between earlier competitions and this one. Give a possible outcome that preserves all the facts but defeats the claim that you won.</p></li>
+<li><p>Write the strongest message you would send on the evidence so far. Address the advice to the other teams.</p></li>
+<li><p>Consider two new reports <strong>separately</strong>. For each, explain which part of your message should change.</p>
+<ul>
+<li><strong>Report A.</strong> The director verifies that this year’s winner was selected by a rule awarding the prize to the sole highest preliminary scorer, and that the rule was followed.</li>
+<li><strong>Report B.</strong> The director verifies that this year the preliminary scores were discarded after shortlisting. A fair drawing among the four finalists selected the winner. No result has been disclosed to you.</li>
+</ul></li>
+</ol>
+<details>
+<summary>
+Hint
+</summary>
+<p>Separate three questions. Who could have won? What reason favors your team? What rule, if any, makes the result unavoidable? For the recommendation, consider what a team might lose by stopping too early.</p>
+</details>
+<details>
+<summary>
+Solution and sample reasoning
+</summary>
+<p>The budget requirement excludes 196 proposals. The count of four does not establish equal chances. A judging rule that favors one proposal and a fair drawing both fit the original facts.</p>
+<p>The teammate assumes that the past connection between leading the review and winning carries over to this year. Similar reviewers and criteria give us a reason to take the pattern seriously. The final decision procedure could still have changed. A panel could select the second-ranked proposal for its lower cost, or a drawing could select another finalist. Neither possibility changes any earlier score.</p>
+<p>One defensible message is “We are among four finalists and have the highest preliminary score. The leader won in each of the last six years, so we have reason to be optimistic if the final selection process is comparable. We have no confirmation of the result. I would keep preparing if missing the next deadline would be costly.”</p>
+<p>Report A supplies a verified rule and confirms its application. The unique top score now establishes victory. Whether the other teams should stop preparing also depends on whether anyone besides the winner still has duties.</p>
+<p>Report B removes the preliminary score as a reason to favor your team over the other finalists. Each had a one-in-four chance in the drawing. The drawing has already taken place, so the winner is settled even though you have not learned the name. The budget and shortlist information still stand.</p>
+</details>
+</section>
+<section id="case-b-should-the-department-open-another-section" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="case-b-should-the-department-open-another-section">Case B · Should the department open another section?</h3>
+<p>In Module 01, the first 40 evening seats filled in three hours. Eighteen additional students joined the waiting list. In Module 02 we learned that, by Friday, ten of those 18 had evening seats, two could attend their assigned afternoon section and six could not attend their assigned afternoon section.</p>
+<p>The chair receives this recommendation.</p>
+<blockquote class="blockquote">
+<p>We should open another evening section. Eighteen students needed seats, and our only other choice is to make all 18 wait until next year.</p>
+</blockquote>
+<p>The department has a standing policy for this exercise.</p>
+<blockquote class="blockquote">
+<p>If at least six students still lack a section they can attend, the department must offer the proposed additional section whenever all affected students can attend it and both a qualified instructor and a suitable room are available.</p>
+</blockquote>
+<p>Assume the policy applies to this course. The proposed section meets at 6 p.m. All six students with conflicts have confirmed that they can attend then. A suitable room is available. No one has checked instructor availability.</p>
+<ol type="1">
+<li>Reconstruct the argument in the message to the chair. Which count matters under the policy? Explain why <em>has a seat</em> and <em>has a section the student can attend</em> yield different answers.</li>
+<li>Identify a problem with the proposed list of alternatives. Distinguish an option worth investigating from an option known to work.</li>
+<li>Does the policy already require the proposed section on the information available? Write a short recommendation that the chair could act on now.</li>
+<li>A qualified instructor confirms availability for the proposed section. What changes?</li>
+<li>In a separate version, suppose the instructor is unavailable and no other qualified instructor is free at 6 p.m. Does the policy require the department to make the six students wait until next year?</li>
+</ol>
+<details>
+<summary>
+Hint
+</summary>
+<p>Write down each condition in the policy. Mark each one as established, contradicted or unresolved. Which conclusion does the policy actually promise when all the conditions hold?</p>
+</details>
+<details>
+<summary>
+Solution and sample reasoning
+</summary>
+<p>The writer recommends another evening section on the strength of the original waiting list and an asserted lack of alternatives. All 18 have an enrollment record. Six still lack a usable section. The policy counts those six. The original figure remains historically accurate but gives the wrong answer to the current staffing question.</p>
+<p>The claim that all 18 must otherwise wait is already contradicted by the 12 usable placements. For the remaining six, the department might investigate a different meeting time or an increase in existing evening capacity. Naming either possibility does not establish that it is feasible.</p>
+<p>The count, proposed time and room satisfy their respective conditions. Instructor availability is unresolved. A suitable message is “Six students still need a section they can attend. All six can attend at 6 p.m. and we have a room. Please check instructor availability. If a qualified instructor is available, the policy requires us to offer the additional section.”</p>
+<p>Once the instructor confirms, every listed condition holds and the requirement follows. In the separate version with no instructor, this rule no longer establishes an obligation to offer the 6 p.m. section. It says nothing about a mandatory year-long wait. We would need to examine other arrangements and any other applicable rules.</p>
+</details>
+</section>
+</section>
+<section id="summary-and-mastery-checklist" class="level2">
+<h2 class="anchored" data-anchor-id="summary-and-mastery-checklist">4.11 Summary and mastery checklist</h2>
+<p>At the beginning of this chapter, the budget fact narrowed a competition of 200 proposals to four. The preliminary scores gave the team a reason for optimism. A verified selection rule could turn that expectation into a deduction. A fair drawing could remove the advantage entirely.</p>
+<p>A useful response to your teammate should change as those facts change. So should the particular reason you give for your response.</p>
+<p>Before the first midterm, check that you can do each of the following without opening a solution.</p>
+<ul>
+<li>Identify a writer’s actual conclusion, including words that limit its strength.</li>
+<li>Supply a plausible missing premise and label it as your own reconstruction.</li>
+<li>Deny a proposed assumption exactly and identify which step depends on it.</li>
+<li>Explain why a sufficient addition may be stronger than the argument requires.</li>
+<li>Give an example of a prediction that is reasonable even though it can fail.</li>
+<li>Identify which part of an argument a new fact strengthens or weakens.</li>
+<li>Explain why a circular argument can be valid and still unhelpful.</li>
+<li>Distinguish a genuine two-option choice from one that omits a feasible alternative.</li>
+<li>Repair an overstatement without inventing facts or discarding useful evidence.</li>
+</ul>
+<p><strong>Before Blackboard practice</strong>, consider a final exchange.</p>
+<blockquote class="blockquote">
+<p>“We should believe the report. Three different newsletters say exactly the same thing.”</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>“I checked. All three newsletters copied the same paragraph from the same press release.”</p>
+</blockquote>
+<p>What part of the first speaker’s reasoning has changed? Can you now conclude that the report is false?</p>
+<details>
+<summary>
+Check your answer
+</summary>
+<p>The first speaker may have been treating three publications as three independent checks. The shared paragraph gives us a reason to question that assumption. There are still three publications, but we have traced this particular statement to one source. The release might be accurate or inaccurate. We need to find out what the original author observed and whether anyone else checked it independently.</p>
+</details>
+<p>Complete the Module 04 practice in Blackboard. For one item you missed or found difficult, write a short revision that would make a tempting wrong answer correct. Identify exactly which fact or word you changed.</p>
+<p>For the midterm, try approaching an unfamiliar passage without looking at its chapter heading. State the claim, fix the meaning of its key terms, test the inference and decide what to keep or revise. In Module 05, we will follow a claim back to its source and ask how many independent observations we really have.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

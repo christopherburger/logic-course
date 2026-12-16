@@ -1,0 +1,757 @@
+---
+title: "Assumptions and argument repair"
+subtitle: "Module 04 · Reasoning and evidence"
+lang: en
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+---
+
+## 4.1 What makes a proposal competitive?
+
+The results of a student project competition are sitting in the director’s inbox. You and a teammate are waiting for the announcement. Your teammate has a reason to feel confident.
+
+> Every winning proposal in this round included a budget. Our proposal included a budget. Therefore, we should expect to win.
+
+You saw this argument at the end of Module 03. This time you have a little more information. There were 200 proposals and exactly one winner. The director confirms that only four proposals included a budget. Yours was one of the four.
+
+Write a brief reply to your teammate. In particular, decide which of these sentences you are willing to say.
+
+1.  We can rule out 196 proposals.
+2.  Our proposal has a one-in-four chance of winning.
+3.  Our proposal is more likely to win than any of the other three.
+4.  We still need to know something about how the winner was selected.
+
+The first statement follows. A proposal without a budget cannot be the winner under the facts we have been given. We have gone from a list of 200 names to a list of four. That seems like useful progress.
+
+What about the second statement? Imagine that the director used a fair drawing among the four budgeted proposals. Each would have had the same chance. Now imagine that a panel ranked the four on originality and selected the highest-ranked proposal. If you learned that three of the teams had proposed nearly identical projects and the fourth had developed an entirely new idea, you might want to know which of those teams was yours.
+
+The count alone gives us no reason to favor our proposal over the other three. It also leaves the selection procedure open. You might choose to give the four proposals equal chances while you know nothing else about them. If you do, say what you are assuming.
+
+There is a temptation here, especially after the last chapter, to write “invalid” and move on. That would answer a question about whether we **must** have won. Your teammate used the word *expect*. How much confidence do the reasons actually warrant?
+
+::: core-box
+**What connects the evidence to the conclusion, and how strong is that connection?**
+
+A useful assessment tells the writer what the reasons establish, what they make more plausible, and what additional information would justify going further.
+:::
+
+### How to work through this chapter
+
+For each argument, leave room on your page for three entries.
+
+- **As written.** What reasons and conclusion did the writer supply?
+- **My reconstruction.** What would I have to add to make sense of the reasoning?
+- **My revision.** What can I responsibly say with the information available?
+
+Keep the second entry separate from the first. An assumption that occurs to you while reading can easily find its way into your account of what the writer actually said.
+
+By the end of this chapter, you should be able to
+
+- distinguish an explicit premise from an assumption you have supplied,
+- test whether an argument depends on a particular assumption,
+- distinguish a guarantee from support for a prediction,
+- identify information that strengthens, weakens or leaves an argument substantially unchanged,
+- explain what goes wrong when a reason repeats the conclusion or a choice leaves out a relevant option, and
+- repair an argument while preserving as much of its original point as the evidence permits.
+
+## 4.2 Explicit and implicit premises
+
+A classmate sends a message from the hallway.
+
+> The seminar has already started. I can hear the introduction.
+
+The second sentence gives a reason for the first. Imagine asking, “How does hearing the introduction tell you that the seminar has started?” Your classmate might reply, “They introduce the speaker as soon as the seminar begins.”
+
+The observation was an **explicit premise**. It appeared in the message. The connection between the introduction and the start of the seminar was left for you to supply. A premise that plays this role is often called an **implicit premise** or an **unstated assumption**.
+
+Leaving something unsaid is common. If two people have attended the same seminar for a year, neither may see much point in describing the usual order of events. A first-time visitor may need exactly that information.
+
+### Worked example 1 · The last train
+
+> We have missed the last train. It is already 10:15.
+
+Suppose you have just arrived at the station with the speaker. The clock reads 10:15 p.m. What might the speaker know that you do not?
+
+A natural first guess is that the last train on your route is scheduled to depart at 10 p.m. Put that premise into the argument.
+
+1.  The last train on our route is scheduled to depart at 10 p.m.
+2.  It is now 10:15 p.m.
+3.  Therefore, we have missed the last train.
+
+The reasoning is easier to follow. Yet a delayed train could still be at the platform. The schedule and the clock support concern about missing it. If you want to settle whether you can board, an employee’s confirmation that the last train has already left would be more useful.
+
+Notice the difference between two things you might say to your companion.
+
+> “I think you’re using the 10 p.m. schedule. Is that right?”
+
+> “You said the train left at 10.”
+
+The first invites a correction. The second attributes an observation to someone who never reported it.
+
+::: note-box
+An **assumption** is something the reasoning takes for granted. The word tells us about the role of a claim. Whether the claim is true, well supported or worth checking is a further question.
+:::
+
+::: practice-box
+### Practice 1 · A room reservation
+
+> We can release our reservation for the large room. Only twelve people signed up.
+
+Identify the explicit premise and the proposed action. Give a plausible unstated assumption about the alternative arrangement. Then describe one fact that would make you hesitate to release the room.
+
+<details>
+
+<summary>Hint</summary>
+
+Imagine the twelve people arriving after you cancel the reservation. Where will they go?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The sign-up count is the explicit reason. The writer proposes giving up the large room. One plausible assumption is that another suitable space can accommodate the group. You might hesitate if the smaller room is already booked, if several guests can attend without signing up, or if only the larger room has the equipment needed. The message does not say which alternative the writer had in mind.
+
+</details>
+:::
+
+## 4.3 Identifying unstated assumptions
+
+A fair reconstruction starts with a simple courtesy. Try to understand why a reasonable person in the speaker’s position might offer this particular reason. Preserve the words that determine the strength of the claim. Someone who says “probably” has given you a different job from someone who says “certainly.”
+
+A reconstruction can go wrong in either direction. You can make the argument too easy to criticize by giving the writer a stronger conclusion than they offered. You can also make it too easy to defend by inventing evidence the writer would have liked to have.
+
+### Worked example 2 · The shorter route
+
+> Take the canal path. It is half a mile shorter.
+
+Why would distance matter? Perhaps you and the speaker want to walk as little as possible. Perhaps you are late and want to arrive quickly. The same observation could serve either purpose, but the second interpretation needs more information.
+
+| Possible goal | What the shorter distance contributes | A useful follow-up |
+|------------------------|------------------------|------------------------|
+| Minimize distance walked | It settles the distance comparison between the two routes. | Can we walk the entire canal path today? |
+| Arrive sooner | It gives a reason to expect a shorter trip at comparable walking speeds. | Is the path clear, or will we need to slow down? |
+| Avoid stairs | Distance alone tells us little about stairs. | Which route has steps? |
+
+If your companion is pulling a suitcase and has just asked about stairs, it would be unhelpful to insist that everyone prefers the shorter route. An appropriate response might be, “I understand it’s shorter. Do you know whether we can get the suitcase down there?”
+
+### Worked example 3 · Recovering a missing rule
+
+> Nia completed both workshops, so she qualifies for the equipment loan program.
+
+Here are three rules you might find in the handbook.
+
+1.  Everyone who qualifies completed both workshops.
+2.  Everyone who completed both workshops qualifies.
+3.  Everyone who completed both workshops qualifies if they also have a current membership.
+
+The second rule supplies the exact direction needed to reach the conclusion from the stated fact. The first gives a requirement. The third adds a condition we have yet to check.
+
+If a colleague asks which rule *would make the inference valid*, you can select the second. If the colleague asks which rule *the program actually uses*, the original sentence is insufficient. You would need to consult the handbook or another reliable account of the policy.
+
+::: practice-box
+### Practice 2 · A more generous interpretation
+
+A colleague says, “The morning shift will probably finish early. We have fewer orders than usual.”
+
+Which reconstruction best preserves the colleague’s reasoning? Explain the problem with each of the other two.
+
+1.  Whenever the number of orders falls, the shift is guaranteed to finish early.
+2.  With roughly comparable orders and staffing, fewer orders generally take less time to finish.
+3.  The supervisor has already confirmed that everyone may leave at noon.
+
+<details>
+
+<summary>Hint</summary>
+
+Check the word *probably*. Then ask whether any proposed premise introduces a new report from an outside source.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The second reconstruction makes the connection intelligible and preserves room for exceptions. The first turns an expectation into an exceptionless rule. The third invents a report and changes the issue from finishing the work to having permission to leave. We should still check whether today’s orders and staffing really are comparable.
+
+</details>
+:::
+
+## 4.4 Necessary assumptions and the denial test
+
+Suppose you have found something that would make a conclusion easier to defend. Have you found something the argument actually needs?
+
+An assumption is **necessary for a particular line of reasoning** if that reasoning depends on it. A **sufficient addition** supplies enough information, together with the stated premises, to establish the conclusion. There may be several different ways to supply enough information.
+
+The distinction from Module 03 applies here too. A particularly convenient way to finish an argument may be only one of several ways it could work.
+
+::: core-box
+**The denial test.** State the proposed assumption precisely. Write its exact negation. Keep the original reasons fixed and ask whether they could still support the conclusion in the proposed way.
+
+If the reasoning can still work in even one case where the assumption is false, the assumption is too strong to be necessary. To show necessity, explain why every way of denying it breaks the step you are testing.
+:::
+
+### Worked example 4 · The cheaper maintenance plan
+
+A buyer must choose between two one-year plans. The total cost of each plan consists of its annual fee plus all charges for maintenance during the year. Both figures are in dollars.
+
+> Plan A has the lower annual fee. It will therefore cost less for the year.
+
+The fee for A is 100. The fee for B is 140. A colleague suggests that the missing assumption is “Maintenance costs are equal under the two plans.”
+
+Equal maintenance costs would settle the comparison. But does the buyer need equality? Deny it carefully. **The maintenance costs differ.** That leaves open which plan costs more to maintain and by how much.
+
+| Case | A maintenance | B maintenance | A total | B total | Lower total |
+|------|--------------:|--------------:|--------:|--------:|-------------|
+| 1    |            20 |            20 |     120 |     160 | A           |
+| 2    |            30 |            20 |     130 |     160 | A           |
+| 3    |            60 |            20 |     160 |     160 | Neither     |
+| 4    |            75 |            20 |     175 |     160 | B           |
+
+Case 2 is especially useful. A costs more to maintain and still costs less overall. Equal charges would suffice, but they are unnecessary. The buyer can even tolerate a modest maintenance disadvantage.
+
+How large a disadvantage? A starts 40 dollars ahead. If A’s maintenance costs exceed B’s by exactly 40 dollars, the plans tie. A has a strictly lower total precisely when its maintenance cost is **less than B’s maintenance cost plus 40 dollars**.
+
+We can now ask the seller a much better question. Instead of asking whether the maintenance charges happen to be identical, ask whether the extra amount we might pay under A could reach 40 dollars.
+
+### Worked example 5 · A reason can fail while the conclusion survives
+
+> This map shows a footbridge across the creek. We can use that bridge to reach the campsite tonight.
+
+One assumption is that the mapped bridge still exists. Deny it. Suppose the bridge was washed away last month. The proposed route over that bridge is gone. The map can no longer justify using it.
+
+Someone replies, “But there’s a road to the campsite.” That may be excellent news. It gives us another way to reach the campsite. It does nothing to restore the argument about the footbridge.
+
+Now test a different assumption. “The bridge was built this year.” Suppose it was built ten years ago. We might still be able to cross it. The proposed construction date was unnecessary.
+
+::: note-box
+Keep the original claim in view during the denial test. “We can reach the campsite” is broader than “We can reach it using that bridge.” Also distinguish losing one reason from losing every reason. An argument may contain several independent sources of support.
+:::
+
+::: practice-box
+### Practice 3 · Exactly enough room
+
+A cart will pass through a doorway in a fixed orientation. Its width is 78 cm. The clear opening is 80 cm. For this problem, passing requires the cart’s full width to be strictly less than the opening. All other dimensions are adequate.
+
+A coworker points out that side attachments were omitted from the 78 cm measurement. The attachments can only add width. Consider two proposed assumptions.
+
+1.  The attachments add no width.
+2.  The attachments add less than 2 cm in total.
+
+Which assumptions would be sufficient for passage? Which are necessary? Use the denial test and include the case of exactly 2 cm.
+
+<details>
+
+<summary>Hint</summary>
+
+Try adding 1 cm, then 2 cm. Denying “no width” allows even a very small increase.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Both assumptions suffice. Adding no width leaves the cart at 78 cm. Any addition below 2 cm keeps it under 80 cm. The first assumption is unnecessary because an extra 1 cm still permits passage. The second is necessary under the stipulated rule. Its denial allows only additions of 2 cm or more, all of which make the cart too wide for the strict requirement.
+
+</details>
+:::
+
+::: practice-box
+### Practice 4 · Does the whole argument collapse?
+
+A reviewer says, “There are two reasons I think the shop is open. The posted hours include this time, and I just spoke to the clerk inside, who told me they are serving customers.”
+
+A friend claims that the reviewer must assume the posted hours are current. Test that claim for the first reason alone and then for the argument as a whole.
+
+<details>
+
+<summary>Hint</summary>
+
+Suppose the sign is left over from last season. Decide what you can still learn from the conversation.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The sign’s value as a guide to the current schedule depends on its being applicable today. If you learn that it lists an obsolete schedule with no known connection to today’s hours, you lose that reason. The clerk’s report remains. The posted hours could be out of date while the reviewer still has good grounds for believing the shop is open.
+
+</details>
+:::
+
+## 4.5 Deductive and inductive reasoning
+
+Imagine that a ferry operator has to tell passengers whether the last boat will leave before sunset. Two employees offer reasons.
+
+> **Employee 1.** The last boat always leaves at least ten minutes before the harbor closes. Today the harbor closes at sunset. So the last boat will leave before sunset.
+
+> **Employee 2.** On each of the last twenty trips with this schedule, the boat left at least ten minutes before sunset. The same crew is working today under similar conditions. I expect it to leave before sunset again.
+
+The first employee offers a **deductive argument**. The premises are presented as guaranteeing the conclusion. If the first premise really is an exceptionless rule covering today and the second is accurate, the conclusion follows. You might reasonably ask whether the employee has grounds for *always*.
+
+The second offers an **inductive argument**. Past experience and similarity between cases are offered as reasons to expect a particular outcome. A mechanical delay today would fit everything the second employee said about the earlier trips.
+
+### Worked example 6 · The late ferry
+
+Suppose the boat actually leaves five minutes after sunset. What should each employee reconsider?
+
+For the first employee, the late departure conflicts with the premises taken together. If the harbor really did close at sunset, the claimed rule has an exception. The form of the argument is still valid.
+
+For the second employee, today’s result adds an exception to the record. We might ask what caused the delay and whether the same difficulty is likely to recur. A single failed prediction does not settle whether the employee had good grounds for making that prediction beforehand.
+
+::: core-box
+For a **deductive** argument, ask whether the premises guarantee the conclusion. For an **inductive** argument, ask how much more reasonable the conclusion becomes in light of the evidence and what could weaken that support.
+
+A possible exception defeats a guarantee. To judge its importance for a prediction, ask what reason you have to expect the exception in this case.
+:::
+
+Words such as *must*, *probably* and *usually* help you identify the strength a speaker intends. They cannot do the evaluation for you. Adding *probably* to an unsupported claim leaves you with the same task of finding a reason to favor it.
+
+::: practice-box
+### Practice 5 · Two ways to read the log
+
+A pump completed all 30 scheduled cycles yesterday. A technician has a complete log for those cycles. Consider two conclusions.
+
+1.  Every scheduled cycle before noon yesterday was completed.
+2.  The first scheduled cycle tomorrow will probably be completed.
+
+Assume some of yesterday’s cycles took place before noon. Which conclusion follows deductively? What would you want to know before relying on the other one?
+
+<details>
+
+<summary>Hint</summary>
+
+Which cycles are included in the group of 30? Imagine a change to the equipment overnight.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The first conclusion follows because yesterday’s scheduled morning cycles are a subset of the 30 completed cycles. Tomorrow’s cycle lies outside that group. Yesterday’s results can inform a prediction if the pump, load and operating conditions are sufficiently similar. A report of new damage would make the prediction much less persuasive without changing yesterday’s log.
+
+</details>
+:::
+
+## 4.6 Degrees of evidentiary support
+
+A friend says, “I can give you evidence that the bakery will have bread left at 5 p.m.” Here are four things the friend might tell you.
+
+1.  The bakery has a blue awning.
+2.  The bakery had bread left at 5 p.m. on one Friday last spring.
+3.  The bakery had bread left at 5 p.m. on nine of the last ten Fridays with today’s hours and delivery schedule.
+4.  The clerk has just put a loaf aside in your name and agreed to hold it until 5:15 p.m.
+
+Suppose it is Friday at 4:50 p.m. Which fact would you most like to have before walking across town?
+
+The awning helps you find the shop. We have no reason here to connect its color to stock. A single Friday tells us that late availability has occurred. The recent pattern gives us better grounds for expecting it under comparable conditions. The clerk’s action bears directly on the particular loaf you hope to collect.
+
+Even that last piece of evidence leaves room for a mistake. If your only test were “Can I imagine something going wrong?” you would put all four reasons into the same category. That would discard information useful for deciding whether to make the trip.
+
+### Worked example 7 · Evidence for which claim?
+
+Consider the record of nine Fridays with bread left and one without. Assume the record is complete and accurate.
+
+| Claim | What the record contributes |
+|------------------------------------|------------------------------------|
+| Bread remained at 5 p.m. on most of those ten Fridays. | Establishes the claim. Nine is more than half. |
+| Bread remained at 5 p.m. on every one of those Fridays. | Contradicts the claim. One exception is recorded. |
+| Bread will remain at 5 p.m. today. | Supports an expectation if the Fridays are comparable. |
+| Rye bread will remain at 5 p.m. today. | Leaves an important gap. The record does not identify the varieties. |
+| The bakery has more bread left than its competitor. | Supplies no corresponding information about the other bakery. |
+
+The data never changed. What changed was the claim. In particular, an unresolved question can have evidence favoring one answer. It can also be unresolved because the available facts give us no useful way to choose.
+
+::: reference-box
+When reporting your judgment, use language that tells the reader how far the evidence goes.
+
+- **Established.** “Given these facts, the claim must hold because …”
+- **Contradicted.** “This recorded case rules the claim out because …”
+- **Supported with uncertainty.** “I would expect this outcome, provided …”
+- **Unresolved without a clear preference.** “The observations fit both accounts. To distinguish them, I would check …”
+
+These phrases are aids to explanation. The words after them do most of the work.
+:::
+
+::: practice-box
+### Practice 6 · One slow trip
+
+A bus reached campus before 8 a.m. on 19 of the last 20 weekdays. One trip arrived at 8:07. Tomorrow is a weekday with the same timetable.
+
+Evaluate these statements separately.
+
+1.  The bus always reached campus before 8 on those 20 weekdays.
+2.  We have a reason to expect arrival before 8 tomorrow.
+3.  Tomorrow’s arrival before 8 is guaranteed.
+4.  Tomorrow’s chance of arriving before 8 is exactly 95 percent.
+
+<details>
+
+<summary>Hint</summary>
+
+A historical fraction, a prediction and a guaranteed outcome answer different questions. Which one can you calculate directly?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The first statement is false because of the 8:07 trip. The second is reasonable if conditions are comparable. The third exceeds the evidence. An unexpected delay remains possible. The observed proportion is 19 out of 20, or 95 percent. Turning that historical fraction into an exact chance for tomorrow would require additional assumptions about how trip times arise and how well the record represents tomorrow.
+
+</details>
+:::
+
+## 4.7 Strengthening and weakening arguments
+
+To decide what a new fact does to an argument, first record your judgment without it. Then add that fact alone. Keep the claim, population and time fixed.
+
+Suppose a student argues that a campus café will sell out of sandwiches before 1 p.m. today. It sold out before 1 on the last four days of a visiting student program. Today is the fifth day.
+
+### Worked example 8 · Keep the forecast fixed
+
+Consider each update independently.
+
+| New information | Effect on the forecast |
+|------------------------------------|------------------------------------|
+| Today the same group has the same lunch break, and the café prepared the same number of sandwiches. | Strengthens the comparison with earlier days. |
+| The visiting group left for a field trip before lunch today. | Weakens the comparison by removing a likely source of demand. |
+| A second staff member is operating the register. | Ambiguous without more information. Faster sales may matter if lines previously limited purchases. |
+| The owner attended this university twenty years ago. | No evident bearing on today’s supply or demand. |
+
+A particularly good answer identifies *which connection* the new information changes. “The field trip weakens the prediction” is a start. “The earlier sellouts may have depended on a group that will be absent today” explains why.
+
+There is another distinction worth keeping. Evidence that weakens a forecast does not necessarily give you enough reason to predict the opposite. Regular customers could still buy every sandwich.
+
+::: practice-box
+### Practice 7 · Which update matters most?
+
+A workshop organizer expects about 40 people to attend because the last three sessions drew between 38 and 42. The room seats 50. Consider each update independently.
+
+1.  Today’s event has the same instructor, audience and registration process as the last three.
+2.  All three earlier sessions were required for a class. Today’s session is optional.
+3.  The venue changed its logo last week.
+4.  The organizer has just counted 36 people in the room ten minutes before the start.
+
+Which update weakens the analogy? Which strengthens it? Which provides useful evidence through a different route? Does any update establish the final count?
+
+<details>
+
+<summary>Hint</summary>
+
+An update may improve the comparison with the past or tell you something directly about the current event. These are different reasons to revise a forecast.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The same instructor, audience and process strengthen the comparison. Removing the attendance requirement weakens it. The logo has no evident connection to attendance. The count of 36 gives direct evidence about today, assuming those present are participants. Some could leave and others could arrive. None of these facts settles the final attendance count.
+
+</details>
+:::
+
+::: practice-box
+### Practice 8 · A true fact that does little work
+
+A team expects its application to rank highly because it includes a detailed project calendar. You learn that the organizers supplied a single calendar and verified that every application being ranked included that exact calendar.
+
+What happens to the team’s reason for expecting a high rank? What can you now conclude about its actual rank?
+
+<details>
+
+<summary>Hint</summary>
+
+Could you use the calendar to separate the highest-ranked application from the lowest-ranked one?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The organizers verified that every ranked application had it, so its presence gives no comparative advantage. The team could still rank first for other reasons. We need a feature that varies among the proposals and matters to the judges.
+
+</details>
+:::
+
+## 4.8 Circular reasoning and false dilemmas
+
+Two problems are worth studying together because each can make an argument look complete at first glance. In one, the writer appears to supply a reason but asks us to accept the disputed point along the way. In the other, the writer appears to eliminate every alternative while leaving an option out.
+
+### Worked example 9 · A trustworthy guide
+
+> We can trust the rankings in this guide because its recommendations are reliable.
+
+Ask someone who doubts the rankings whether they are ready to grant the premise. In this context, calling the same recommendations *reliable* restates precisely what is at issue. This is **circular reasoning**. The language changes, but a reader still needs a reason to believe the rankings.
+
+A circular argument can even pass a deductive validity test. “The rankings are reliable, therefore the rankings are reliable” leaves no possible case with a true premise and false conclusion. It also gives a skeptical reader nothing new to check.
+
+Here is one way to start a repair.
+
+> The guide listed Saturday opening hours for 12 public swimming pools. We checked the posted hours at all 12 that morning, and 11 matched the guide.
+
+That gives someone a reason to trust a limited portion of the guide’s information. It would be a stretch to claim that this check establishes the accuracy of the guide’s rankings of pool quality. A good repair may require you to narrow the claim as well as supply new evidence.
+
+### Worked example 10 · Are there really only two choices?
+
+> Either we buy a new copier or we stop providing printed handouts. We cannot afford the copier. Therefore, we have to stop providing printed handouts.
+
+If those really are the only two options, eliminating the first does leave the second. The question is whether the speaker has earned the first premise. Could we repair the old machine, use another department’s copier, or order the handouts from a print shop?
+
+A **false dilemma** presents a restricted list of alternatives as exhaustive when another relevant alternative exists. To make a convincing objection in this case, show that at least one alternative is feasible under the actual cost and deadline constraints.
+
+Compare a different question. “At the noon deadline, had the office received the file or had it not received the file?” Assume the office has a precise definition of receipt. These two possibilities cover every outcome. If the server log is missing, we may be unable to choose between them. Our uncertainty adds no third outcome to the file’s history.
+
+::: note-box
+It is possible to make a valid deduction from an inaccurate list of alternatives. Check both steps. Did the writer include every relevant option? If we grant that list, did the writer actually eliminate the alternatives to the proposed conclusion?
+:::
+
+::: practice-box
+### Practice 9 · Review the reviewer
+
+> We know the panel judged fairly because it chose the most deserving entry. We know the entry was the most deserving because the panel judged fairly.
+
+Trace the support for the claim about the winning entry. What would you ask for if you wanted to check the panel’s decision independently?
+
+<details>
+
+<summary>Hint</summary>
+
+Imagine that the panel’s fairness is the very issue under investigation. Which part of the defense would you be able to accept without settling that question first?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The defense uses the winner’s supposed merit to justify the decision, then relies on the panel’s fairness to establish that merit. If the only reason offered for trusting the panel is this same decision, the reasoning goes in a circle. A published scoring rule, the entries and independent scores could help check whether the rule was applied consistently. That would answer a more precise question about fairness.
+
+</details>
+:::
+
+::: practice-box
+### Practice 10 · A real constraint or an overlooked option?
+
+A lab must transport a display by Friday. A coordinator says, “We either rent a van or carry it by hand.” The display is too heavy to carry. A colleague suggests using a university truck.
+
+Evaluate the argument in each version.
+
+1.  A suitable truck and driver are confirmed available on Thursday at no charge, and the lab has permission to use them.
+2.  The truck is unavailable. A complete review establishes that the van and hand carrying are the only permitted ways to move the display by Friday. The van is available and within budget.
+
+<details>
+
+<summary>Hint</summary>
+
+First test whether the list of feasible choices is complete. Then ask what the weight restriction eliminates.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+In the first version, the truck gives a third permitted option. Renting a van could still be reasonable, but the argument has not established that it is required. In the second version, the stated constraints exhaust the permitted methods. The weight eliminates hand carrying. Meeting the stated transport requirement therefore requires the van.
+
+</details>
+:::
+
+## 4.9 Repairing arguments and qualifying conclusions
+
+Suppose a manager tells you, “This report overstates what we know. Please fix it.” You could delete every claim that involves uncertainty. You would also lose much of what makes the report useful.
+
+Instead, identify the precise step that needs attention. Sometimes the writer has evidence for a narrower claim. Sometimes the needed fact is readily available. Sometimes you can tell the reader exactly what the conclusion depends on and leave the condition visible.
+
+::: reference-box
+| Repair | When to use it | Example |
+|------------------------|------------------------|------------------------|
+| Narrow the conclusion | The evidence settles a smaller question. | “A has the lower annual fee.” |
+| State a condition | A deciding fact is unknown, but you can specify what would be enough. | “A costs less overall if its extra maintenance charges stay below 40 dollars.” |
+| Supply verified evidence | A missing fact can be checked. | “The plans cover the same service and the written quotes include all charges. A totals 130 dollars and B totals 160.” |
+| Qualify a prediction | A relevant pattern supports an expectation with exceptions. | “With the usual crew and route, I expect a departure before sunset.” |
+:::
+
+### Worked example 11 · Keep the useful part of the claim
+
+> Our tutoring center answered every question within a day last week. You will get an answer within a day if you write today.
+
+A cautious editor proposes, “The tutoring center exists.” This is easy to defend and almost useless to the person deciding whether to write.
+
+A better revision preserves the recent record and distinguishes it from the forecast.
+
+> Last week the center answered every question within a day. If this week’s staffing and workload are similar, I would expect a reply within a day. If your deadline is firm, check whether the center offers a guaranteed response time.
+
+The revision has kept the reason for writing and made the uncertainty visible. It also tells the reader which fact matters if a delay would be costly.
+
+::: practice-box
+### Practice 11 · The tempting repair
+
+A manager writes, “We received no complaints about the new chairs, so everyone liked them.” Consider three revisions.
+
+1.  Everyone who disliked the chairs would certainly have complained. Therefore, everyone liked them.
+2.  We received no complaints about the new chairs during the first week.
+3.  Eighteen of the twenty users described the chairs as comfortable on a questionnaire.
+
+The only record you have is the first week’s complete complaint log, which contains no chair complaints. Which revision can you publish now? What are the problems with the others? Would revision 1 establish the original conclusion even if you verified the added premise?
+
+<details>
+
+<summary>Hint</summary>
+
+A person might feel indifferent about a chair. Use the exact negation of “liked” from Module 02. Also ask where the questionnaire came from.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Revision 2 accurately reports the available evidence. Revision 3 introduces a questionnaire we have never seen. Even if the survey existed, comfort and overall liking might differ.
+
+Revision 1 adds an unsupported rule. Even granting it for the relevant users and week, the absence of complaints would exclude dislike. An indifferent user might neither like nor dislike the chairs. To guarantee the original conclusion from this log, we would need a rule covering everyone who did not like the chairs, including indifferent users, and a reason to believe they would all have complained through the recorded channel during the week.
+
+</details>
+:::
+
+## 4.10 Integrated practice
+
+These two cases bring together the first four modules. For each case, write a short response before opening the solution. Include at least one sentence you would be comfortable sending to the person who requested your judgment.
+
+::: practice-box
+### Case A · The four proposals
+
+Return to the project competition. There are 200 proposals and exactly one winner. Every winning proposal in this round included a budget. Only four proposals included a budget, and yours is one of them.
+
+The director now confirms that all four budgeted proposals reached the final round. For the previous six years, the winner was the proposal with the highest score in a preliminary technical review. This year the same reviewers used the same preliminary criteria. Your proposal earned the highest preliminary score, with no tie.
+
+Your teammate drafts a message to the department.
+
+> We won. Every previous winner for six years led the technical review, and this year we led it. The other teams can stop preparing.
+
+1.  Explain what the budget information establishes. Does it establish that each finalist had an equal chance?
+
+2.  Identify the unstated connection between earlier competitions and this one. Give a possible outcome that preserves all the facts but defeats the claim that you won.
+
+3.  Write the strongest message you would send on the evidence so far. Address the advice to the other teams.
+
+4.  Consider two new reports **separately**. For each, explain which part of your message should change.
+
+    - **Report A.** The director verifies that this year’s winner was selected by a rule awarding the prize to the sole highest preliminary scorer, and that the rule was followed.
+    - **Report B.** The director verifies that this year the preliminary scores were discarded after shortlisting. A fair drawing among the four finalists selected the winner. No result has been disclosed to you.
+
+<details>
+
+<summary>Hint</summary>
+
+Separate three questions. Who could have won? What reason favors your team? What rule, if any, makes the result unavoidable? For the recommendation, consider what a team might lose by stopping too early.
+
+</details>
+
+<details>
+
+<summary>Solution and sample reasoning</summary>
+
+The budget requirement excludes 196 proposals. The count of four does not establish equal chances. A judging rule that favors one proposal and a fair drawing both fit the original facts.
+
+The teammate assumes that the past connection between leading the review and winning carries over to this year. Similar reviewers and criteria give us a reason to take the pattern seriously. The final decision procedure could still have changed. A panel could select the second-ranked proposal for its lower cost, or a drawing could select another finalist. Neither possibility changes any earlier score.
+
+One defensible message is “We are among four finalists and have the highest preliminary score. The leader won in each of the last six years, so we have reason to be optimistic if the final selection process is comparable. We have no confirmation of the result. I would keep preparing if missing the next deadline would be costly.”
+
+Report A supplies a verified rule and confirms its application. The unique top score now establishes victory. Whether the other teams should stop preparing also depends on whether anyone besides the winner still has duties.
+
+Report B removes the preliminary score as a reason to favor your team over the other finalists. Each had a one-in-four chance in the drawing. The drawing has already taken place, so the winner is settled even though you have not learned the name. The budget and shortlist information still stand.
+
+</details>
+:::
+
+::: practice-box
+### Case B · Should the department open another section?
+
+In Module 01, the first 40 evening seats filled in three hours. Eighteen additional students joined the waiting list. In Module 02 we learned that, by Friday, ten of those 18 had evening seats, two could attend their assigned afternoon section and six could not attend their assigned afternoon section.
+
+The chair receives this recommendation.
+
+> We should open another evening section. Eighteen students needed seats, and our only other choice is to make all 18 wait until next year.
+
+The department has a standing policy for this exercise.
+
+> If at least six students still lack a section they can attend, the department must offer the proposed additional section whenever all affected students can attend it and both a qualified instructor and a suitable room are available.
+
+Assume the policy applies to this course. The proposed section meets at 6 p.m. All six students with conflicts have confirmed that they can attend then. A suitable room is available. No one has checked instructor availability.
+
+1.  Reconstruct the argument in the message to the chair. Which count matters under the policy? Explain why *has a seat* and *has a section the student can attend* yield different answers.
+2.  Identify a problem with the proposed list of alternatives. Distinguish an option worth investigating from an option known to work.
+3.  Does the policy already require the proposed section on the information available? Write a short recommendation that the chair could act on now.
+4.  A qualified instructor confirms availability for the proposed section. What changes?
+5.  In a separate version, suppose the instructor is unavailable and no other qualified instructor is free at 6 p.m. Does the policy require the department to make the six students wait until next year?
+
+<details>
+
+<summary>Hint</summary>
+
+Write down each condition in the policy. Mark each one as established, contradicted or unresolved. Which conclusion does the policy actually promise when all the conditions hold?
+
+</details>
+
+<details>
+
+<summary>Solution and sample reasoning</summary>
+
+The writer recommends another evening section on the strength of the original waiting list and an asserted lack of alternatives. All 18 have an enrollment record. Six still lack a usable section. The policy counts those six. The original figure remains historically accurate but gives the wrong answer to the current staffing question.
+
+The claim that all 18 must otherwise wait is already contradicted by the 12 usable placements. For the remaining six, the department might investigate a different meeting time or an increase in existing evening capacity. Naming either possibility does not establish that it is feasible.
+
+The count, proposed time and room satisfy their respective conditions. Instructor availability is unresolved. A suitable message is “Six students still need a section they can attend. All six can attend at 6 p.m. and we have a room. Please check instructor availability. If a qualified instructor is available, the policy requires us to offer the additional section.”
+
+Once the instructor confirms, every listed condition holds and the requirement follows. In the separate version with no instructor, this rule no longer establishes an obligation to offer the 6 p.m. section. It says nothing about a mandatory year-long wait. We would need to examine other arrangements and any other applicable rules.
+
+</details>
+:::
+
+## 4.11 Summary and mastery checklist
+
+At the beginning of this chapter, the budget fact narrowed a competition of 200 proposals to four. The preliminary scores gave the team a reason for optimism. A verified selection rule could turn that expectation into a deduction. A fair drawing could remove the advantage entirely.
+
+A useful response to your teammate should change as those facts change. So should the particular reason you give for your response.
+
+Before the first midterm, check that you can do each of the following without opening a solution.
+
+- Identify a writer’s actual conclusion, including words that limit its strength.
+- Supply a plausible missing premise and label it as your own reconstruction.
+- Deny a proposed assumption exactly and identify which step depends on it.
+- Explain why a sufficient addition may be stronger than the argument requires.
+- Give an example of a prediction that is reasonable even though it can fail.
+- Identify which part of an argument a new fact strengthens or weakens.
+- Explain why a circular argument can be valid and still unhelpful.
+- Distinguish a genuine two-option choice from one that omits a feasible alternative.
+- Repair an overstatement without inventing facts or discarding useful evidence.
+
+**Before Blackboard practice**, consider a final exchange.
+
+> “We should believe the report. Three different newsletters say exactly the same thing.”
+
+> “I checked. All three newsletters copied the same paragraph from the same press release.”
+
+What part of the first speaker’s reasoning has changed? Can you now conclude that the report is false?
+
+<details>
+
+<summary>Check your answer</summary>
+
+The first speaker may have been treating three publications as three independent checks. The shared paragraph gives us a reason to question that assumption. There are still three publications, but we have traced this particular statement to one source. The release might be accurate or inaccurate. We need to find out what the original author observed and whether anyone else checked it independently.
+
+</details>
+
+Complete the Module 04 practice in Blackboard. For one item you missed or found difficult, write a short revision that would make a tempting wrong answer correct. Identify exactly which fact or word you changed.
+
+For the midterm, try approaching an unfamiliar passage without looking at its chapter heading. State the claim, fix the meaning of its key terms, test the inference and decide what to keep or revise. In Module 05, we will follow a claim back to its source and ask how many independent observations we really have.

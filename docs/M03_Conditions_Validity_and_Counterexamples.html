@@ -1,0 +1,1463 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.20">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Conditions, validity, and counterexamples – COURSE</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-17888a1159294d3eb470f19f6f52f5a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-7f2fd26b669c19c010417720255ddf26.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./M01_Claims_Reasons_and_Conclusions.html">Lectures</a></li><li class="breadcrumb-item"><a href="./M03_Conditions_Validity_and_Counterexamples.html">Conditions, validity, and counterexamples</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">COURSE</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Course Info</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Course Template</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./conventions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Content Conventions</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Lectures</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M01_Claims_Reasons_and_Conclusions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Claims, reasons, and conclusions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M02_Meaning_Precision_and_Scope.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Meaning, precision, and scope</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M03_Conditions_Validity_and_Counterexamples.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Conditions, validity, and counterexamples</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M04_Assumptions_and_Argument_Repair.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Assumptions and argument repair</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M05_Sources_Credibility_and_Corroboration.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Sources, credibility, and corroboration</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#what-does-an-invitation-establish" id="toc-what-does-an-invitation-establish" class="nav-link active" data-scroll-target="#what-does-an-invitation-establish">3.1 What does an invitation establish?</a></li>
+  <li><a href="#conditional-statements" id="toc-conditional-statements" class="nav-link" data-scroll-target="#conditional-statements">3.2 Conditional statements</a></li>
+  <li><a href="#necessary-and-sufficient-conditions" id="toc-necessary-and-sufficient-conditions" class="nav-link" data-scroll-target="#necessary-and-sufficient-conditions">3.3 Necessary and sufficient conditions</a></li>
+  <li><a href="#if-only-if-and-if-and-only-if" id="toc-if-only-if-and-if-and-only-if" class="nav-link" data-scroll-target="#if-only-if-and-if-and-only-if">3.4 If, only if, and if and only if</a></li>
+  <li><a href="#the-converse-inverse-and-contrapositive" id="toc-the-converse-inverse-and-contrapositive" class="nav-link" data-scroll-target="#the-converse-inverse-and-contrapositive">3.5 The converse, inverse, and contrapositive</a></li>
+  <li><a href="#valid-and-invalid-forms-of-inference" id="toc-valid-and-invalid-forms-of-inference" class="nav-link" data-scroll-target="#valid-and-invalid-forms-of-inference">3.6 Valid and invalid forms of inference</a></li>
+  <li><a href="#constructing-counterexamples" id="toc-constructing-counterexamples" class="nav-link" data-scroll-target="#constructing-counterexamples">3.7 Constructing counterexamples</a></li>
+  <li><a href="#truth-validity-and-soundness" id="toc-truth-validity-and-soundness" class="nav-link" data-scroll-target="#truth-validity-and-soundness">3.8 Truth, validity, and soundness</a></li>
+  <li><a href="#integrated-practice" id="toc-integrated-practice" class="nav-link" data-scroll-target="#integrated-practice">3.9 Integrated practice</a></li>
+  <li><a href="#summary-and-mastery-checklist" id="toc-summary-and-mastery-checklist" class="nav-link" data-scroll-target="#summary-and-mastery-checklist">3.10 Summary and mastery checklist</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./M01_Claims_Reasons_and_Conclusions.html">Lectures</a></li><li class="breadcrumb-item"><a href="./M03_Conditions_Validity_and_Counterexamples.html">Conditions, validity, and counterexamples</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Conditions, validity, and counterexamples</h1>
+<p class="subtitle lead">Module 03 · Reasoning and evidence</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="what-does-an-invitation-establish" class="level2">
+<h2 class="anchored" data-anchor-id="what-does-an-invitation-establish">3.1 What does an invitation establish?</h2>
+<p>Your friend Ellis has been training for a regional race. On Monday the organizers publish a short announcement.</p>
+<blockquote class="blockquote">
+<p>Every runner who met the qualifying time received an invitation to the race.</p>
+</blockquote>
+<p>On Tuesday Ellis sends you a photograph of an invitation with a handwritten note. “See you at the starting line!”</p>
+<p>You start to type, “Congratulations on beating the qualifying time!” Before you send the message, a teammate asks whether anyone has seen Ellis’s time.</p>
+<p>You know the invitation is genuine. You also know the organizers’ announcement is accurate. Would you send your message as written?</p>
+<p>Take a moment to write down three things.</p>
+<ol type="1">
+<li>What does the announcement promise about a runner who met the qualifying time?</li>
+<li>What does it tell you about a runner who received an invitation?</li>
+<li>What would you congratulate Ellis on if you wanted to say only what you could establish?</li>
+</ol>
+<p>Save your answers. We will see the invitation records later in the chapter. For now, consider two possible events.</p>
+<p>At the first event, the organizers invite everyone who meets the qualifying time and nobody else. At the second, they also invite a few runners who raised money for a local charity. The announcement could appear, word for word, on either event’s website.</p>
+<p>You might already see a problem with your message. There is also a second problem hiding in the word <em>beating</em>. If the qualifying time is 45 minutes and a time of exactly 45 minutes qualifies, would you know that Ellis ran faster than 45 minutes even if you knew that Ellis qualified?</p>
+<p>One sentence can ask the evidence to do several jobs. We will learn to check each step separately.</p>
+<div class="core-box">
+<p><strong>Can every premise be true while the conclusion is false?</strong></p>
+<p>If you can describe even one such situation, you have shown that the premises do not guarantee the conclusion.</p>
+</div>
+<section id="how-to-work-through-this-chapter" class="level3">
+<h3 class="anchored" data-anchor-id="how-to-work-through-this-chapter">How to work through this chapter</h3>
+<p>For each problem, write the rule on one line and the facts about the particular case underneath it. Leave a little room for a possible exception or a second example. A short list of names and check marks will often be enough.</p>
+<p>Unless a problem asks you to evaluate a rule against records, take the rule as true for every case in its stated group. Treat each outcome as settled, even when you have not yet learned which outcome occurred. A missing record and a confirmed negative result are different pieces of information.</p>
+<p>By the end of this chapter, you should be able to</p>
+<ul>
+<li>identify what a conditional statement rules out,</li>
+<li>distinguish a necessary condition from a sufficient one,</li>
+<li>translate statements containing <em>if</em>, <em>only if</em> and <em>if and only if</em>,</li>
+<li>decide which conclusions a rule and a case fact justify,</li>
+<li>construct a counterexample that preserves every premise, and</li>
+<li>evaluate the reasoning in an argument separately from the accuracy of its premises.</li>
+</ul>
+</section>
+</section>
+<section id="conditional-statements" class="level2">
+<h2 class="anchored" data-anchor-id="conditional-statements">3.2 Conditional statements</h2>
+<p>A <strong>conditional statement</strong> connects a condition to a consequence. One familiar way to express it is “If the condition holds, then the consequence holds.”</p>
+<blockquote class="blockquote">
+<p>If a parcel was sent by express service, it received a tracking number.</p>
+</blockquote>
+<p>The condition is that the parcel was sent by express service. The consequence is that it received a tracking number. You may see these two parts called the <strong>antecedent</strong> and the <strong>consequent</strong>, respectively.</p>
+<p>Imagine you have been asked to audit this claim for yesterday’s shipments. A colleague hands you the following records.</p>
+<section id="worked-example-1-the-tracking-audit" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-1-the-tracking-audit">Worked example 1 · The tracking audit</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Parcel</th>
+<th>Sent by express service</th>
+<th>Received a tracking number</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>D</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p>Start with parcel A. The sender paid for express service, and the parcel received a number. So far, the record agrees with the claim.</p>
+<p>Parcel B also received a number. Perhaps customers can purchase tracking separately. We do not need to know how B got its number to decide whether it violates the claim. The claim promises tracking for express parcels and leaves other parcels free to have it too.</p>
+<p>Parcel C received no tracking number. Since it went by another service, the promise about express parcels does not cover it.</p>
+<p>Parcel D is the one to flag. It was sent by express service and received no tracking number. The records show that the claim about yesterday’s shipments is false.</p>
+<div class="core-box">
+<p>A rule of the form <strong>If P, then Q</strong> rules out a case in which <strong>P holds and Q fails</strong>. To check a claim that the rule held for every member of a group, look for a member with that combination.</p>
+</div>
+</section>
+<section id="a-little-notation" class="level3">
+<h3 class="anchored" data-anchor-id="a-little-notation">A little notation</h3>
+<p>We will occasionally abbreviate “If P, then Q” as <strong>P → Q</strong>. The letters stand for complete statements about the same case. In the audit, P means “This parcel was sent by express service” and Q means “This parcel received a tracking number.”</p>
+<p>Read the arrow aloud as <em>if … then</em>. It points from the condition that gives you a guarantee to what you are guaranteed.</p>
+<p>The arrow by itself makes no claim about timing or cause. For example, if a date is a Friday, then it is a weekday. Friday does not cause the date to become a weekday. The relationship follows from how we classify days.</p>
+<div class="note-box">
+<p>A promise in a policy and a report about what actually happened deserve separate treatment. Parcel D could show that someone failed to follow a policy while the policy itself remains in force. In the audit, we tested a claim about shipments that had already occurred.</p>
+</div>
+</section>
+<section id="practice-1-which-record-deserves-attention" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-1-which-record-deserves-attention">Practice 1 · Which record deserves attention?</h3>
+<p>A gallery reports that every painting lent to another museum last year was photographed before it left. You can request one complete file at a time.</p>
+<ol type="1">
+<li>A painting that never left the gallery and has no photograph.</li>
+<li>A painting lent to a museum in March whose first photograph was taken when it returned in June.</li>
+<li>A painting photographed in January that stayed at the gallery all year.</li>
+</ol>
+<p>Which record refutes the report? Rewrite the report’s exact negation without mentioning any particular painting.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Identify both what brings a painting into the group and when the photograph had to be taken.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Record 2 supplies a loan to another museum with no photograph before departure. The exact negation is “At least one painting lent to another museum last year was not photographed before it left.” A later photograph cannot satisfy the timing requirement. The other two paintings fall outside the group.</p>
+</details>
+</section>
+</section>
+<section id="necessary-and-sufficient-conditions" class="level2">
+<h2 class="anchored" data-anchor-id="necessary-and-sufficient-conditions">3.3 Necessary and sufficient conditions</h2>
+<p>Suppose a scholarship office tells you that every recipient submitted an application. A friend says, “I submitted mine, so I must have received a scholarship.”</p>
+<p>An application is required for the award. The office has said nothing about how many applicants it selected. To describe the difference, we use two terms.</p>
+<p>A <strong>necessary condition</strong> for an outcome is something that must hold for that outcome to occur. Without it, the outcome is impossible under the rule.</p>
+<p>A <strong>sufficient condition</strong> for an outcome is something that, by itself, guarantees that outcome under the rule.</p>
+<section id="worked-example-2-an-honors-thesis" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-2-an-honors-thesis">Worked example 2 · An honors thesis</h3>
+<p>A college has verified the following statement about last year’s graduates.</p>
+<blockquote class="blockquote">
+<p>Every graduate who received honors completed a thesis.</p>
+</blockquote>
+<p>Ask two questions about these graduates.</p>
+<p><strong>Could someone receive honors without completing a thesis?</strong> No.&nbsp;Such a graduate would contradict the statement. Completing a thesis was necessary for receiving honors.</p>
+<p><strong>Does completing a thesis guarantee honors?</strong> The statement leaves that open. It allows a graduate who completed a thesis and fell short of an additional grade requirement. It also allows a class in which every thesis writer happened to receive honors.</p>
+<p>Now turn the question around. Suppose your task is to identify someone who completed a thesis. You know that Jo received honors. Is that enough information? Yes. Receiving honors is sufficient evidence of thesis completion under the given rule.</p>
+<div class="core-box">
+<p>For the rule <strong>P → Q</strong>, P is <strong>sufficient for</strong> Q, and Q is <strong>necessary for</strong> P. These are two ways of reading the same rule.</p>
+<p>Always finish the phrase. Necessary <em>for what</em>? Sufficient <em>for what</em>?</p>
+</div>
+<p>Here is a useful way to remember the direction. If you want to know whether something is necessary, try taking it away. If you want to know whether something is sufficient, try keeping it and losing the proposed outcome.</p>
+</section>
+<section id="worked-example-3-a-requirement-can-be-both" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-3-a-requirement-can-be-both">Worked example 3 · A requirement can be both</h3>
+<p>For one exhibition, a photograph was included exactly when it received at least four votes from the selection panel. There were no other criteria or exceptions.</p>
+<p>Three votes cannot get a photograph into the exhibition. Four votes guarantee inclusion. Reaching the threshold was both necessary and sufficient.</p>
+<p>Compare this with a second exhibition. Its organizers say that every included photograph received at least four votes. You know what happened to a photograph with three votes. Can you determine what happened to one with five?</p>
+<p>You cannot. The second announcement gives only the requirement for inclusion. The organizers might have applied a second criterion. You would need evidence of the reverse rule to make the same prediction you could make for the first exhibition.</p>
+</section>
+<section id="practice-2-a-language-certificate" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-2-a-language-certificate">Practice 2 · A language certificate</h3>
+<p>Every student who joined an exchange completed a language assessment. Both Mara and Lee completed the assessment. Mara joined the exchange. Lee applied but was turned down.</p>
+<p>Was completing the assessment necessary for joining? Was it sufficient? Which information settles each answer?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Use the general statement for one answer and a specific student for the other.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Completion was necessary because every participant completed the assessment. Lee establishes that it was insufficient. Lee completed it and still did not join. Mara’s experience is consistent with both answers, but her case alone could establish neither general rule.</p>
+</details>
+</section>
+<section id="practice-3-one-way-evidence" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-3-one-way-evidence">Practice 3 · One-way evidence</h3>
+<p>A warehouse manager confirms that every refrigerated crate carried a blue tag. You have no other information about the tagging system.</p>
+<ol type="1">
+<li>Is refrigeration sufficient to establish that a crate carried a blue tag?</li>
+<li>Is refrigeration necessary for a crate to have carried a blue tag?</li>
+<li>What record would settle the second question against necessity while preserving the manager’s statement?</li>
+</ol>
+<details>
+<summary>
+Hint
+</summary>
+<p>Consider adding a blue tag to a crate of books that traveled at room temperature.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Yes to the first question. The manager explicitly guarantees a tag for every refrigerated crate. The second question is unresolved. The manager might reserve blue tags for refrigerated crates or use them more widely. One blue-tagged crate that was never refrigerated would show that refrigeration was unnecessary for having the tag.</p>
+</details>
+</section>
+</section>
+<section id="if-only-if-and-if-and-only-if" class="level2">
+<h2 class="anchored" data-anchor-id="if-only-if-and-if-and-only-if">3.4 If, only if, and if and only if</h2>
+<p>Read the following two rules about a completed round of applications.</p>
+<blockquote class="blockquote">
+<p>An applicant received a travel grant <strong>if</strong> the applicant gave a presentation.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>An applicant received a travel grant <strong>only if</strong> the applicant gave a presentation.</p>
+</blockquote>
+<p>Imagine that you gave a presentation. Under the first rule, you can count on the grant. Under the second rule, you have met a requirement. You may still have gone home empty-handed.</p>
+<p>Why does one word make such a difference? Try saying the second sentence as “Only presenters received grants.” Who do you know something about for certain? Pick anyone who received a grant. That person must have presented.</p>
+<section id="worked-example-4-read-the-rule-from-a-record" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-4-read-the-rule-from-a-record">Worked example 4 · Read the rule from a record</h3>
+<p>Let P mean “The applicant presented” and G mean “The applicant received a grant.”</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Wording</th>
+<th>Rule</th>
+<th>A record that would violate it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>G if P</td>
+<td>P → G</td>
+<td>A presenter without a grant</td>
+</tr>
+<tr class="even">
+<td>G only if P</td>
+<td>G → P</td>
+<td>A grant recipient who did not present</td>
+</tr>
+<tr class="odd">
+<td>G if and only if P</td>
+<td>Both directions</td>
+<td>Either of the records above</td>
+</tr>
+</tbody>
+</table>
+<p>The last form is called a <strong>biconditional</strong>. It makes two promises. Every presenter received a grant, and every grant recipient presented. When those promises both hold, you can start with either fact and infer the other.</p>
+<div class="reference-box">
+<p>When the direction is hard to see, replace the letters with people or objects.</p>
+<ul>
+<li><strong>A if B.</strong> Start with someone who has B. That person must have A.</li>
+<li><strong>A only if B.</strong> Start with someone who has A. That person must have B.</li>
+<li><strong>A if and only if B.</strong> Check both promises separately.</li>
+</ul>
+<p>Then name one case that the original wording would forbid. Compare it with the case your translation forbids.</p>
+</div>
+</section>
+<section id="practice-4-two-grant-files" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-4-two-grant-files">Practice 4 · Two grant files</h3>
+<p>The records include a presenter who received no grant and a nonpresenter who received a grant. Test all three rules in the table. Then suppose the second file was a clerical error. The corrected records show that every grant recipient presented. The presenter without a grant remains.</p>
+<p>Which rules are now true?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Use the first file to test the promise made to presenters. Use the second to test the requirement imposed on recipients.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Originally, the first file defeats “G if P” and the second defeats “G only if P.” Either defeats the biconditional. After correction, “G only if P” holds because every recipient presented. “G if P” still fails because one presenter went without a grant. The biconditional therefore still fails.</p>
+</details>
+</section>
+<section id="practice-5-a-change-in-the-handbook" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-5-a-change-in-the-handbook">Practice 5 · A change in the handbook</h3>
+<p>A handbook says, “A student is eligible for the exhibition only if the student has submitted a portfolio.” An editor replaces it with “Every student who submits a portfolio is eligible for the exhibition.”</p>
+<p>Find one student record that the original wording allows and the revision forbids. Then find one the revision allows and the original forbids.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Try a student who submits a portfolio but misses a separate deadline. Then consider an eligible student with no portfolio.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>A student who submitted a portfolio but is ineligible fits the original and violates the revision. An eligible student without a portfolio violates the original and fits the revision. The editor reversed the rule. If the intention is to preserve the original, write “Every eligible student has submitted a portfolio.”</p>
+</details>
+</section>
+</section>
+<section id="the-converse-inverse-and-contrapositive" class="level2">
+<h2 class="anchored" data-anchor-id="the-converse-inverse-and-contrapositive">3.5 The converse, inverse, and contrapositive</h2>
+<p>Consider an identification rule for a collection of books.</p>
+<blockquote class="blockquote">
+<p>If a book belongs to the rare collection, then it has a catalog number.</p>
+</blockquote>
+<p>We can change this rule by reversing its direction, denying both parts, or doing both. Each result has a name. The question worth asking about each new sentence is whether it says anything different about the books.</p>
+<section id="worked-example-5-the-book-without-a-number" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-5-the-book-without-a-number">Worked example 5 · The book without a number</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Form</th>
+<th>Statement about a book</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Original</td>
+<td>If it is rare-collection material, it has a catalog number.</td>
+</tr>
+<tr class="even">
+<td>Converse</td>
+<td>If it has a catalog number, it is rare-collection material.</td>
+</tr>
+<tr class="odd">
+<td>Inverse</td>
+<td>If it is outside the rare collection, it has no catalog number.</td>
+</tr>
+<tr class="even">
+<td>Contrapositive</td>
+<td>If it has no catalog number, it is outside the rare collection.</td>
+</tr>
+</tbody>
+</table>
+<p>A librarian finds an ordinary circulating copy of a popular novel with a catalog number. The book has a number and lies outside the rare collection. It defeats both the converse and the inverse. The original rule has no difficulty with that book.</p>
+<p>Now imagine a volume with no catalog number. Could it belong to the rare collection while the original rule holds? If it did, it would be a rare-collection book missing its promised number. So we can conclude it lies outside the rare collection. That is the contrapositive.</p>
+<div class="core-box">
+<p>The <strong>contrapositive</strong> reverses the direction and negates both parts. It is equivalent to the original rule because the same case would defeat both.</p>
+<p>The <strong>converse</strong> reverses the direction. The <strong>inverse</strong> negates both parts without reversing them. These two are equivalent to each other. Either would require additional justification if all you have is the original rule.</p>
+</div>
+</section>
+<section id="the-inverse-and-the-negation-answer-different-questions" class="level3">
+<h3 class="anchored" data-anchor-id="the-inverse-and-the-negation-answer-different-questions">The inverse and the negation answer different questions</h3>
+<p>The inverse is another general rule. To deny the original rule about the collection, you need a single rare-collection book without a number. You learned this move in Module 02 when you denied an <em>all</em> statement.</p>
+<p>Compare “Every book outside the rare collection lacks a number” with “At least one rare-collection book lacks a number.” The first sentence concerns books outside the group the original rule covers. The second locates a failure inside that group.</p>
+</section>
+<section id="practice-6-a-threshold-with-an-edge" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-6-a-threshold-with-an-edge">Practice 6 · A threshold with an edge</h3>
+<p>A completed inspection report states, “If a tank held at least 80 liters at noon, its indicator was green at noon.”</p>
+<p>Write the contrapositive. An indicator was red at noon and could show only one color. Could that tank have held exactly 80 liters at noon? What about 79.9 liters?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Negate “at least 80” before changing the direction. Test your wording at 80 itself.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>If a tank’s indicator was not green at noon, it held less than 80 liters at noon. Exactly 80 would trigger the green requirement and is ruled out. A value of 79.9 is compatible with the record. Nothing here determines the exact amount.</p>
+</details>
+</section>
+</section>
+<section id="valid-and-invalid-forms-of-inference" class="level2">
+<h2 class="anchored" data-anchor-id="valid-and-invalid-forms-of-inference">3.6 Valid and invalid forms of inference</h2>
+<p>An argument is <strong>deductively valid</strong> when it is impossible for all its premises to be true and its conclusion false. An argument is <strong>invalid</strong> when there is at least one way for that combination to occur.</p>
+<p>Validity is a claim about what the premises guarantee. A neighbor might give you very good reasons to expect rain this evening while admitting that clear skies remain possible. The neighbor may have made a reasonable prediction. A guarantee would be a stronger claim. In this section we are testing guarantees.</p>
+<section id="worked-example-6-four-applications-of-one-rule" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-6-four-applications-of-one-rule">Worked example 6 · Four applications of one rule</h3>
+<p>A music festival reports that every performer received a backstage pass. Assume this is true and consider four people separately.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Additional fact</th>
+<th>Proposed conclusion</th>
+<th>Does it follow?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Noor performed.</td>
+<td>Noor received a pass.</td>
+<td>Yes. The rule applies directly.</td>
+</tr>
+<tr class="even">
+<td>Sam received no pass.</td>
+<td>Sam did not perform.</td>
+<td>Yes. Apply the contrapositive.</td>
+</tr>
+<tr class="odd">
+<td>Vic received a pass.</td>
+<td>Vic performed.</td>
+<td>Unresolved. A crew member might also receive a pass.</td>
+</tr>
+<tr class="even">
+<td>Ruth did not perform.</td>
+<td>Ruth received no pass.</td>
+<td>Unresolved. Ruth could be a crew member with a pass.</td>
+</tr>
+</tbody>
+</table>
+<p>What would make the last two conclusions follow? Suppose the organizers supplied another fact, “Only performers received backstage passes.” That would give us the reverse rule. The first two conclusions would still follow, and now the last two would follow as well.</p>
+<div class="reference-box">
+<p>Given <strong>P → Q</strong>, here are four common moves. Focus on the starting fact and the proposed conclusion. The names help you recognize the forms in other readings.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Start with</th>
+<th>Infer</th>
+<th>Assessment</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P</td>
+<td>Q</td>
+<td>Valid. Applying the rule, or <em>modus ponens</em>.</td>
+</tr>
+<tr class="even">
+<td>Q is false</td>
+<td>P is false</td>
+<td>Valid. Applying the contrapositive, or <em>modus tollens</em>.</td>
+</tr>
+<tr class="odd">
+<td>Q</td>
+<td>P</td>
+<td>Invalid in general. Affirming the consequent.</td>
+</tr>
+<tr class="even">
+<td>P is false</td>
+<td>Q is false</td>
+<td>Invalid in general. Denying the antecedent.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="note-box">
+<p>The last two rows classify forms of reasoning. In a particular case, Vic could actually have performed and Ruth could actually have received no pass. We need more information to determine those facts. We already have enough information to judge the two inferences as invalid.</p>
+</div>
+</section>
+<section id="worked-example-7-following-a-short-chain" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-7-following-a-short-chain">Worked example 7 · Following a short chain</h3>
+<p>A shipping office verifies two rules for a completed batch.</p>
+<ol type="1">
+<li>Every order containing glass went into a padded carton.</li>
+<li>Every padded carton received a handling label.</li>
+</ol>
+<p>You learn that order 52 shipped without a handling label. Assume one carton per order. What can you establish about its contents?</p>
+<p>Start with the second rule. If the carton had been padded, it would have received a label. The confirmed absence of the label rules out a padded carton. Now apply the first rule. If the order had contained glass, its carton would have been padded. The order therefore contained no glass.</p>
+<p>Suppose instead that you learn only that order 53 received a label. It could contain glass. It could also contain a framed fabric sample shipped in a padded carton. The two rules remain intact in either case.</p>
+</section>
+<section id="practice-7-a-museum-badge" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-7-a-museum-badge">Practice 7 · A museum badge</h3>
+<p>Every volunteer at a museum event wore a silver badge. Consider each record separately.</p>
+<ol type="1">
+<li>Chris wore a silver badge.</li>
+<li>Dani did not wear a silver badge.</li>
+<li>Eli volunteered.</li>
+<li>Fran attended as a visitor and did not volunteer.</li>
+</ol>
+<p>For each person, determine whether you can infer the missing fact about volunteer status or badge use. Give two possibilities for each unresolved case.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Try letting the organizers wear silver badges too. Which of your answers would change if volunteers alone wore them?</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Chris could be a volunteer or a nonvolunteer with a silver badge. Dani could not have volunteered under the stated rule. Eli wore a silver badge. Fran could have received a silver badge or gone without one. If volunteers alone wore silver badges, Chris would have volunteered and Fran would have worn no silver badge.</p>
+</details>
+</section>
+<section id="practice-8-a-missing-line-in-the-record" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-8-a-missing-line-in-the-record">Practice 8 · A missing line in the record</h3>
+<p>A newspaper reports that every article selected for the front page received a second review. Every article receiving a second review was entered in a review register.</p>
+<p>An editor confirms that article K has no entry in the complete register. For article L, the editor has only the first page of the register and sees no entry there. What can the editor conclude about front-page selection for each article?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Decide which article has a confirmed negative result. Then work backward from the register to the review and from the review to selection.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>K received no second review and therefore was not selected for the front page. L could appear later in the register and could have been selected. It could also have gone unreviewed and unselected. A search of one page does not establish absence from the register. The rules are the same for both articles. The available case facts differ.</p>
+</details>
+</section>
+</section>
+<section id="constructing-counterexamples" class="level2">
+<h2 class="anchored" data-anchor-id="constructing-counterexamples">3.7 Constructing counterexamples</h2>
+<p>A <strong>counterexample</strong> shows that a proposed generalization or guarantee fails. What you need to preserve depends on what you are challenging.</p>
+<p>In the parcel audit, we challenged a statement about actual shipments. We needed a record of an actual express parcel without tracking. An invented story about a parcel would give us a reason to check, but it could never establish a failure in yesterday’s batch.</p>
+<p>When we challenge the validity of an argument, the claim under examination is that <em>no possible case</em> has true premises and a false conclusion. Here a carefully constructed hypothetical case is enough.</p>
+<section id="worked-example-8-three-attempts-at-a-counterexample" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-8-three-attempts-at-a-counterexample">Worked example 8 · Three attempts at a counterexample</h3>
+<blockquote class="blockquote">
+<p>Every member of the debate team traveled to the tournament. Jules traveled to the tournament. Therefore, Jules was a member of the debate team.</p>
+</blockquote>
+<p>A student proposes three challenges. Which one works?</p>
+<p><strong>Attempt 1.</strong> A team member had the flu and stayed home.</p>
+<p>That would call the first premise into question if it happened. For the validity test we have to keep that premise true. This attempt breaks it.</p>
+<p><strong>Attempt 2.</strong> Jules was a spectator who watched the tournament online from home and never traveled there.</p>
+<p>That gives us the false conclusion we wanted, but we have lost the second premise. This attempt also fails.</p>
+<p><strong>Attempt 3.</strong> The entire team traveled. Jules traveled with them as the bus driver and was not a member of the team.</p>
+<p>Check each premise. Everyone on the team traveled. Jules traveled. The conclusion about team membership is false. This case works.</p>
+<div class="core-box">
+<p>To construct a counterexample to an inference, <strong>make the conclusion false and keep every premise true in the same situation</strong>. Check the premises one at a time. If you have to change even one of them, try again.</p>
+</div>
+<p>Sometimes a three-line description is easier to check than a paragraph. For the last attempt we could write the entire tournament record for a small team.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Person</th>
+<th>Team member</th>
+<th>Traveled</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alex</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Blair</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Jules</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<p>Notice the job of the first two rows. They make it easy to verify the claim about all team members. The third row gives us the traveler we need.</p>
+</section>
+<section id="practice-9-repair-a-failed-counterexample" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-9-repair-a-failed-counterexample">Practice 9 · Repair a failed counterexample</h3>
+<blockquote class="blockquote">
+<p>Every pie entered in the contest had a number. The apple pie was not entered. Therefore, the apple pie had no number.</p>
+</blockquote>
+<p>A classmate proposes, “An unnumbered cherry pie entered the contest.” Explain why that attempt fails. Then construct a complete example with just two pies that defeats the inference.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Give the apple pie the property the conclusion denies. Keep it out of the contest. Now decide what the other pie needs.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>An unnumbered entry violates the first premise. Instead, let a cherry pie enter with number 14. Give the apple pie number 15 at the bakery and keep it out of the contest. Every entry has a number, the apple pie was never entered, and the apple pie still has a number. Both premises hold while the conclusion fails.</p>
+</details>
+</section>
+<section id="practice-10-a-stronger-challenge" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-10-a-stronger-challenge">Practice 10 · A stronger challenge</h3>
+<blockquote class="blockquote">
+<p>Every finalist submitted a recording. Everyone who submitted a recording received a confirmation. Tori received a confirmation. Therefore, Tori was a finalist.</p>
+</blockquote>
+<p>Construct a counterexample in which Tori actually submitted a recording. Then decide whether adding “Only people who submitted a recording received a confirmation” would repair the argument.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Work backward one step. Even if a confirmation proves submission, does submission prove finalist status?</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Let Ava and Tori both submit recordings and receive confirmations. Ava alone is a finalist. Both rules hold and Tori has a confirmation without being a finalist. The added sentence is also true in this example, so it cannot repair the argument. It gets us back to submission. We still need a connection from submission to finalist status, or another route that establishes Tori’s status.</p>
+</details>
+</section>
+</section>
+<section id="truth-validity-and-soundness" class="level2">
+<h2 class="anchored" data-anchor-id="truth-validity-and-soundness">3.8 Truth, validity, and soundness</h2>
+<p>Imagine checking an argument in two passes. On the first pass, grant the premises temporarily and ask whether the conclusion has to follow. On the second, check those premises against what you know.</p>
+<p>An argument is <strong>sound</strong> when it is valid and every premise is true. A sound argument has a true conclusion. If you discover an unsound argument, you still have to investigate the conclusion separately unless you have other evidence that settles it.</p>
+<section id="worked-example-9-three-arguments-about-the-same-records" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-9-three-arguments-about-the-same-records">Worked example 9 · Three arguments about the same records</h3>
+<p>Here is the entire roster for a training day. Everyone listed has a verified result in both columns.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Trainee</th>
+<th>Completed orientation</th>
+<th>Received a badge</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ana</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Ben</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Cy</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>Dee</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Argument A</strong></p>
+<blockquote class="blockquote">
+<p>Everyone who completed orientation received a badge. Ana completed orientation. Therefore, Ana received a badge.</p>
+</blockquote>
+<p>This applies a rule directly. Both premises agree with the roster, and the argument is sound.</p>
+<p><strong>Argument B</strong></p>
+<blockquote class="blockquote">
+<p>Everyone who received a badge completed orientation. Ben received a badge. Therefore, Ben completed orientation.</p>
+</blockquote>
+<p>This also applies its stated rule directly. If both premises were true, the conclusion would have to be true. The roster shows that the first premise is false. Ben himself is the exception. The argument is valid and unsound, and this particular conclusion is false.</p>
+<p><strong>Argument C</strong></p>
+<blockquote class="blockquote">
+<p>Everyone who completed orientation received a badge. Ana received a badge. Therefore, Ana completed orientation.</p>
+</blockquote>
+<p>The roster confirms both premises and the conclusion. Is the reasoning valid? Cover the orientation column for Ana and imagine replacing her “Yes” with “No.” Keep the rest of the roster unchanged. The claim that all orientation completers received badges still holds, and Ana still received one. Her completion would now be false.</p>
+<p>Dee still completed orientation and received a badge in this hypothetical roster. Ben and Ana both received badges without completing orientation.</p>
+<p>The actual roster tells us Ana completed orientation. The two sentences offered as premises in Argument C do not establish it. When asked to judge validity, use only the stated premises and the meanings of the terms. Information supplied for checking the facts does not automatically become a premise.</p>
+<div class="note-box">
+<p>A counterexample to a general premise can establish that an argument is unsound even when its reasoning is valid. A counterexample to validity must preserve that general premise. Before offering an exception, decide which question you are answering.</p>
+</div>
+</section>
+<section id="worked-example-10-a-true-conclusion-with-a-false-premise" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-10-a-true-conclusion-with-a-false-premise">Worked example 10 · A true conclusion with a false premise</h3>
+<p>Keep the roster and take Argument B. Replace Ben’s name with Ana’s in the second premise and conclusion.</p>
+<blockquote class="blockquote">
+<p>Everyone who received a badge completed orientation. Ana received a badge. Therefore, Ana completed orientation.</p>
+</blockquote>
+<p>The inference is valid. Ana really did complete orientation. The first premise is still false because Ben received a badge without completing orientation. The argument remains unsound.</p>
+<p>Knowing whether the final answer was correct would not let you distinguish this argument from the sound one in Argument A. You need the reasons too.</p>
+</section>
+<section id="practice-11-an-independent-audit" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-11-an-independent-audit">Practice 11 · An independent audit</h3>
+<p>A complete list of three submitted designs shows that Green won a prize and was displayed, Gold was displayed without winning a prize, and Gray was neither displayed nor awarded a prize.</p>
+<p>For each argument, judge validity, truth of the premises, truth of the conclusion and soundness.</p>
+<ol type="1">
+<li>Every prizewinner was displayed. Gray was not displayed. Therefore, Gray did not win a prize.</li>
+<li>Every displayed design won a prize. Gold was displayed. Therefore, Gold won a prize.</li>
+<li>Every prizewinner was displayed. Green was displayed. Therefore, Green won a prize.</li>
+</ol>
+<details>
+<summary>
+Hint
+</summary>
+<p>Look for the direction of each rule before consulting the list. For the third argument, imagine Green and Gold exchanging their prize results while both remain on display.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Argument 1 is valid by the contrapositive. Both premises and the conclusion are true, so it is sound.</p>
+<p>Argument 2 is valid by direct application. Gold makes the general premise false. The display premise is true and the conclusion false. The argument is unsound.</p>
+<p>Argument 3 is invalid. Both stated premises and the conclusion happen to be true. If Gold alone had won, both premises would still hold and Green would not have won. The original argument is unsound because it is invalid.</p>
+</details>
+</section>
+</section>
+<section id="integrated-practice" class="level2">
+<h2 class="anchored" data-anchor-id="integrated-practice">3.9 Integrated practice</h2>
+<p>For these cases, start with your own analysis on paper. Decide which facts you need before reading the hint. If you say that a conclusion is unresolved, describe two possibilities that fit the evidence.</p>
+<section id="case-a-what-to-write-to-ellis" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="case-a-what-to-write-to-ellis">Case A · What to write to Ellis</h3>
+<p>Here is the organizers’ original announcement.</p>
+<blockquote class="blockquote">
+<p>Every runner who met the qualifying time received an invitation to the race.</p>
+</blockquote>
+<p>For this event, a runner meets the qualifying time by finishing the trial in <strong>45 minutes or less</strong>. Each runner completed exactly one trial. Some invitation records have now been released. A question mark means the result has not been released to you.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Runner</th>
+<th>Trial time</th>
+<th>Received an invitation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ellis</td>
+<td>?</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Robin</td>
+<td>45 minutes</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Sol</td>
+<td>47 minutes</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Pat</td>
+<td>?</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p>Take the announcement and the released entries as accurate.</p>
+<ol type="1">
+<li>Which runner settles whether meeting the qualifying time was necessary for an invitation? Was meeting the time sufficient?</li>
+<li>What can you determine about Pat’s trial time? Give the most precise bound you can justify.</li>
+<li>Another runner says, “Sol proves the organizers broke the rule.” Evaluate that criticism. What different rule would Sol’s result refute?</li>
+<li>Give two possible times for Ellis that lead to different conclusions about qualification while preserving every record and the announcement.</li>
+<li>Suppose the organizers now release a verified time of exactly 45 minutes for Ellis. What changes? Revisit the message you planned to send.</li>
+</ol>
+<details>
+<summary>
+Hint
+</summary>
+<p>Write the rule with qualification first. Compare the two rows for Robin and Sol. For Pat, take care when you negate “45 minutes or less.”</p>
+</details>
+<details>
+<summary>
+Solution and sample reasoning
+</summary>
+<p>Meeting the qualifying time was sufficient under the announcement. Sol’s 47-minute time and invitation show that meeting it was unnecessary. Sol refutes “Only runners who met the qualifying time received invitations.” Sol leaves the original announcement intact.</p>
+<p>Pat took more than 45 minutes. A time of exactly 45 would have qualified Pat and required an invitation. The missing time alone would have told us little. The confirmed absence of the invitation and the rule together give us a bound.</p>
+<p>Ellis could have run 44 minutes or 46 minutes. The first time qualifies and the second does not. Both fit the invitation. The verified 45-minute result now establishes qualification, although it does not establish a time faster than the cutoff or tell us why the organizers chose to invite Ellis.</p>
+<p>Before the time was released, “Congratulations on the invitation!” was justified. Afterward, “Congratulations on meeting the qualifying time!” is justified too.</p>
+</details>
+</section>
+<section id="case-b-a-report-for-the-equipment-office" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="case-b-a-report-for-the-equipment-office">Case B · A report for the equipment office</h3>
+<p>A college tried a new equipment loan procedure. The following two sentences are the entire set of rules the office claims it followed last week.</p>
+<blockquote class="blockquote">
+<p>Every overnight loan required a signed checkout form. Every loan with a signed checkout form was entered in the inventory log.</p>
+</blockquote>
+<p>For the audit, interpret the first sentence as a factual claim that every overnight loan actually had a signed form. The complete records are below. Each row represents one loan.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Loan</th>
+<th>Overnight</th>
+<th>Signed form</th>
+<th>Logged</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>D</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p>A colleague submits this summary.</p>
+<blockquote class="blockquote">
+<p>Both rules held. The inventory log therefore gives us the exact list of overnight loans. Next week we should count the logged loans to find out how many overnight loans we made.</p>
+</blockquote>
+<ol type="1">
+<li>Check each of the two original claims against the records. Identify the rows that actually fall under each rule’s condition.</li>
+<li>Under the two rules, what follows from confirmation that a loan was absent from the log? Explain each step.</li>
+<li>Find a counterexample to the colleague’s inference about the exact list. State precisely which direction of the proposed relationship fails.</li>
+<li>The office suggests adding a requirement that only loans with signed forms may appear in the log. Assume next week this rule and both original rules hold without exception. Would the log then give the exact list of overnight loans? Give a possible record that settles your answer.</li>
+<li>Suggest one additional fact about each logged loan that would let staff count overnight loans accurately under the original rules.</li>
+</ol>
+<details>
+<summary>
+Hint
+</summary>
+<p>Separate two questions. Is every overnight loan in the log? Is every loan in the log an overnight loan? Try tracing B and C through the proposed new rule separately.</p>
+</details>
+<details>
+<summary>
+Solution and sample reasoning
+</summary>
+<p>A is the only overnight loan and it has a signed form. A and B have signed forms and are both logged. The original claims hold. Under these rules, absence from the log rules out a signed form. Absence of a signed form then rules out an overnight loan.</p>
+<p>The original rules establish that the log includes every overnight loan. The colleague also needs every logged loan to be overnight. B and C both defeat that reverse claim. The proposed method would count three overnight loans when there was only one.</p>
+<p>The new rule would exclude a loan like C. A loan like B could still be logged with a signed form even though it was returned the same day. For a complete possible next week, imagine that the only two loans look exactly like A and B. All three rules hold and the log still overcounts overnight loans.</p>
+<p>One solution is to record a verified overnight status for each logged loan. The original rules guarantee coverage, and the added field lets staff count just the overnight entries. The rules by themselves guarantee nothing about next week unless they continue to hold.</p>
+</details>
+</section>
+</section>
+<section id="summary-and-mastery-checklist" class="level2">
+<h2 class="anchored" data-anchor-id="summary-and-mastery-checklist">3.10 Summary and mastery checklist</h2>
+<p>The invitation problem changed twice. At first, the announcement left open whether a runner could receive an invitation without qualifying. Sol’s record then settled that general question. Even so, we still needed Ellis’s own result to tell whether Ellis qualified.</p>
+<p>This is a useful distinction to carry into the next chapter. A counterexample may settle a question about a rule while leaving a question about a particular person open.</p>
+<p>Before moving on, check whether you can do each of the following.</p>
+<ul>
+<li>Identify the one combination of facts that violates an if–then rule.</li>
+<li>Explain what is necessary for an outcome and what is sufficient to guarantee it.</li>
+<li>Translate <em>if</em>, <em>only if</em> and <em>if and only if</em> without changing the direction of the rule.</li>
+<li>Write the contrapositive and distinguish it from the converse, inverse and exact negation.</li>
+<li>Apply a rule forward or reason backward from a confirmed absence.</li>
+<li>Show why a missing record may leave an inference unresolved.</li>
+<li>Construct a counterexample with every premise true and the conclusion false.</li>
+<li>Distinguish a counterexample to a premise from a counterexample to validity.</li>
+<li>Judge validity, premise truth, conclusion truth and soundness separately.</li>
+</ul>
+<p><strong>Before Blackboard practice</strong>, consider this argument.</p>
+<blockquote class="blockquote">
+<p>Every winning proposal in this round included a budget. Our proposal included a budget. Therefore, we should expect to win.</p>
+</blockquote>
+<p>The decisions have been made, but you have not seen the results. Suppose all 200 proposals included a budget and only one won. What does this tell you about using a budget to identify the winner? Would your conclusion change if the winner was the only proposal that included a budget?</p>
+<details>
+<summary>
+Check your answer
+</summary>
+<p>In the first case, the budget requirement eliminates none of the 200 proposals. Knowing that yours included a budget gives you no way to distinguish it from the other 199 on that basis. In the second case, the added fact that the winner alone included a budget identifies yours as the winner.</p>
+<p>The original statement about winners is true in both cases. What changes is how much information budget inclusion gives you about a particular proposal. The word <em>expect</em> also raises a new question. What would give us a good reason to believe something even if we could not guarantee it?</p>
+</details>
+<p>Complete the Module 03 practice in Blackboard. On a missed item, write down the particular case that led you to your answer. Check it against each premise before you try again.</p>
+<p>In Module 04, we will examine what to do when an argument leaves a step unstated. Sometimes we can supply a reasonable assumption. Sometimes a smaller change to the conclusion is enough. We will also ask whether the reasons give us grounds to believe a claim even when they fall short of guaranteeing it.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

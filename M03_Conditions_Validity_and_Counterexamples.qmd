@@ -1,0 +1,770 @@
+---
+title: "Conditions, validity, and counterexamples"
+subtitle: "Module 03 · Reasoning and evidence"
+lang: en
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+---
+
+## 3.1 What does an invitation establish?
+
+Your friend Ellis has been training for a regional race. On Monday the organizers publish a short announcement.
+
+> Every runner who met the qualifying time received an invitation to the race.
+
+On Tuesday Ellis sends you a photograph of an invitation with a handwritten note. “See you at the starting line!”
+
+You start to type, “Congratulations on beating the qualifying time!” Before you send the message, a teammate asks whether anyone has seen Ellis’s time.
+
+You know the invitation is genuine. You also know the organizers’ announcement is accurate. Would you send your message as written?
+
+Take a moment to write down three things.
+
+1.  What does the announcement promise about a runner who met the qualifying time?
+2.  What does it tell you about a runner who received an invitation?
+3.  What would you congratulate Ellis on if you wanted to say only what you could establish?
+
+Save your answers. We will see the invitation records later in the chapter. For now, consider two possible events.
+
+At the first event, the organizers invite everyone who meets the qualifying time and nobody else. At the second, they also invite a few runners who raised money for a local charity. The announcement could appear, word for word, on either event’s website.
+
+You might already see a problem with your message. There is also a second problem hiding in the word *beating*. If the qualifying time is 45 minutes and a time of exactly 45 minutes qualifies, would you know that Ellis ran faster than 45 minutes even if you knew that Ellis qualified?
+
+One sentence can ask the evidence to do several jobs. We will learn to check each step separately.
+
+::: core-box
+**Can every premise be true while the conclusion is false?**
+
+If you can describe even one such situation, you have shown that the premises do not guarantee the conclusion.
+:::
+
+### How to work through this chapter
+
+For each problem, write the rule on one line and the facts about the particular case underneath it. Leave a little room for a possible exception or a second example. A short list of names and check marks will often be enough.
+
+Unless a problem asks you to evaluate a rule against records, take the rule as true for every case in its stated group. Treat each outcome as settled, even when you have not yet learned which outcome occurred. A missing record and a confirmed negative result are different pieces of information.
+
+By the end of this chapter, you should be able to
+
+- identify what a conditional statement rules out,
+- distinguish a necessary condition from a sufficient one,
+- translate statements containing *if*, *only if* and *if and only if*,
+- decide which conclusions a rule and a case fact justify,
+- construct a counterexample that preserves every premise, and
+- evaluate the reasoning in an argument separately from the accuracy of its premises.
+
+## 3.2 Conditional statements
+
+A **conditional statement** connects a condition to a consequence. One familiar way to express it is “If the condition holds, then the consequence holds.”
+
+> If a parcel was sent by express service, it received a tracking number.
+
+The condition is that the parcel was sent by express service. The consequence is that it received a tracking number. You may see these two parts called the **antecedent** and the **consequent**, respectively.
+
+Imagine you have been asked to audit this claim for yesterday’s shipments. A colleague hands you the following records.
+
+### Worked example 1 · The tracking audit
+
+| Parcel | Sent by express service | Received a tracking number |
+|--------|-------------------------|----------------------------|
+| A      | Yes                     | Yes                        |
+| B      | No                      | Yes                        |
+| C      | No                      | No                         |
+| D      | Yes                     | No                         |
+
+Start with parcel A. The sender paid for express service, and the parcel received a number. So far, the record agrees with the claim.
+
+Parcel B also received a number. Perhaps customers can purchase tracking separately. We do not need to know how B got its number to decide whether it violates the claim. The claim promises tracking for express parcels and leaves other parcels free to have it too.
+
+Parcel C received no tracking number. Since it went by another service, the promise about express parcels does not cover it.
+
+Parcel D is the one to flag. It was sent by express service and received no tracking number. The records show that the claim about yesterday’s shipments is false.
+
+::: core-box
+A rule of the form **If P, then Q** rules out a case in which **P holds and Q fails**. To check a claim that the rule held for every member of a group, look for a member with that combination.
+:::
+
+### A little notation
+
+We will occasionally abbreviate “If P, then Q” as **P → Q**. The letters stand for complete statements about the same case. In the audit, P means “This parcel was sent by express service” and Q means “This parcel received a tracking number.”
+
+Read the arrow aloud as *if … then*. It points from the condition that gives you a guarantee to what you are guaranteed.
+
+The arrow by itself makes no claim about timing or cause. For example, if a date is a Friday, then it is a weekday. Friday does not cause the date to become a weekday. The relationship follows from how we classify days.
+
+::: note-box
+A promise in a policy and a report about what actually happened deserve separate treatment. Parcel D could show that someone failed to follow a policy while the policy itself remains in force. In the audit, we tested a claim about shipments that had already occurred.
+:::
+
+::: practice-box
+### Practice 1 · Which record deserves attention?
+
+A gallery reports that every painting lent to another museum last year was photographed before it left. You can request one complete file at a time.
+
+1.  A painting that never left the gallery and has no photograph.
+2.  A painting lent to a museum in March whose first photograph was taken when it returned in June.
+3.  A painting photographed in January that stayed at the gallery all year.
+
+Which record refutes the report? Rewrite the report’s exact negation without mentioning any particular painting.
+
+<details>
+
+<summary>Hint</summary>
+
+Identify both what brings a painting into the group and when the photograph had to be taken.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Record 2 supplies a loan to another museum with no photograph before departure. The exact negation is “At least one painting lent to another museum last year was not photographed before it left.” A later photograph cannot satisfy the timing requirement. The other two paintings fall outside the group.
+
+</details>
+:::
+
+## 3.3 Necessary and sufficient conditions
+
+Suppose a scholarship office tells you that every recipient submitted an application. A friend says, “I submitted mine, so I must have received a scholarship.”
+
+An application is required for the award. The office has said nothing about how many applicants it selected. To describe the difference, we use two terms.
+
+A **necessary condition** for an outcome is something that must hold for that outcome to occur. Without it, the outcome is impossible under the rule.
+
+A **sufficient condition** for an outcome is something that, by itself, guarantees that outcome under the rule.
+
+### Worked example 2 · An honors thesis
+
+A college has verified the following statement about last year’s graduates.
+
+> Every graduate who received honors completed a thesis.
+
+Ask two questions about these graduates.
+
+**Could someone receive honors without completing a thesis?** No. Such a graduate would contradict the statement. Completing a thesis was necessary for receiving honors.
+
+**Does completing a thesis guarantee honors?** The statement leaves that open. It allows a graduate who completed a thesis and fell short of an additional grade requirement. It also allows a class in which every thesis writer happened to receive honors.
+
+Now turn the question around. Suppose your task is to identify someone who completed a thesis. You know that Jo received honors. Is that enough information? Yes. Receiving honors is sufficient evidence of thesis completion under the given rule.
+
+::: core-box
+For the rule **P → Q**, P is **sufficient for** Q, and Q is **necessary for** P. These are two ways of reading the same rule.
+
+Always finish the phrase. Necessary *for what*? Sufficient *for what*?
+:::
+
+Here is a useful way to remember the direction. If you want to know whether something is necessary, try taking it away. If you want to know whether something is sufficient, try keeping it and losing the proposed outcome.
+
+### Worked example 3 · A requirement can be both
+
+For one exhibition, a photograph was included exactly when it received at least four votes from the selection panel. There were no other criteria or exceptions.
+
+Three votes cannot get a photograph into the exhibition. Four votes guarantee inclusion. Reaching the threshold was both necessary and sufficient.
+
+Compare this with a second exhibition. Its organizers say that every included photograph received at least four votes. You know what happened to a photograph with three votes. Can you determine what happened to one with five?
+
+You cannot. The second announcement gives only the requirement for inclusion. The organizers might have applied a second criterion. You would need evidence of the reverse rule to make the same prediction you could make for the first exhibition.
+
+::: practice-box
+### Practice 2 · A language certificate
+
+Every student who joined an exchange completed a language assessment. Both Mara and Lee completed the assessment. Mara joined the exchange. Lee applied but was turned down.
+
+Was completing the assessment necessary for joining? Was it sufficient? Which information settles each answer?
+
+<details>
+
+<summary>Hint</summary>
+
+Use the general statement for one answer and a specific student for the other.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Completion was necessary because every participant completed the assessment. Lee establishes that it was insufficient. Lee completed it and still did not join. Mara’s experience is consistent with both answers, but her case alone could establish neither general rule.
+
+</details>
+:::
+
+::: practice-box
+### Practice 3 · One-way evidence
+
+A warehouse manager confirms that every refrigerated crate carried a blue tag. You have no other information about the tagging system.
+
+1.  Is refrigeration sufficient to establish that a crate carried a blue tag?
+2.  Is refrigeration necessary for a crate to have carried a blue tag?
+3.  What record would settle the second question against necessity while preserving the manager’s statement?
+
+<details>
+
+<summary>Hint</summary>
+
+Consider adding a blue tag to a crate of books that traveled at room temperature.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Yes to the first question. The manager explicitly guarantees a tag for every refrigerated crate. The second question is unresolved. The manager might reserve blue tags for refrigerated crates or use them more widely. One blue-tagged crate that was never refrigerated would show that refrigeration was unnecessary for having the tag.
+
+</details>
+:::
+
+## 3.4 If, only if, and if and only if
+
+Read the following two rules about a completed round of applications.
+
+> An applicant received a travel grant **if** the applicant gave a presentation.
+
+> An applicant received a travel grant **only if** the applicant gave a presentation.
+
+Imagine that you gave a presentation. Under the first rule, you can count on the grant. Under the second rule, you have met a requirement. You may still have gone home empty-handed.
+
+Why does one word make such a difference? Try saying the second sentence as “Only presenters received grants.” Who do you know something about for certain? Pick anyone who received a grant. That person must have presented.
+
+### Worked example 4 · Read the rule from a record
+
+Let P mean “The applicant presented” and G mean “The applicant received a grant.”
+
+| Wording            | Rule            | A record that would violate it        |
+|--------------------|-----------------|---------------------------------------|
+| G if P             | P → G           | A presenter without a grant           |
+| G only if P        | G → P           | A grant recipient who did not present |
+| G if and only if P | Both directions | Either of the records above           |
+
+The last form is called a **biconditional**. It makes two promises. Every presenter received a grant, and every grant recipient presented. When those promises both hold, you can start with either fact and infer the other.
+
+::: reference-box
+When the direction is hard to see, replace the letters with people or objects.
+
+- **A if B.** Start with someone who has B. That person must have A.
+- **A only if B.** Start with someone who has A. That person must have B.
+- **A if and only if B.** Check both promises separately.
+
+Then name one case that the original wording would forbid. Compare it with the case your translation forbids.
+:::
+
+::: practice-box
+### Practice 4 · Two grant files
+
+The records include a presenter who received no grant and a nonpresenter who received a grant. Test all three rules in the table. Then suppose the second file was a clerical error. The corrected records show that every grant recipient presented. The presenter without a grant remains.
+
+Which rules are now true?
+
+<details>
+
+<summary>Hint</summary>
+
+Use the first file to test the promise made to presenters. Use the second to test the requirement imposed on recipients.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Originally, the first file defeats “G if P” and the second defeats “G only if P.” Either defeats the biconditional. After correction, “G only if P” holds because every recipient presented. “G if P” still fails because one presenter went without a grant. The biconditional therefore still fails.
+
+</details>
+:::
+
+::: practice-box
+### Practice 5 · A change in the handbook
+
+A handbook says, “A student is eligible for the exhibition only if the student has submitted a portfolio.” An editor replaces it with “Every student who submits a portfolio is eligible for the exhibition.”
+
+Find one student record that the original wording allows and the revision forbids. Then find one the revision allows and the original forbids.
+
+<details>
+
+<summary>Hint</summary>
+
+Try a student who submits a portfolio but misses a separate deadline. Then consider an eligible student with no portfolio.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+A student who submitted a portfolio but is ineligible fits the original and violates the revision. An eligible student without a portfolio violates the original and fits the revision. The editor reversed the rule. If the intention is to preserve the original, write “Every eligible student has submitted a portfolio.”
+
+</details>
+:::
+
+## 3.5 The converse, inverse, and contrapositive
+
+Consider an identification rule for a collection of books.
+
+> If a book belongs to the rare collection, then it has a catalog number.
+
+We can change this rule by reversing its direction, denying both parts, or doing both. Each result has a name. The question worth asking about each new sentence is whether it says anything different about the books.
+
+### Worked example 5 · The book without a number
+
+| Form | Statement about a book |
+|------------------------------------|------------------------------------|
+| Original | If it is rare-collection material, it has a catalog number. |
+| Converse | If it has a catalog number, it is rare-collection material. |
+| Inverse | If it is outside the rare collection, it has no catalog number. |
+| Contrapositive | If it has no catalog number, it is outside the rare collection. |
+
+A librarian finds an ordinary circulating copy of a popular novel with a catalog number. The book has a number and lies outside the rare collection. It defeats both the converse and the inverse. The original rule has no difficulty with that book.
+
+Now imagine a volume with no catalog number. Could it belong to the rare collection while the original rule holds? If it did, it would be a rare-collection book missing its promised number. So we can conclude it lies outside the rare collection. That is the contrapositive.
+
+::: core-box
+The **contrapositive** reverses the direction and negates both parts. It is equivalent to the original rule because the same case would defeat both.
+
+The **converse** reverses the direction. The **inverse** negates both parts without reversing them. These two are equivalent to each other. Either would require additional justification if all you have is the original rule.
+:::
+
+### The inverse and the negation answer different questions
+
+The inverse is another general rule. To deny the original rule about the collection, you need a single rare-collection book without a number. You learned this move in Module 02 when you denied an *all* statement.
+
+Compare “Every book outside the rare collection lacks a number” with “At least one rare-collection book lacks a number.” The first sentence concerns books outside the group the original rule covers. The second locates a failure inside that group.
+
+::: practice-box
+### Practice 6 · A threshold with an edge
+
+A completed inspection report states, “If a tank held at least 80 liters at noon, its indicator was green at noon.”
+
+Write the contrapositive. An indicator was red at noon and could show only one color. Could that tank have held exactly 80 liters at noon? What about 79.9 liters?
+
+<details>
+
+<summary>Hint</summary>
+
+Negate “at least 80” before changing the direction. Test your wording at 80 itself.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+If a tank’s indicator was not green at noon, it held less than 80 liters at noon. Exactly 80 would trigger the green requirement and is ruled out. A value of 79.9 is compatible with the record. Nothing here determines the exact amount.
+
+</details>
+:::
+
+## 3.6 Valid and invalid forms of inference
+
+An argument is **deductively valid** when it is impossible for all its premises to be true and its conclusion false. An argument is **invalid** when there is at least one way for that combination to occur.
+
+Validity is a claim about what the premises guarantee. A neighbor might give you very good reasons to expect rain this evening while admitting that clear skies remain possible. The neighbor may have made a reasonable prediction. A guarantee would be a stronger claim. In this section we are testing guarantees.
+
+### Worked example 6 · Four applications of one rule
+
+A music festival reports that every performer received a backstage pass. Assume this is true and consider four people separately.
+
+| Additional fact | Proposed conclusion | Does it follow? |
+|------------------------|------------------------|------------------------|
+| Noor performed. | Noor received a pass. | Yes. The rule applies directly. |
+| Sam received no pass. | Sam did not perform. | Yes. Apply the contrapositive. |
+| Vic received a pass. | Vic performed. | Unresolved. A crew member might also receive a pass. |
+| Ruth did not perform. | Ruth received no pass. | Unresolved. Ruth could be a crew member with a pass. |
+
+What would make the last two conclusions follow? Suppose the organizers supplied another fact, “Only performers received backstage passes.” That would give us the reverse rule. The first two conclusions would still follow, and now the last two would follow as well.
+
+::: reference-box
+Given **P → Q**, here are four common moves. Focus on the starting fact and the proposed conclusion. The names help you recognize the forms in other readings.
+
+| Start with | Infer | Assessment |
+|------------------------|------------------------|------------------------|
+| P | Q | Valid. Applying the rule, or *modus ponens*. |
+| Q is false | P is false | Valid. Applying the contrapositive, or *modus tollens*. |
+| Q | P | Invalid in general. Affirming the consequent. |
+| P is false | Q is false | Invalid in general. Denying the antecedent. |
+:::
+
+::: note-box
+The last two rows classify forms of reasoning. In a particular case, Vic could actually have performed and Ruth could actually have received no pass. We need more information to determine those facts. We already have enough information to judge the two inferences as invalid.
+:::
+
+### Worked example 7 · Following a short chain
+
+A shipping office verifies two rules for a completed batch.
+
+1.  Every order containing glass went into a padded carton.
+2.  Every padded carton received a handling label.
+
+You learn that order 52 shipped without a handling label. Assume one carton per order. What can you establish about its contents?
+
+Start with the second rule. If the carton had been padded, it would have received a label. The confirmed absence of the label rules out a padded carton. Now apply the first rule. If the order had contained glass, its carton would have been padded. The order therefore contained no glass.
+
+Suppose instead that you learn only that order 53 received a label. It could contain glass. It could also contain a framed fabric sample shipped in a padded carton. The two rules remain intact in either case.
+
+::: practice-box
+### Practice 7 · A museum badge
+
+Every volunteer at a museum event wore a silver badge. Consider each record separately.
+
+1.  Chris wore a silver badge.
+2.  Dani did not wear a silver badge.
+3.  Eli volunteered.
+4.  Fran attended as a visitor and did not volunteer.
+
+For each person, determine whether you can infer the missing fact about volunteer status or badge use. Give two possibilities for each unresolved case.
+
+<details>
+
+<summary>Hint</summary>
+
+Try letting the organizers wear silver badges too. Which of your answers would change if volunteers alone wore them?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Chris could be a volunteer or a nonvolunteer with a silver badge. Dani could not have volunteered under the stated rule. Eli wore a silver badge. Fran could have received a silver badge or gone without one. If volunteers alone wore silver badges, Chris would have volunteered and Fran would have worn no silver badge.
+
+</details>
+:::
+
+::: practice-box
+### Practice 8 · A missing line in the record
+
+A newspaper reports that every article selected for the front page received a second review. Every article receiving a second review was entered in a review register.
+
+An editor confirms that article K has no entry in the complete register. For article L, the editor has only the first page of the register and sees no entry there. What can the editor conclude about front-page selection for each article?
+
+<details>
+
+<summary>Hint</summary>
+
+Decide which article has a confirmed negative result. Then work backward from the register to the review and from the review to selection.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+K received no second review and therefore was not selected for the front page. L could appear later in the register and could have been selected. It could also have gone unreviewed and unselected. A search of one page does not establish absence from the register. The rules are the same for both articles. The available case facts differ.
+
+</details>
+:::
+
+## 3.7 Constructing counterexamples
+
+A **counterexample** shows that a proposed generalization or guarantee fails. What you need to preserve depends on what you are challenging.
+
+In the parcel audit, we challenged a statement about actual shipments. We needed a record of an actual express parcel without tracking. An invented story about a parcel would give us a reason to check, but it could never establish a failure in yesterday’s batch.
+
+When we challenge the validity of an argument, the claim under examination is that *no possible case* has true premises and a false conclusion. Here a carefully constructed hypothetical case is enough.
+
+### Worked example 8 · Three attempts at a counterexample
+
+> Every member of the debate team traveled to the tournament. Jules traveled to the tournament. Therefore, Jules was a member of the debate team.
+
+A student proposes three challenges. Which one works?
+
+**Attempt 1.** A team member had the flu and stayed home.
+
+That would call the first premise into question if it happened. For the validity test we have to keep that premise true. This attempt breaks it.
+
+**Attempt 2.** Jules was a spectator who watched the tournament online from home and never traveled there.
+
+That gives us the false conclusion we wanted, but we have lost the second premise. This attempt also fails.
+
+**Attempt 3.** The entire team traveled. Jules traveled with them as the bus driver and was not a member of the team.
+
+Check each premise. Everyone on the team traveled. Jules traveled. The conclusion about team membership is false. This case works.
+
+::: core-box
+To construct a counterexample to an inference, **make the conclusion false and keep every premise true in the same situation**. Check the premises one at a time. If you have to change even one of them, try again.
+:::
+
+Sometimes a three-line description is easier to check than a paragraph. For the last attempt we could write the entire tournament record for a small team.
+
+| Person | Team member | Traveled |
+|--------|-------------|----------|
+| Alex   | Yes         | Yes      |
+| Blair  | Yes         | Yes      |
+| Jules  | No          | Yes      |
+
+Notice the job of the first two rows. They make it easy to verify the claim about all team members. The third row gives us the traveler we need.
+
+::: practice-box
+### Practice 9 · Repair a failed counterexample
+
+> Every pie entered in the contest had a number. The apple pie was not entered. Therefore, the apple pie had no number.
+
+A classmate proposes, “An unnumbered cherry pie entered the contest.” Explain why that attempt fails. Then construct a complete example with just two pies that defeats the inference.
+
+<details>
+
+<summary>Hint</summary>
+
+Give the apple pie the property the conclusion denies. Keep it out of the contest. Now decide what the other pie needs.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+An unnumbered entry violates the first premise. Instead, let a cherry pie enter with number 14. Give the apple pie number 15 at the bakery and keep it out of the contest. Every entry has a number, the apple pie was never entered, and the apple pie still has a number. Both premises hold while the conclusion fails.
+
+</details>
+:::
+
+::: practice-box
+### Practice 10 · A stronger challenge
+
+> Every finalist submitted a recording. Everyone who submitted a recording received a confirmation. Tori received a confirmation. Therefore, Tori was a finalist.
+
+Construct a counterexample in which Tori actually submitted a recording. Then decide whether adding “Only people who submitted a recording received a confirmation” would repair the argument.
+
+<details>
+
+<summary>Hint</summary>
+
+Work backward one step. Even if a confirmation proves submission, does submission prove finalist status?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Let Ava and Tori both submit recordings and receive confirmations. Ava alone is a finalist. Both rules hold and Tori has a confirmation without being a finalist. The added sentence is also true in this example, so it cannot repair the argument. It gets us back to submission. We still need a connection from submission to finalist status, or another route that establishes Tori’s status.
+
+</details>
+:::
+
+## 3.8 Truth, validity, and soundness
+
+Imagine checking an argument in two passes. On the first pass, grant the premises temporarily and ask whether the conclusion has to follow. On the second, check those premises against what you know.
+
+An argument is **sound** when it is valid and every premise is true. A sound argument has a true conclusion. If you discover an unsound argument, you still have to investigate the conclusion separately unless you have other evidence that settles it.
+
+### Worked example 9 · Three arguments about the same records
+
+Here is the entire roster for a training day. Everyone listed has a verified result in both columns.
+
+| Trainee | Completed orientation | Received a badge |
+|---------|-----------------------|------------------|
+| Ana     | Yes                   | Yes              |
+| Ben     | No                    | Yes              |
+| Cy      | No                    | No               |
+| Dee     | Yes                   | Yes              |
+
+**Argument A**
+
+> Everyone who completed orientation received a badge. Ana completed orientation. Therefore, Ana received a badge.
+
+This applies a rule directly. Both premises agree with the roster, and the argument is sound.
+
+**Argument B**
+
+> Everyone who received a badge completed orientation. Ben received a badge. Therefore, Ben completed orientation.
+
+This also applies its stated rule directly. If both premises were true, the conclusion would have to be true. The roster shows that the first premise is false. Ben himself is the exception. The argument is valid and unsound, and this particular conclusion is false.
+
+**Argument C**
+
+> Everyone who completed orientation received a badge. Ana received a badge. Therefore, Ana completed orientation.
+
+The roster confirms both premises and the conclusion. Is the reasoning valid? Cover the orientation column for Ana and imagine replacing her “Yes” with “No.” Keep the rest of the roster unchanged. The claim that all orientation completers received badges still holds, and Ana still received one. Her completion would now be false.
+
+Dee still completed orientation and received a badge in this hypothetical roster. Ben and Ana both received badges without completing orientation.
+
+The actual roster tells us Ana completed orientation. The two sentences offered as premises in Argument C do not establish it. When asked to judge validity, use only the stated premises and the meanings of the terms. Information supplied for checking the facts does not automatically become a premise.
+
+::: note-box
+A counterexample to a general premise can establish that an argument is unsound even when its reasoning is valid. A counterexample to validity must preserve that general premise. Before offering an exception, decide which question you are answering.
+:::
+
+### Worked example 10 · A true conclusion with a false premise
+
+Keep the roster and take Argument B. Replace Ben’s name with Ana’s in the second premise and conclusion.
+
+> Everyone who received a badge completed orientation. Ana received a badge. Therefore, Ana completed orientation.
+
+The inference is valid. Ana really did complete orientation. The first premise is still false because Ben received a badge without completing orientation. The argument remains unsound.
+
+Knowing whether the final answer was correct would not let you distinguish this argument from the sound one in Argument A. You need the reasons too.
+
+::: practice-box
+### Practice 11 · An independent audit
+
+A complete list of three submitted designs shows that Green won a prize and was displayed, Gold was displayed without winning a prize, and Gray was neither displayed nor awarded a prize.
+
+For each argument, judge validity, truth of the premises, truth of the conclusion and soundness.
+
+1.  Every prizewinner was displayed. Gray was not displayed. Therefore, Gray did not win a prize.
+2.  Every displayed design won a prize. Gold was displayed. Therefore, Gold won a prize.
+3.  Every prizewinner was displayed. Green was displayed. Therefore, Green won a prize.
+
+<details>
+
+<summary>Hint</summary>
+
+Look for the direction of each rule before consulting the list. For the third argument, imagine Green and Gold exchanging their prize results while both remain on display.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Argument 1 is valid by the contrapositive. Both premises and the conclusion are true, so it is sound.
+
+Argument 2 is valid by direct application. Gold makes the general premise false. The display premise is true and the conclusion false. The argument is unsound.
+
+Argument 3 is invalid. Both stated premises and the conclusion happen to be true. If Gold alone had won, both premises would still hold and Green would not have won. The original argument is unsound because it is invalid.
+
+</details>
+:::
+
+## 3.9 Integrated practice
+
+For these cases, start with your own analysis on paper. Decide which facts you need before reading the hint. If you say that a conclusion is unresolved, describe two possibilities that fit the evidence.
+
+::: practice-box
+### Case A · What to write to Ellis
+
+Here is the organizers’ original announcement.
+
+> Every runner who met the qualifying time received an invitation to the race.
+
+For this event, a runner meets the qualifying time by finishing the trial in **45 minutes or less**. Each runner completed exactly one trial. Some invitation records have now been released. A question mark means the result has not been released to you.
+
+| Runner | Trial time | Received an invitation |
+|--------|------------|------------------------|
+| Ellis  | ?          | Yes                    |
+| Robin  | 45 minutes | Yes                    |
+| Sol    | 47 minutes | Yes                    |
+| Pat    | ?          | No                     |
+
+Take the announcement and the released entries as accurate.
+
+1.  Which runner settles whether meeting the qualifying time was necessary for an invitation? Was meeting the time sufficient?
+2.  What can you determine about Pat’s trial time? Give the most precise bound you can justify.
+3.  Another runner says, “Sol proves the organizers broke the rule.” Evaluate that criticism. What different rule would Sol’s result refute?
+4.  Give two possible times for Ellis that lead to different conclusions about qualification while preserving every record and the announcement.
+5.  Suppose the organizers now release a verified time of exactly 45 minutes for Ellis. What changes? Revisit the message you planned to send.
+
+<details>
+
+<summary>Hint</summary>
+
+Write the rule with qualification first. Compare the two rows for Robin and Sol. For Pat, take care when you negate “45 minutes or less.”
+
+</details>
+
+<details>
+
+<summary>Solution and sample reasoning</summary>
+
+Meeting the qualifying time was sufficient under the announcement. Sol’s 47-minute time and invitation show that meeting it was unnecessary. Sol refutes “Only runners who met the qualifying time received invitations.” Sol leaves the original announcement intact.
+
+Pat took more than 45 minutes. A time of exactly 45 would have qualified Pat and required an invitation. The missing time alone would have told us little. The confirmed absence of the invitation and the rule together give us a bound.
+
+Ellis could have run 44 minutes or 46 minutes. The first time qualifies and the second does not. Both fit the invitation. The verified 45-minute result now establishes qualification, although it does not establish a time faster than the cutoff or tell us why the organizers chose to invite Ellis.
+
+Before the time was released, “Congratulations on the invitation!” was justified. Afterward, “Congratulations on meeting the qualifying time!” is justified too.
+
+</details>
+:::
+
+::: practice-box
+### Case B · A report for the equipment office
+
+A college tried a new equipment loan procedure. The following two sentences are the entire set of rules the office claims it followed last week.
+
+> Every overnight loan required a signed checkout form. Every loan with a signed checkout form was entered in the inventory log.
+
+For the audit, interpret the first sentence as a factual claim that every overnight loan actually had a signed form. The complete records are below. Each row represents one loan.
+
+| Loan | Overnight | Signed form | Logged |
+|------|-----------|-------------|--------|
+| A    | Yes       | Yes         | Yes    |
+| B    | No        | Yes         | Yes    |
+| C    | No        | No          | Yes    |
+| D    | No        | No          | No     |
+
+A colleague submits this summary.
+
+> Both rules held. The inventory log therefore gives us the exact list of overnight loans. Next week we should count the logged loans to find out how many overnight loans we made.
+
+1.  Check each of the two original claims against the records. Identify the rows that actually fall under each rule’s condition.
+2.  Under the two rules, what follows from confirmation that a loan was absent from the log? Explain each step.
+3.  Find a counterexample to the colleague’s inference about the exact list. State precisely which direction of the proposed relationship fails.
+4.  The office suggests adding a requirement that only loans with signed forms may appear in the log. Assume next week this rule and both original rules hold without exception. Would the log then give the exact list of overnight loans? Give a possible record that settles your answer.
+5.  Suggest one additional fact about each logged loan that would let staff count overnight loans accurately under the original rules.
+
+<details>
+
+<summary>Hint</summary>
+
+Separate two questions. Is every overnight loan in the log? Is every loan in the log an overnight loan? Try tracing B and C through the proposed new rule separately.
+
+</details>
+
+<details>
+
+<summary>Solution and sample reasoning</summary>
+
+A is the only overnight loan and it has a signed form. A and B have signed forms and are both logged. The original claims hold. Under these rules, absence from the log rules out a signed form. Absence of a signed form then rules out an overnight loan.
+
+The original rules establish that the log includes every overnight loan. The colleague also needs every logged loan to be overnight. B and C both defeat that reverse claim. The proposed method would count three overnight loans when there was only one.
+
+The new rule would exclude a loan like C. A loan like B could still be logged with a signed form even though it was returned the same day. For a complete possible next week, imagine that the only two loans look exactly like A and B. All three rules hold and the log still overcounts overnight loans.
+
+One solution is to record a verified overnight status for each logged loan. The original rules guarantee coverage, and the added field lets staff count just the overnight entries. The rules by themselves guarantee nothing about next week unless they continue to hold.
+
+</details>
+:::
+
+## 3.10 Summary and mastery checklist
+
+The invitation problem changed twice. At first, the announcement left open whether a runner could receive an invitation without qualifying. Sol’s record then settled that general question. Even so, we still needed Ellis’s own result to tell whether Ellis qualified.
+
+This is a useful distinction to carry into the next chapter. A counterexample may settle a question about a rule while leaving a question about a particular person open.
+
+Before moving on, check whether you can do each of the following.
+
+- Identify the one combination of facts that violates an if–then rule.
+- Explain what is necessary for an outcome and what is sufficient to guarantee it.
+- Translate *if*, *only if* and *if and only if* without changing the direction of the rule.
+- Write the contrapositive and distinguish it from the converse, inverse and exact negation.
+- Apply a rule forward or reason backward from a confirmed absence.
+- Show why a missing record may leave an inference unresolved.
+- Construct a counterexample with every premise true and the conclusion false.
+- Distinguish a counterexample to a premise from a counterexample to validity.
+- Judge validity, premise truth, conclusion truth and soundness separately.
+
+**Before Blackboard practice**, consider this argument.
+
+> Every winning proposal in this round included a budget. Our proposal included a budget. Therefore, we should expect to win.
+
+The decisions have been made, but you have not seen the results. Suppose all 200 proposals included a budget and only one won. What does this tell you about using a budget to identify the winner? Would your conclusion change if the winner was the only proposal that included a budget?
+
+<details>
+
+<summary>Check your answer</summary>
+
+In the first case, the budget requirement eliminates none of the 200 proposals. Knowing that yours included a budget gives you no way to distinguish it from the other 199 on that basis. In the second case, the added fact that the winner alone included a budget identifies yours as the winner.
+
+The original statement about winners is true in both cases. What changes is how much information budget inclusion gives you about a particular proposal. The word *expect* also raises a new question. What would give us a good reason to believe something even if we could not guarantee it?
+
+</details>
+
+Complete the Module 03 practice in Blackboard. On a missed item, write down the particular case that led you to your answer. Check it against each premise before you try again.
+
+In Module 04, we will examine what to do when an argument leaves a step unstated. Sometimes we can supply a reasonable assumption. Sometimes a smaller change to the conclusion is enough. We will also ask whether the reasons give us grounds to believe a claim even when they fall short of guaranteeing it.

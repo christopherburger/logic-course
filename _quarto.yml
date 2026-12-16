@@ -17,6 +17,10 @@ website:
       - section: "Lectures"
         contents:
           - M01_Claims_Reasons_and_Conclusions.qmd
+          - M02_Meaning_Precision_and_Scope.qmd
+          - M03_Conditions_Validity_and_Counterexamples.qmd
+          - M04_Assumptions_and_Argument_Repair.qmd
+          - M05_Sources_Credibility_and_Corroboration.qmd
 
 format:
   html:

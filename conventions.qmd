@@ -1,4 +1,6 @@
+---
 title: "Content Conventions"
+---
 
 The labels in these notes tell you what to do as you read. The learning objectives and the checklist in each module describe what you should be able to do on your own. You will also find important ideas in the ordinary text and worked examples.
 

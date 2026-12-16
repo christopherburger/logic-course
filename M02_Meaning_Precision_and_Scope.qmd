@@ -1,0 +1,658 @@
+---
+title: "Meaning, precision, and scope"
+subtitle: "Module 02 · Reasoning and evidence"
+lang: en
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+---
+
+## 2.1 When two people appear to disagree
+
+At the end of Module 01, we left 18 students on a waiting list. Imagine you are one of them. You asked for an evening seat because you work until 5 p.m. The department sends you this message.
+
+> We have found a place for everyone who requested the course.
+
+You open your schedule. You have been enrolled in the 2 p.m. section, and no evening section appears.
+
+Later that day, you hear two accounts of what happened.
+
+> **The coordinator** — “Everyone got a place. I checked the enrollment records myself.”
+
+> **The student representative** — “Six people still have no place. I spoke to all six this morning.”
+
+Before reading further, write down your answers to three questions.
+
+1.  Could both speakers be accurately describing the same situation?
+2.  What would you ask each speaker before deciding whose account to accept?
+3.  Would the department’s original message have given you reason to tell your supervisor that your work schedule could stay the same?
+
+Keep your answers. We will examine the enrollment records in Section 2.9.
+
+You might begin by checking whether the two speakers consulted their sources at the same time. You might also ask whether the six people appear in the coordinator’s records. Both are sensible questions. But imagine that the speakers are looking at the same list, side by side, and agree on every entry. What could they still disagree about?
+
+Try finishing the sentence “A student has a place when \_\_\_\_\_.” Write one ending that the coordinator might use and another that you would accept as the student assigned to the afternoon section.
+
+::: core-box
+**What exactly would have to be true for this statement to hold?** A useful answer tells someone else what to check and what would count against the claim.
+:::
+
+In Module 01, we asked which claim the writer wanted us to accept and what reasons the writer offered. Here we will slow down at the first step. Sometimes a perfectly accurate reason supports one reading of a sentence and leaves another reading wide open.
+
+### How to work through this chapter
+
+Keep two versions of a claim on paper when you revise it. Underline the words you changed. Try to invent a situation in which the original is true and your revision is false. Then try the reverse. A difference in either direction tells you something about your revision.
+
+By the end of this chapter, you should be able to
+
+- identify two readings of an ambiguous statement and distinguish ambiguity from a vague boundary,
+- specify the group, time period and comparison a claim concerns,
+- turn a broad term into a rule someone else can apply,
+- interpret *all*, *some*, *none* and *most*, including their boundary cases,
+- negate a claim without saying more than its denial requires, and
+- locate a change in meaning between a premise and a conclusion and repair the argument.
+
+## 2.2 Ambiguity and multiple interpretations
+
+An expression is **ambiguous** in a particular context when it has two or more distinct, plausible readings. Sometimes one word has several meanings. Sometimes the words are individually clear, but the way they fit together allows different readings.
+
+Consider a note taped to a lab door.
+
+> Students may borrow a camera or a tripod and a light.
+
+You want to borrow a camera and a light. Does the note authorize that combination? One person might group the equipment into two options, a camera alone or a tripod with a light. Another might understand that a light goes with either choice. The inventory could be perfectly accurate and still offer no help in deciding what the writer intended.
+
+### Worked example 1 · Who needs a permit?
+
+> Visiting researchers and students need a permit.
+
+Suppose a student enrolled at the host university asks whether the rule applies to her. Compare two versions.
+
+| Reading | Revision |
+|------------------------------------|------------------------------------|
+| Only the researchers are qualified by *visiting*. | Visiting researchers need a permit. All students need one too. |
+| *Visiting* applies to both groups. | Visiting researchers and visiting students need a permit. |
+
+The first version requires the local student to get a permit. The second says nothing about local students. A separate rule might still cover her. This distinction matters if she asks whether she can enter without a permit.
+
+A good clarification often takes very little work. Repeating one word can settle which groups the writer meant. If you are editing someone else’s policy and cannot tell which version they intend, present both readings and ask. Picking the smoother sentence could change the policy.
+
+::: practice-box
+### Practice 1 · A club announcement
+
+> The club will invite students who play chess or checkers on Fridays.
+
+Give one reading in which Friday describes the invitation and another in which it describes the players’ activity. Rewrite the announcement both ways. Under which reading could someone who plays only on Mondays still qualify?
+
+<details>
+
+<summary>Hint</summary>
+
+Move the phrase about Friday to the beginning of the sentence. Then try putting it inside a sentence about who qualifies.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+“On Fridays, the club will invite students who play chess or checkers.” Here the invitation happens on Fridays, so a Monday player can qualify. “The club will invite students who spend Fridays playing chess or checkers.” Here Friday play is part of the qualification. Neither version tells us the day of the club’s next meeting.
+
+</details>
+:::
+
+::: practice-box
+### Practice 2 · A misplaced detail
+
+> The technician inspected the motor with a camera.
+
+Give two readings. For each one, write a version that would help a second technician identify either the tool to bring or the motor to inspect.
+
+<details>
+
+<summary>Hint</summary>
+
+Imagine a workshop with two motors, one of which has a camera attached.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+“Using a camera, the technician inspected the motor” identifies the tool. “The technician inspected the motor that had a camera attached” identifies the motor. The first version leaves open which motor was inspected. The second leaves open how the inspection was performed.
+
+</details>
+:::
+
+## 2.3 Vagueness and imprecise language
+
+A term is **vague** when there are borderline cases in which it is unclear whether the term applies. Two people may understand a term in the same general way and still draw its boundary differently.
+
+Suppose a job advertisement asks for someone who lives *near campus*. A resident of the building across the street is an easy case. Someone who lives 400 miles away is another easy case. What about a person who lives 12 miles away and can usually reach campus in 18 minutes?
+
+We could agree to measure proximity by travel time and still disagree about whether 18 minutes counts as near. Agreeing on what to measure has removed one source of confusion. The boundary remains unsettled.
+
+### Worked example 2 · A reasonable wait
+
+A repair desk promises to call customers back “within a reasonable time.” A customer receives a call after 47 minutes. The desk and the customer agree about when the request arrived and when the call was made.
+
+A more accurate clock would tell us whether the wait was 46 minutes and 58 seconds or 47 minutes and 2 seconds. Neither reading tells us what the desk promised. A published rule specifying a callback within 60 minutes would settle whether this wait met that rule.
+
+Now reverse the problem. Suppose the 60-minute rule is already in place, but the desk has lost the request time. We know exactly what would count as meeting the rule. We lack a fact needed to apply it.
+
+::: note-box
+When you conclude that information is insufficient, say what would help. You might need the writer to choose between meanings, specify a boundary, or supply a missing observation. Each calls for a different follow-up question.
+:::
+
+Vague language can be useful. “Meet me near the entrance” may work perfectly well between two friends. If an entrance has three levels and a crowd of several thousand people, a particular door number becomes more valuable. Precision has a purpose. Ask which difference the reader needs to act on.
+
+::: practice-box
+### Practice 3 · What would resolve the dispute?
+
+For each case, write the first question you would ask. Decide whether you need a choice between meanings, a boundary, or a missing fact.
+
+1.  A ticket includes a “free guide.” One visitor expects a booklet and another expects a person to lead a tour.
+2.  A grant requires a “small team.” The application lists seven people.
+3.  A grant permits up to seven people, including the director. The list is complete for everyone except possibly the director. The application lists seven names but does not identify whether the director is among them.
+
+<details>
+
+<summary>Hint</summary>
+
+For the third case, suppose you know there is exactly one director and all other team members are listed. What would make the team size eight?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Ask whether the guide is a publication or a person. Those are distinct meanings. For the small-team grant, ask how many members still count as small. For the final case, ask whether the director is one of the seven names. If the director is on the list, the team has seven members. If the director is missing, the team has eight. You already have a boundary in the third case.
+
+</details>
+:::
+
+## 2.4 Definitions we can use
+
+A **definition** tells us what a term means in a given context. An **operational definition** specifies the observations or procedures we will use to decide whether something counts, or how we will measure it.
+
+Think about a group project. “Everyone contributed” sounds like a claim the group could check. One person spent an evening finding a mistake in a calculation. Another corrected it in the shared document. A third person organized the meeting where the group decided how to proceed. What would a review of the document’s edit history show?
+
+### Worked example 3 · Who contributed?
+
+Suppose these are the complete records for one project week.
+
+| Student | Edited the shared report | Attended a planning meeting | Submitted a calculation check |
+|------------------|------------------|------------------|------------------|
+| Amari | Yes | No | No |
+| Bo | No | Yes | No |
+| Carmen | No | No | Yes |
+| Dev | Yes | Yes | No |
+
+A supervisor counts a student as a contributor for the week if the student made at least one edit to the shared report during that week. Amari and Dev qualify. Another supervisor counts a student who completed at least one of the three recorded activities. All four qualify.
+
+Both supervisors can reproduce their counts from the table. Which rule would you use to answer “Who worked directly on the written report?” Which would you use to decide whom to ask about the team’s work? Would either rule establish that everyone contributed equally?
+
+::: core-box
+A usable operational definition tells us **what to observe, which cases and times to include, and how to decide the result**. After applying the rule, check whether the result answers the question you started with.
+:::
+
+The edit rule is easy to apply. It gives the same credit for fixing a comma and rewriting a difficult section. The broader rule recognizes more kinds of participation, but it also counts someone who attended a meeting without taking part. A clearly defined measure can still miss an important part of the idea we care about.
+
+::: practice-box
+### Practice 4 · Returning equipment on time
+
+A program lends tablets until 5 p.m. on Friday. A student puts a tablet into the return slot at 4:58 p.m. An employee scans it at 5:06 p.m. Both times are recorded accurately.
+
+Write two operational definitions of *returned on time* that classify the student differently. Which would you choose if the purpose is to measure whether students met their responsibility? What would change if the purpose were to measure whether staff had processed all returns by closing?
+
+<details>
+
+<summary>Hint</summary>
+
+Choose the event that stops the clock. State whether exactly 5 p.m. qualifies.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+One rule counts a return when the tablet enters the slot at or before 5 p.m. Friday. The student meets it. Another counts a return when staff scan it at or before 5 p.m. Friday. The tablet misses that deadline. Deposit time measures the action the student controls. Scan time is useful for tracking staff processing, assuming a scan marks completion.
+
+</details>
+:::
+
+## 2.5 Quantifiers and the scope of a claim
+
+A **quantifier** tells us how many members of a group a claim covers. The **scope** of a claim includes the cases, times and circumstances to which it applies.
+
+Take the statement “All the tickets sold.” All the tickets for tonight? All the tickets released in the advance sale? All the tickets for the entire season? A person can change the claim substantially without changing the word *all*.
+
+For the rest of this chapter, assume that each group we count contains at least one member and each person or item either meets the stated condition or does not. A missing record may leave us unable to tell which is true.
+
+::: reference-box
+For a group of ten students, let the count be the number who submitted a project.
+
+| Claim | Meaning in this course | Possible counts |
+|------------------------|------------------------|------------------------|
+| All submitted. | Every member submitted. | 10 |
+| Some submitted. | At least one submitted. | 1 through 10 |
+| None submitted. | Zero members submitted. | 0 |
+| Most submitted. | More than half submitted. | 6 through 10 |
+| Some but not all submitted. | At least one submitted and at least one did not. | 1 through 9 |
+:::
+
+### Worked example 4 · What did “some” promise?
+
+You ask a classmate whether everyone passed a skills check. Your classmate says, “Some people passed.” Later you learn that everyone passed. You might reasonably wonder why your classmate phrased it that way.
+
+In conversation, the classmate might have suggested that somebody failed. Another possibility is that your classmate had seen only two passing results when you asked. The words “at least one passed” remain true under either outcome.
+
+::: note-box
+We use *some* to mean **at least one, possibly all**. When you need to exclude the possibility that everyone qualifies, write *some but not all*. We use *most* to mean **strictly more than half**. Exactly half falls outside that definition.
+:::
+
+### Worked example 5 · Changing the group
+
+A summer program received 60 applications. It offered admission to 24 people. All 24 accepted and enrolled.
+
+“All admitted applicants enrolled” is true. “All applicants enrolled” is false. So is “Most applicants enrolled.” Yet “Most admitted applicants enrolled” is true. You can verify each judgment using the same enrollment count of 24.
+
+An editor proposes shortening the headline “All admitted applicants enrolled” by deleting *admitted*. That saves one word and changes a true claim into a false one.
+
+::: practice-box
+### Practice 5 · The exact halfway point
+
+Of 12 teams, six finished a challenge. Write down every true statement below. Then repeat the exercise with seven finishers and finally with all 12.
+
+1.  Some teams finished.
+2.  Most teams finished.
+3.  Some teams did not finish.
+4.  All teams finished.
+
+<details>
+
+<summary>Hint</summary>
+
+Make a column for finishers and one for teams that did not finish. Check each statement independently.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+With six finishers, 1 and 3 are true. With seven, 1, 2 and 3 are true. With twelve, 1, 2 and 4 are true. A group can contain both a majority who finished and at least one team that did not. Several claims can be true at once.
+
+</details>
+:::
+
+::: practice-box
+### Practice 6 · A headline in need of an editor
+
+A field station has 20 sensors. Eight were inspected on Tuesday. All eight passed. An editor writes, “All station sensors passed Tuesday’s inspection.”
+
+Make the smallest useful change to the headline. Has anyone established that one of the other sensors would have failed?
+
+<details>
+
+<summary>Hint</summary>
+
+Identify the group covered by the word *all*. Distinguish taking a test from being capable of passing it.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+“All eight sensors inspected on Tuesday passed” preserves the result and limits it to the tested group. The other twelve were never tested that day. They could all be in working order, or some could have faults. An incomplete inspection gives no particular untested sensor a failing result.
+
+</details>
+:::
+
+## 2.6 Negation and contradictory statements
+
+A club secretary writes, “Every member approved the change.” You know that one member voted against it. How much of a correction can you justify?
+
+You can say that at least one member did not approve. You cannot yet say that nobody approved, that most opposed the change, or even that the proposal failed. One vote settles the question of unanimous approval. Other questions may require the full tally.
+
+A **negation** of a statement is true in exactly the situations in which the original is false. A statement and its negation form a **contradictory pair**. With the meaning, group and time held fixed, exactly one of the pair must be true.
+
+::: core-box
+Test a proposed negation with two questions.
+
+1.  Could both statements be true?
+2.  Could both statements be false?
+
+A single *yes* rules out the proposed negation. An exact negation covers every way the original can fail and leaves out every way it can hold.
+:::
+
+### Worked example 6 · The delivery guarantee
+
+A courier claims that every parcel in Monday’s shipment arrived by noon. Consider these proposed denials.
+
+- No parcel in Monday’s shipment arrived by noon.
+- At least one parcel in Monday’s shipment did not arrive by noon.
+
+Suppose nine parcels arrived by noon and one arrived at 12:01. The original claim and the first proposed denial are both false. That rules out the first denial as an exact negation. The second denial works for one late parcel, two late parcels or an entire shipment missing the deadline.
+
+There is a small trap here. “At least one parcel arrived late” assumes that the parcel eventually arrived. A lost parcel would also defeat the guarantee. “Did not arrive by noon” covers both possibilities.
+
+::: reference-box
+Keep the group and the condition fixed while changing the quantifier.
+
+| Original claim | Exact negation |
+|------------------------------------|------------------------------------|
+| All parcels arrived by noon. | At least one parcel did not arrive by noon. |
+| Some parcels arrived by noon. | No parcel arrived by noon. |
+| No parcel arrived by noon. | At least one parcel arrived by noon. |
+| Most parcels arrived by noon. | At most half the parcels arrived by noon. |
+| At least four parcels arrived by noon. | Fewer than four parcels arrived by noon. |
+| Exactly four parcels arrived by noon. | Fewer than four or more than four arrived by noon. |
+:::
+
+### Worked example 7 · When neither side has a majority
+
+Ten judges each choose either the red design or the blue design. Someone claims most chose red. A colleague proposes “Most chose blue” as the negation.
+
+Give each design five votes. Neither statement is true. The exact negation is that **at most five judges chose red**. That includes the tie.
+
+Now use nine judges, still requiring each to pick exactly one of the two designs. A tie is impossible. If red gets at most four, blue gets at least five. Under these particular conditions, “Most chose blue” does work. If a judge may abstain, try four red, four blue and one abstention. Keep all nine judges in the group being counted. The proposed negation fails again.
+
+Watch how much work the details of the voting rule are doing. A conclusion that happened to work with nine votes and two choices can fail when just one condition changes.
+
+### Denying a claim and withholding judgment
+
+You are told that all 20 members signed a petition. You have seen 19 signatures. You have no record of the last member’s decision. Should you report that the claim is false?
+
+::: note-box
+**“I cannot establish that everyone signed”** describes the limits of your evidence. **“At least one person did not sign”** describes what happened. The first statement can be accurate even if all 20 people signed.
+:::
+
+There is no conflict between saying that exactly one of a claim and its negation is true and saying that we do not know which one. Truth and our ability to establish it are separate questions.
+
+::: practice-box
+### Practice 7 · A guarantee with a deadline
+
+A repair shop promises, “Every laptop accepted on Monday will be ready by 4 p.m. Friday.” Assume the shop accepted several laptops on Monday.
+
+Write the exact negation. Would a laptop that was ready at 3 p.m. Friday but collected on Saturday settle the question? What single observation would refute the promise?
+
+<details>
+
+<summary>Hint</summary>
+
+Identify the event the shop promised. Compare the words *ready* and *collected*.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+At least one laptop accepted on Monday will fail to be ready by 4 p.m. Friday. A Saturday collection is compatible with timely readiness. One Monday laptop still awaiting its first completed repair at 4:05 p.m. Friday would refute the promise, assuming the repair is required for readiness. You do not need to know the condition of the other laptops.
+
+</details>
+:::
+
+::: practice-box
+### Practice 8 · A claim about an exact count
+
+An organizer says, “Exactly three speakers withdrew.” A colleague responds, “That’s false. More than three withdrew.”
+
+Assuming the colleague’s count is correct, has the colleague refuted the original? Has the colleague given its exact negation? Explain both answers.
+
+<details>
+
+<summary>Hint</summary>
+
+Test the two statements in a situation where only two speakers withdrew.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Yes, more than three withdrawals would refute the claim. But with two withdrawals both “exactly three” and “more than three” are false. The exact negation is “The number of withdrawals was different from three.” A fact can be strong enough to refute a claim while covering only one way it could be false.
+
+</details>
+:::
+
+::: practice-box
+### Practice 9 · The missing inspection forms
+
+Of 15 bicycles, seven have a recorded pass and six have a recorded failure. Two results are missing. Each bicycle was tested once and either passed or failed.
+
+Evaluate “Most bicycles passed.” Write its exact negation. Then suppose one missing form arrives showing a pass. What can you now conclude without the final form?
+
+<details>
+
+<summary>Hint</summary>
+
+Find the smallest count that qualifies as most. Before the extra form arrives, try two failures and then two passes.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Most means eight or more here. The negation is “At most seven bicycles passed.” Initially the count could be seven, eight or nine, so neither claim is established. The additional pass raises the minimum to eight. A majority is now established even though the exact total remains unknown.
+
+</details>
+:::
+
+## 2.7 Implicit comparisons and missing baselines
+
+“Faster,” “cheaper” and “more reliable” invite a short question. Compared with what?
+
+A **baseline** is the value or condition used as a starting point for a comparison. Consider a branch office reporting that service improved in May. Suppose the only record supplied is that the median wait in May was nine minutes. A median is the middle observation when observations are placed in order, averaging the two middle values for an even count.
+
+Nine minutes could be encouraging if the office typically kept visitors waiting fifteen minutes. Visitors accustomed to a five-minute wait might see things differently. We can make the question easier to answer by specifying the measure, location and comparison period.
+
+### Worked example 8 · A headline that changes direction
+
+| Branch | March median wait | April median wait | May median wait |
+|--------|------------------:|------------------:|----------------:|
+| North  |         7 minutes |        12 minutes |       9 minutes |
+| South  |        11 minutes |        10 minutes |       8 minutes |
+
+The North branch manager says wait times fell in May. A visitor says they rose. Ask each person which month they used as the baseline.
+
+Relative to April, the North branch’s median fell by three minutes. Relative to March, it rose by two. Both comparisons are accurate. Neither establishes that every visitor’s wait changed in the same direction.
+
+A sentence suitable for the monthly report would be “At the North branch, the median wait fell from 12 minutes in April to 9 minutes in May.” It leaves room for other aspects of service, such as accuracy, to have changed independently.
+
+::: practice-box
+### Practice 10 · The cheaper plan
+
+Plan A costs 18 dollars per month and has a one-time setup fee of 60 dollars. Plan B costs 25 dollars per month with no setup fee. There are no other charges. An advertisement says “Plan A is cheaper.”
+
+Write one precise comparison favoring each plan. Identify the detail a customer should supply before you recommend a plan on cost alone.
+
+<details>
+
+<summary>Hint</summary>
+
+Compare the total paid after one month and after twelve months. Include the setup fee once.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+For one month, Plan B costs 25 dollars against 78 for Plan A. For twelve months, Plan A costs 276 dollars against 300 for Plan B. Ask how long the customer expects to keep the plan. The monthly charge alone gives a different comparison from the total paid over a short subscription.
+
+</details>
+:::
+
+## 2.8 When a word changes meaning mid-argument
+
+Recall the distinction between a premise and a conclusion. A writer can use exactly the same word in both and still change the subject. This is sometimes called **equivocation**. You can diagnose the problem without deciding whether the writer intended to mislead anyone.
+
+### Worked example 9 · A successful application
+
+> Every applicant successfully completed the online application. We can therefore announce that every applicant was successful.
+
+In the first sentence, success may mean submitting a complete form. In the second, readers may reasonably hear that every applicant was selected. A hiring office could receive 80 complete applications for a single opening. Even perfect form completion would tell us very little about the selection results.
+
+Substitute a longer description for each occurrence of *successful*. The argument now says that everyone submitted a complete form, so everyone was selected. The gap becomes easy to see.
+
+A repair depends on the intended conclusion. If the writer wants to report completion, say “Every applicant submitted a complete form.” If the writer wants to announce selection, obtain the selection decisions first.
+
+::: core-box
+To check a paraphrase, ask whether you can make one version true while the other is false. **Test both directions.** If the original can be true while your paraphrase is false, you may have added a requirement. If the reverse can happen, you may have dropped one.
+:::
+
+### Worked example 10 · How a small edit changes a claim
+
+Take the sentence “Some orders shipped on Monday.” Compare three revisions.
+
+| Revision | Test case | Result |
+|------------------------|------------------------|------------------------|
+| At least one order shipped on Monday. | Both versions require one or more Monday shipments. | Same meaning under our convention. |
+| Some but not all orders shipped on Monday. | All five orders shipped on Monday. | The revision adds a restriction. |
+| Some orders shipped this week. | The only shipment was on Tuesday of that week. | The revision drops the Monday requirement, assuming the original Monday belongs to that week. |
+
+Sometimes a change moves the claim in two directions at once. “All morning orders shipped” and “Some afternoon orders shipped” could each be true while the other is false. Calling one statement stronger would obscure the change of group.
+
+::: practice-box
+### Practice 11 · Access to a computer
+
+> Every student has access to a computer because the computer lab is open to every student. We can therefore require everyone to complete the assignment from home tonight on a computer.
+
+Assume the building closes at 6 p.m. and the lab computers must stay there. Identify the two meanings of *access*. Give a situation in which the premise holds yet the proposed justification fails. Suggest a question worth asking before the instructor sets the requirement.
+
+<details>
+
+<summary>Hint</summary>
+
+Describe the situation of a student who uses the lab precisely because there is no computer at home.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The premise concerns permission to use a computer on campus during opening hours. The recommendation relies on the ability to use a computer at home tonight. A student could have the first kind of access and lack the second. Ask whether everyone can use a suitable computer from home during the required period. The argument alone establishes neither that everyone can nor that someone cannot.
+
+</details>
+:::
+
+## 2.9 Integrated practice
+
+Write your answer to each case before opening the solution. In addition to your judgment, include the exact wording you would be willing to put in a report.
+
+::: practice-box
+### Case A · A place for everyone
+
+Return to the coordinator’s claim that everyone got a place and the student representative’s claim that six people still had no place. Here are the complete records at noon on Friday for the original 18 students on the evening waiting list. Each appears in exactly one row.
+
+| Friday enrollment | Can attend the assigned section | Students |
+|-------------------|---------------------------------|---------:|
+| Evening           | Yes                             |       10 |
+| Afternoon         | Yes                             |        2 |
+| Afternoon         | No                              |        6 |
+
+All 18 originally requested an evening seat. For this case, both speakers are discussing only these 18 students at noon on Friday.
+
+1.  Give a definition of *has a place* under which the coordinator is correct. Give a second under which the representative is correct.
+2.  A third person says, “By a place, I mean a seat in the requested time period.” How many people lack a place on that definition?
+3.  Evaluate “Most students on the original list can attend their assigned section.” Write its exact negation.
+4.  A staff member drafts an announcement saying “Everyone who wanted to take the course can now attend.” Identify two problems with the announcement. Replace it with a short statement supported by the table.
+5.  Return to your original answer about your work schedule. What did the department’s first message actually settle for you?
+
+<details>
+
+<summary>Hint</summary>
+
+Mark three different counts on your paper. Count students enrolled anywhere, students able to attend, and students placed in the requested time period. Which count belongs to each claim?
+
+</details>
+
+<details>
+
+<summary>Solution and sample wording</summary>
+
+The coordinator can count enrollment in any section. All 18 qualify. The representative can count a seat in a section the student can attend. Twelve qualify and six do not. The requested-time definition counts only the ten evening students, leaving eight without the requested time. Two people can attend in the afternoon despite having requested the evening.
+
+Twelve of 18 is more than half. The exact negation is “At most nine students on the original list can attend their assigned section.” The records contradict that negation.
+
+The announcement expands the group from the 18 listed students to everyone who wanted the course. It also treats enrollment as sufficient for attendance despite six recorded conflicts. One defensible replacement is “At noon Friday, all 18 students on the original evening waiting list were enrolled. Twelve could attend their assigned section, including ten assigned to the evening.”
+
+The opening message did not specify a usable time. In the role of the student working until 5 p.m., you needed confirmation of a compatible section before relying on it. If you initially asked only which speaker had better records, consider how much of the dispute the definitions alone resolved.
+
+</details>
+:::
+
+::: practice-box
+### Case B · Did the repair service improve?
+
+A campus workshop records when each request arrives, when a technician first replies and when the repair is complete. Its monthly bulletin reads as follows.
+
+> Most requests now receive same-day service. Every request received a reply. The new system has improved service, so we should keep it.
+
+The old system operated in April and the new one in May. The complete records cover 20 requests received in each month. Every request eventually received a reply and resulted in one completed repair. The two right-hand columns count events that happened on the same calendar day the request arrived.
+
+| Month | Requests | First reply that day | Repair completed that day |
+|-------|---------:|---------------------:|--------------------------:|
+| April |       20 |                   12 |                        11 |
+| May   |       20 |                   16 |                         9 |
+
+Identify the main recommendation. Evaluate the first sentence using two operational definitions of *same-day service*. Decide whether the claim about every request receiving a reply settles either interpretation. Write the exact negation of “Most May repairs were completed on the day of the request,” taking all 20 May requests as the group. Finish with a two-sentence revision for readers who care about both measures.
+
+<details>
+
+<summary>Hint</summary>
+
+Use the same group of 20 for both May judgments. Then compare each May count only with the corresponding April count. Pay attention to the difference between *eventually* and *that day*.
+
+</details>
+
+<details>
+
+<summary>Solution and sample wording</summary>
+
+The recommendation is to keep the new system. If service means a first reply on the day of the request, 16 of 20 qualifies as most. If it means a completed repair that day, 9 of 20 falls short. Eventual replies establish neither same-day count. The exact negation is “At most ten of the 20 May requests resulted in a completed repair that day.” Nine makes this true.
+
+One revision is “From April to May, same-day first replies rose from 12 to 16 out of 20 requests each month. Same-day completed repairs fell from 11 to 9 out of 20.” The records give different answers for the two measures. To assess the recommendation, ask how the workshop weighs prompt communication against prompt completion. The table also leaves open what caused either change.
+
+</details>
+:::
+
+## 2.10 Summary and mastery checklist
+
+The coordinator and the representative could agree on every enrollment record. Their different counts came from different meanings of *a place*. Once we specified the meaning, we could ask a more useful question. Which students still need a schedule they can use?
+
+Use the following checklist to decide where you need another attempt.
+
+- I can give two plausible readings of an ambiguous sentence and rewrite it for each reading.
+- I can distinguish a vague boundary from a missing observation.
+- I can specify a rule for counting a case and describe something the rule misses.
+- I can name the group, time period and baseline a claim refers to.
+- I can explain why *some* can include everyone and why *most* excludes exactly half.
+- I can negate *all*, *some*, *none*, *most* and an exact count.
+- I can distinguish refuting a claim from lacking the evidence to establish it.
+- I can test a paraphrase in both directions and identify a change of meaning within an argument.
+
+**Before Blackboard practice**, try one final editorial decision. A coach writes, “Not all runners improved.” The editor proposes “Some runners got slower.” Assume that each runner has a valid time for both races and a faster time counts as improvement. Is the revision faithful?
+
+<details>
+
+<summary>Check your answer</summary>
+
+A runner could record exactly the same time twice. If one runner tied their earlier time and everyone else improved, the coach’s sentence would be true and the editor’s false. “At least one runner did not improve” preserves the claim. In this case, “At least one runner recorded the same time or a slower time” also works.
+
+</details>
+
+Complete the Module 02 practice in Blackboard. When you miss an item, try writing a small example that would expose the error in your original answer. You may repeat the practice as often as you like.
+
+In Module 03 we will use the same habit to test rules. Suppose every runner who qualified received an invitation. You know that a friend received an invitation. What, if anything, have you learned about whether your friend qualified?

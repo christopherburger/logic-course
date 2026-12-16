@@ -1,0 +1,672 @@
+---
+title: "Sources, credibility, and corroboration"
+subtitle: "Module 05 · Reasoning and evidence"
+lang: en
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+---
+
+## 5.1 Three reports, one observation
+
+Your department is buying portable projectors for a traveling exhibit. At several stops the team will have to run a three-hour program without an electrical outlet. A colleague sends you three newsletters. All three carry the same sentence.
+
+> In a recent trial, the new projector ran for four hours on a single charge.
+
+Your colleague adds, “Three publications have confirmed it. I think we can leave the spare batteries here.”
+
+You recognize the problem from the end of Module 04. You contact the editors and learn that all three copied the sentence from the manufacturer’s press release. None of the editors tested a projector.
+
+Before reading further, write a short reply to your colleague. Address two questions.
+
+1.  What did you learn about the four-hour result by contacting the editors?
+2.  What would you need to know before relying on that result for the exhibit?
+
+Now consider a third question. **How many projectors did the manufacturer test?**
+
+It is tempting to answer “one.” You found one press release, and it described one trial. One trial might involve a single projector, a dozen projectors tested together, or several runs on the same unit. The editors told you where they got the sentence. They could not tell you what took place in the test room.
+
+We will return to the exhibit when the manufacturer sends its records.
+
+### A change in the questions we ask
+
+In Module 01, we often took a supplied record as accurate so we could concentrate on what followed from it. We can now separate two parts of the reasoning.
+
+> If every projector in the shipment runs for at least four hours under exhibit conditions, then each can cover a three-hour program on a full charge.
+
+The inference is straightforward. Establishing its premise is a considerable undertaking. Think about the distance between what the newsletters said and what the premise requires.
+
+::: core-box
+**What was actually observed, by whom, and how many times?**
+
+Start with a particular claim. Identify the person, record or instrument that could supply the information. Then check how the information reached you and what changed along the way.
+:::
+
+By the end of this chapter, you should be able to
+
+- trace a claim through several reports to the earliest evidence available,
+- distinguish what a source observed, what it was told and what it inferred,
+- judge whether a source had the access and expertise needed for a particular claim,
+- explain how an incentive could affect a report and identify a check for that concern,
+- distinguish repetition, reanalysis and independent corroboration, and
+- choose a verification step that addresses a specific uncertainty.
+
+The cases in this chapter are fictional. Work from the information supplied. When a question calls for a check, name the record you would request or the observation you would make. You do not need to search for any of the organizations.
+
+## 5.2 Sources of information
+
+A **source** is a person, document, record or other origin from which we obtain information. A single sentence can involve several sources with very different roles.
+
+Imagine that a campus newspaper reports that 326 people attended a concert. A reporter wrote the story. The concert director supplied the figure. An usher read it from a hand counter. The usher clicked the counter whenever someone entered the hall.
+
+If the editor asks who supplied the number to the newspaper, the director is a good answer. If the editor asks how the number was obtained, you need to know about the usher and the counter. If the editor asks whether 326 *different people* attended, you have another question to ask.
+
+### Worked example 1 · What did the usher count?
+
+The usher explains that visitors were free to step into the lobby and return. The usher counted each entrance, including returns. Assume the counter started at zero, the usher recorded every entrance correctly and everyone used the same door.
+
+| Claim | What the evidence establishes |
+|------------------------------------|------------------------------------|
+| The counter recorded 326 entrances. | Established by the reading and the counting procedure. |
+| Exactly 326 different people entered. | Possible if nobody reentered. The count alone leaves this open. |
+| Fewer than 326 different people entered. | Established if we can verify even one reentry. |
+| The reporter personally counted 326 entrances. | The account attributes the count to the usher. |
+
+A student tells you, “I left to get my coat and came back through that door.” Suppose you verify the account. You can now reject the claim of exactly 326 different people without knowing the true attendance. One confirmed return reduces the largest possible number of distinct attendees to 325.
+
+This is a useful application of Module 02. Locating the person who made the observation helped us discover what the number meant.
+
+::: practice-box
+### Practice 1 · Four accounts of a late opening
+
+A community pool normally opens at 8 a.m. Read these four excerpts.
+
+- **A. Front desk log.** “I unlocked the public entrance at 8:18 a.m.”
+- **B. Manager’s email.** “According to the front desk log, staff opened the entrance 18 minutes late.”
+- **C. Town bulletin.** “The manager reports an 18-minute delay.”
+- **D. Swimmer’s diary.** “At 8:12 my watch showed that I was already late for work. I pulled on the pool entrance door. It was still locked.”
+
+Which excerpts trace back to the same observation? What does D add if the swimmer wrote it from personal experience before reading any reports? Does D confirm the exact opening time?
+
+<details>
+
+<summary>Hint</summary>
+
+Draw a line from each writer to the record they used. Then list the times at which someone actually checked or operated the door.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+B uses A, and C uses B. The 18-minute figure comes from comparing the logged time in A with the schedule. D supplies a separate observation consistent with a delay. It provides evidence about the door at 8:12, assuming the watch was accurate. The door could have opened at 8:13 or 8:18 or later without changing D. D cannot settle the exact opening time.
+
+</details>
+:::
+
+## 5.3 Primary and secondary information
+
+A **primary source** provides direct evidence for the question you are investigating. A **secondary source** interprets, summarizes or analyzes information obtained from other sources. To use these terms well, finish the question “Primary evidence for what?”
+
+### Worked example 2 · One email, two investigations
+
+A director sends an email on Monday.
+
+> The courier tells me that the replacement part arrived on Friday. Please schedule installation for Tuesday.
+
+On Wednesday, two people request the email.
+
+The first is trying to establish when the director asked staff to schedule installation. The dated email is a primary record of that request. The second is trying to establish when the part arrived. For that question, the email passes along the courier’s account. A receiving clerk’s signed record for the particular part would bring the investigator closer to the event.
+
+Even a signed record needs interpretation. Did the clerk check the contents or sign for a sealed box? That distinction matters if the dispute concerns which part was in the shipment.
+
+::: note-box
+A source can faithfully report an inaccurate statement. You might verify every word of a quotation and still have work to do before accepting the quoted claim.
+:::
+
+### Worked example 3 · When a summary earns its keep
+
+You need to know how many days a reading room was closed last year. The building log has an entry for each closure. A burst pipe led to three separate closures on one Tuesday. An annual report counts that Tuesday once and explains how staff combined entries by date.
+
+The building log lets you check individual events. The report has already done much of the work needed to answer your question. Counting the rows in the primary record would give you the wrong answer if you treated each row as a different day.
+
+A useful summary tells you which records it used and how it converted those records into the reported result. You can then check the conversion without having to start the entire project over.
+
+::: practice-box
+### Practice 2 · Minutes of a meeting
+
+The approved minutes say, “The director reported that all rooms had been inspected. The committee voted to reopen the building.”
+
+For which of these questions would the minutes be a primary record? For each remaining question, identify something closer to the event.
+
+1.  What decision did the committee make?
+2.  Did the director make a claim about inspections at the meeting?
+3.  Did someone actually inspect every room?
+4.  When did the first visitor enter after the vote?
+
+<details>
+
+<summary>Hint</summary>
+
+Imagine the minutes are a perfectly faithful account of the meeting. Which events could still have happened differently?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The minutes directly document the vote and the director’s statement. To check completion, compare a full room list with dated inspection records for each room. To establish first entry, look for a complete, time-stamped visitor log or an entrance record that distinguishes visitors from staff. A vote to reopen and an actual entry are separate events.
+
+</details>
+:::
+
+## 5.4 Expertise and relevant authority
+
+You often have good reason to rely on another person’s judgment. You cannot personally inspect every building you enter or reproduce every analysis you read. The practical question is how much weight to give a particular person’s statement about a particular matter.
+
+Two questions are especially useful.
+
+- **Access.** What did the person have an opportunity to observe, inspect or retrieve?
+- **Expertise.** What knowledge or experience would help someone interpret that information correctly?
+
+A person can have one without the other. Sometimes the best way to answer a question is to combine two people’s contributions.
+
+### Worked example 4 · A ruined recording
+
+A student group records a concert. Halfway through the performance, the sound disappears from the saved recording. The audience heard the entire concert.
+
+| Source | Information available |
+|------------------------------------|------------------------------------|
+| Stage manager | Watched an assistant disconnect a cable during intermission and noted the time. |
+| Audio engineer | Knows the recorder and wiring layout but was elsewhere that evening. |
+| Audience member | Sat in the hall through both halves and heard the musicians. |
+
+Who is best placed to tell us whether someone disconnected a cable? The stage manager. Who can determine whether that cable carried the signal to the recorder? The audio engineer, given an accurate identification of the cable and the actual wiring layout.
+
+Suppose the engineer says, “Disconnecting that cable would interrupt the recording without affecting the hall speakers.” This makes the stage manager’s observation relevant. We still need to compare the time of disconnection with the recording and verify that the equipment was connected as shown.
+
+The audience member has useful information too. Their experience gives us reason to doubt that the musicians simply stopped playing. It tells us little about what reached the recorder.
+
+::: core-box
+Assess **the claim and the source together**. State which part the source could establish and what additional information or expertise would be needed for the rest.
+:::
+
+::: practice-box
+### Practice 3 · Who should answer?
+
+A university publishes a bus timetable. A transportation planner designed the schedule. A driver operated Route 6 yesterday. A data analyst has the original vehicle location records and knows how the system records stops.
+
+Who would you approach first for each question, and why?
+
+1.  Why was a ten-minute gap placed between two scheduled runs?
+2.  Did a passenger ask the driver to wait at the last stop yesterday?
+3.  How long did the vehicle remain at that stop?
+
+<details>
+
+<summary>Hint</summary>
+
+Separate the purpose behind a plan, a conversation and a measured duration.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Start with the planner for the design decision and the driver for the conversation. The analyst can estimate the duration from recorded locations and times, provided the records cover the stop at adequate intervals. If the system records only once every ten minutes, ask the driver or look for more frequent records before claiming a precise duration.
+
+</details>
+:::
+
+::: practice-box
+### Practice 4 · The visiting specialist
+
+A respected instrument designer says a particular laboratory’s scale was accurate on Tuesday because that model is usually reliable. A student who worked there on Tuesday reports that a certified 100-gram check weight produced a reading of 108 grams.
+
+What does each person contribute? What would you check before deciding whether Tuesday’s measurements can be used?
+
+<details>
+
+<summary>Hint</summary>
+
+Distinguish a claim about a model in general from a claim about a single instrument at a particular time.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The designer offers relevant background about the model. The student reports a result from the instrument in question. Check the instrument identifier, the weight used, the procedure and any contemporaneous record of the reading. A properly performed check would give a reason to question that instrument’s readings. A single discrepancy would still leave its cause, duration and effect on other weights open.
+
+</details>
+:::
+
+## 5.5 Incentives and conflicts of interest
+
+A contractor recommends replacing all the windows in a building and offers to supply the replacements. You ask for a second opinion.
+
+What prompted the request? The contractor may understand the windows better than anyone else in the room. The contractor also stands to earn more if the building owner accepts the recommendation. Both facts can be true.
+
+A **conflict of interest** arises when another interest, such as financial gain or personal advancement, could interfere with a person’s responsibility to exercise judgment on someone else’s behalf. You can identify the conflict without knowing whether it affected the person’s judgment.
+
+### Worked example 5 · The maintenance plans return
+
+Recall the two annual plans from Module 04. Plan A charges 100 dollars and Plan B charges 140 dollars. The total consists of the annual fee plus maintenance charges. A salesperson earns a commission for selling A.
+
+> “Plan A will cost your workshop less this year. Our annual fee is 40 dollars lower.”
+
+The salesperson hands you both current fee schedules. You check that they apply to your workshop. The difference is correct. The salesperson’s commission gives you a reason to look closely at the rest of the comparison.
+
+| Question | Useful evidence |
+|------------------------------------|------------------------------------|
+| What is the annual fee? | The applicable written fee schedules. |
+| Which repairs cost extra? | The coverage terms, exclusions and price lists for each plan. |
+| Which repairs is this workshop likely to need? | Its maintenance history, current equipment condition and expected use. |
+| Could extra costs erase the fee advantage? | Apply both price lists to the same plausible set of repairs. |
+
+The salesperson may be an excellent source for current prices. The workshop’s records may give us a much better starting point for estimating repair needs. Here the most useful response to the incentive is a specific check on what the comparison leaves out.
+
+::: practice-box
+### Practice 5 · A grant for a student program
+
+A program director seeking renewed funding reports, “Every student who finished the program earned a certificate.” The director supplies the list of finishers and their certificates. A reviewer says, “The director wants the grant, so the certificate claim must be false.”
+
+Evaluate the reviewer’s reasoning. If you could request one additional record to check whether the list of finishers is complete, what would you request?
+
+<details>
+
+<summary>Hint</summary>
+
+An omitted finisher with no certificate would matter. What record could reveal such a person without relying on the director’s list?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The director’s incentive makes selective reporting worth checking. It does not establish that anyone was omitted. Request a separately maintained completion roster or the registrar’s records of who satisfied the completion requirements. Compare names with the supplied list. A list of everyone who started would help study attrition, but by itself would leave open who finished.
+
+</details>
+:::
+
+::: practice-box
+### Practice 6 · The critic has an interest too
+
+A competing supplier claims that a vendor’s demonstration used a larger battery than the one included with the product. The competitor would benefit if the sale fell through.
+
+Give a reason to investigate the statement and a reason to withhold judgment. What would settle the specific comparison?
+
+<details>
+
+<summary>Hint</summary>
+
+The demonstration unit and the product offered for sale each have a battery. Identify the evidence needed for each one.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The battery difference could affect whether the demonstration applies to the purchase. The competitor has an incentive to emphasize unfavorable details and may lack direct access to the demonstration unit. Compare a verified record of the battery actually installed during the demonstration with the battery specification in the sales agreement. A product brochure alone would leave the demonstration setup open.
+
+</details>
+:::
+
+## 5.6 Independence and corroboration
+
+**Corroboration** means that additional evidence supports a claim. To judge how much it adds, ask how the different pieces of evidence were produced.
+
+Suppose three friends tell you the basketball game starts at 7 p.m. You are about to leave when you learn that all three checked the same calendar. You now have a very good idea of what the calendar says. You still have just one calendar to rely on for the start time.
+
+A fourth friend calls from the gym. “I’m looking at the scoreboard. It says the game starts at seven.” Has that settled the matter? Perhaps the event staff entered the time from the very calendar your friends consulted. Perhaps they used the schedule supplied by the visiting team. The scoreboard gives you another place to look. How much independent support it supplies depends on where its information came from.
+
+::: core-box
+Ask **which error could the additional evidence catch?** If one mistake could pass unchanged into every report, agreement among those reports gives you little protection against that mistake.
+:::
+
+### Worked example 6 · Three ways to check a result
+
+A supplier tests six rechargeable lamps. The report states that the shortest operating time was 92 minutes. Three people offer to check the claim.
+
+| Action | What it could reveal | What it could still miss |
+|------------------------|------------------------|------------------------|
+| An editor compares the newsletter with the supplier’s report. | A copying error, such as printing 29 instead of 92. | An error already present in the report. |
+| An analyst examines all six original time records and finds the smallest value. | An overlooked shorter run or an error in the summary. | A timer that ran too fast during all six tests. |
+| A separate lab tests six newly purchased lamps using its own checked timer under comparable conditions. | Whether similar lamps achieve comparable results in a fresh trial. | What the supplier’s timer actually displayed during the original trial. |
+
+The second check is a **reanalysis**. Someone undertakes a fresh analysis of the existing observations. It can be the best choice if you suspect that the supplier overlooked one of the six runs.
+
+The third check is a **replication**. Someone conducts the test again and obtains new observations. It is particularly useful if you want to know whether a result holds beyond the original trial. Even perfect agreement would leave open whether the original analyst copied a number incorrectly.
+
+### Worked example 7 · Independent in one respect
+
+Two judges evaluate the same recording of a piano performance. Each scores it privately before seeing the other’s score. They agree that the performer paused in the middle of a passage.
+
+Their agreement makes a misunderstanding by just one judge less plausible. But suppose the recording software dropped two seconds of sound. Both judges could hear the same gap even if the pianist played continuously.
+
+An audience member’s separate recording might help answer whether the pianist paused. An additional judge who listens to the original file could help answer whether the gap is audible in that file. Those are different questions.
+
+::: note-box
+Two people can form their judgments independently while relying on the same observation. Likewise, one laboratory can collect several observations. Count the people, records, test runs and objects separately when those distinctions matter.
+:::
+
+::: practice-box
+### Practice 7 · One suspicious total
+
+An organizer reports 480 volunteer hours. You suspect that a spreadsheet formula left out the last row. You can ask a second organizer to recalculate from all original time sheets, survey a different group of volunteers next month, or ask three board members to read the published total.
+
+Which would you do first? What uncertainty would remain even if the recalculation also gave 480?
+
+<details>
+
+<summary>Hint</summary>
+
+Locate the step at which the suspected error occurred. Which check repeats that step using the underlying records?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Recalculate from the time sheets and compare the included entries with the formula’s range. An independent total of 480 supports the arithmetic. It does not establish that every volunteer submitted a sheet or recorded time accurately. Agreement on a total alone can also conceal offsetting mistakes, so inspect the entries if the specific concern is an omitted row.
+
+</details>
+:::
+
+::: practice-box
+### Practice 8 · Two thermometers
+
+Two technicians use different thermometers in the same room. Both read 24 degrees. You later learn that the technicians adjusted both thermometers against the same reference instrument that morning.
+
+What possibility does their agreement make less concerning? What possibility remains? Choose a useful third check.
+
+<details>
+
+<summary>Hint</summary>
+
+Imagine the reference instrument reads two degrees high. What might happen to both thermometers?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Agreement gives some reassurance against a large error unique to one thermometer at that moment. A shared error in the reference could shift both readings together. Compare the readings with another instrument whose accuracy was established through a separate reference, at the same place and time. Simply asking a third technician to read the same displays would address a different concern.
+
+</details>
+:::
+
+## 5.7 Repetition, amplification, and information loss
+
+A claim can change as it travels even when every writer is trying to be helpful. Someone removes a qualification to fit a headline. Another writer paraphrases the headline. A third person sees the shortened version in several places and concludes that several groups independently reached the same result.
+
+**Amplification** here means that repeated publication increases the reach or prominence of a claim. The audience may grow while the underlying evidence stays exactly the same.
+
+### Worked example 8 · How a possibility became a promise
+
+A workshop is considering a new way to organize its tools. Compare four successive versions of the same story.
+
+| Source | Wording |
+|------------------------------------|------------------------------------|
+| Supervisor’s note | “On Tuesday, one crew finished setup in 12 minutes using the new layout. The same crew took 18 minutes on Monday using the old layout.” |
+| Staff email | “One crew’s setup was six minutes faster with the new layout.” |
+| Trade newsletter | “The new layout cut setup time by six minutes.” |
+| Sales presentation | “Your crews will save six minutes on every setup.” |
+
+The email preserves the numerical difference. It leaves out the dates, making the two-day basis less visible. The newsletter attributes the difference to the layout. The sales presentation changes the population, moves into the future and adds *every*.
+
+Go back to the first record. Would the two entries still be possible if the crew had practiced the procedure between Monday and Tuesday? Yes. Would they still be possible if a different crew gained no time at all? Yes again.
+
+That is enough to show why the presentation promises too much. We can preserve the useful comparison without deciding what caused it.
+
+> The same crew took 18 minutes on Monday with the old layout and 12 minutes on Tuesday with the new one. We can check whether other crews see a similar difference.
+
+::: practice-box
+### Practice 9 · Find the first unsupported change
+
+A library assistant records that 22 of 30 respondents to a Tuesday evening survey wanted more weekend hours.
+
+- **A.** “Most respondents to Tuesday evening’s survey wanted more weekend hours.”
+- **B.** “Most library users want more weekend hours.”
+- **C.** “Extending weekend hours will bring more people into the library.”
+
+Assume each writer relied only on the preceding statement, with A based on the assistant’s record. Where does the first unsupported change occur? What further change occurs at C? Write a short headline preserving the useful result.
+
+<details>
+
+<summary>Hint</summary>
+
+Mark the group each writer is discussing. Then mark what people said they wanted and what someone predicts they will do.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+A follows because 22 exceeds half of 30. B extends the claim from respondents to all users. We lack information about how those respondents compare with other users. C moves from a stated preference to a prediction about behavior after a change. A defensible headline is “22 of 30 Tuesday evening respondents favor longer weekend hours.”
+
+</details>
+:::
+
+## 5.8 Verification and traceability
+
+A claim is **traceable** when you can follow it back through the relevant records and decisions to see how it was produced. **Verification** is the work of checking a specific claim against appropriate evidence.
+
+A traceable calculation can be wrong. Indeed, one reason to keep a clear record of a calculation is that another person can discover exactly where it went wrong.
+
+### Worked example 9 · The date of a decision
+
+Two department pages give different deadlines for the same application. One says May 1 and the other May 15. Both display yesterday’s update date. A student suggests using May 15 because that date appears on three additional pages.
+
+You discover that a common website template inserted yesterday’s date when the pages were rebuilt. All three additional pages copied the May 15 page. You still have two different deadlines and no reliable indication of which came later.
+
+The office responsible for the deadline supplies an approved notice dated April 10.
+
+> For this year’s applications, the May 1 deadline is extended to May 15.
+
+The notice identifies the application cycle, the earlier deadline and the change. If the office confirms that the notice remains in effect, you can resolve the dispute. The extra pages were useful for finding where the later date appeared. The dated decision explains why the two pages differed.
+
+::: reference-box
+Use these questions when tracing a claim.
+
+1.  **Claim.** Which exact sentence am I checking?
+2.  **Origin.** What is the earliest observation, record or decision I can identify?
+3.  **Path.** Who copied, summarized, calculated or interpreted it?
+4.  **Shared dependence.** Which apparent checks rely on the same input?
+5.  **Next check.** What suspected error could my proposed check reveal?
+6.  **Limit.** What would remain open even if the check succeeded?
+:::
+
+### Worked example 10 · When the trail ends
+
+A student organization wants to repeat a fundraiser because an old report says the event brought in 2,400 dollars. The report credits “the treasurer’s figures.” The treasurer’s worksheet is missing.
+
+An archived bank deposit for 2,400 dollars on the following Monday is consistent with the report. But the deposit combines several activities and lists no amounts by event. The number matches. The description does not identify the fundraiser.
+
+A reasonable summary would be “The organization reported 2,400 dollars for the fundraiser. We found a matching combined deposit, but we could not determine how much came from this event.”
+
+You can often verify the existence of a claim even when you cannot verify the underlying event. Keep the attribution in your summary so the next reader can tell which part you checked.
+
+::: practice-box
+### Practice 10 · One check before the meeting
+
+A report claims that an equipment return desk handled 600 returns in April. The monthly chart and the director’s slides both show 600. The slides use the chart. You learn that staff sometimes scan a returned item twice during a single return.
+
+You have time for one check before a meeting. What record would you request, and what would you do with it? Explain why counting distinct equipment serial numbers could also give the wrong answer.
+
+<details>
+
+<summary>Hint</summary>
+
+Consider a camera checked out and returned on two separate weekends. How many returns should it contribute? What would identify a single loan?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Request the underlying scan records with an identifier for each loan or return transaction, the item and the date. Count one completed April return per returned item per loan, checking how staff handle repeat scans. A serial number identifies the camera. It may legitimately appear in two different returns. Comparing slides with the chart checks copying, while neither source alone resolves duplicate scans.
+
+</details>
+:::
+
+::: practice-box
+### Practice 11 · Which claim survives?
+
+A student newspaper quotes a coach as saying, “We sold every ticket.” The published recording confirms the exact words. The ticket office says the last sales report is unavailable.
+
+A reader writes, “The recording proves the newspaper was right.” Give one interpretation under which the reader is justified and another under which the evidence is insufficient. Identify a useful record for the second question.
+
+<details>
+
+<summary>Hint</summary>
+
+Imagine that the coach was using a sales estimate that was later corrected. What would remain true about the newspaper’s work?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The recording verifies that the coach said those words. It does not independently establish a sellout. Compare a complete record of completed sales, accounting for refunds, with the number of tickets offered for sale. An attendance count alone may miss paid ticket holders who stayed home or include guests admitted without buying tickets.
+
+</details>
+:::
+
+## 5.9 Integrated practice
+
+For each case, write a short message to the person who has to act on the information. Be explicit about what you verified, what you would check next and why. Try the case without the hint first.
+
+::: practice-box
+### Case A · What happened in the test room?
+
+Your colleague still wants to leave the spare batteries behind. The exhibit runs for 180 minutes at full brightness. There will be no opportunity to recharge during the show.
+
+You now have four sources to consider, counting the newsletters as a group.
+
+**The three newsletters.** Each copied the manufacturer’s statement that the projector ran for four hours on a single charge.
+
+**The manufacturer’s test sheet.** A technician recorded the following runs. Each began with a full charge and ended when the projector shut down. The unit identifier is the serial number of the projector being tested.
+
+| Run | Unit | Brightness | Operating time |
+|-----|------|------------|---------------:|
+| 1   | P17  | Economy    |    238 minutes |
+| 2   | P17  | Economy    |    240 minutes |
+| 3   | P17  | Economy    |    242 minutes |
+
+**An outside reviewer’s note.** “I obtained the three entries above and checked the arithmetic. Their average is 240 minutes.”
+
+**A campus technician’s log.** The technician used a separate timer to test two newly purchased units at full brightness with the exhibit video. Both started fully charged. Unit C1 shut down after 169 minutes. Unit C2 shut down after 184 minutes. You do not yet know which unit will travel.
+
+1.  Count the distinct projectors and timed runs represented in these documents. What did the newsletters and outside reviewer add?
+2.  Write a precise version of the four-hour claim. Does the campus result show that the manufacturer’s readings were wrong?
+3.  Which record bears most directly on the decision to leave the spare batteries behind? Does it settle whether the traveling unit will last for the show?
+4.  Recommend a next step. Suppose the department later assigns C2. Would you promise the audience an uninterrupted show on one charge?
+
+<details>
+
+<summary>Hint</summary>
+
+Keep three quantities separate. How many times was a sentence published? How many times did someone run a projector? How many different projectors were used? Compare each test setting with the exhibit setting.
+
+</details>
+
+<details>
+
+<summary>Solution and sample response</summary>
+
+The documents contain five timed runs on three projectors. P17 accounts for three runs. C1 and C2 account for one each. The newsletters show circulation of the claim. The reviewer independently checked a calculation on the manufacturer’s records. No additional projector was run for that check.
+
+The three recorded economy-mode runs on P17 averaged 240 minutes, or four hours. They totaled 720 minutes. The campus tests involved different units and a different brightness setting, so their shorter times do not contradict those entries. We also cannot isolate the effect of brightness from these records alone.
+
+The campus tests match the planned use more closely. C1 fell 11 minutes short. C2 ran four minutes past the required duration. The records establish that one tested unit fell short under the intended conditions. They leave the next run unresolved, even if C2 is selected.
+
+A possible message is “Please keep a spare power option available. Our two full-brightness trials lasted 169 and 184 minutes. Identify the traveling unit and run the full exhibit on it before departure. If interruptions are unacceptable, check whether the backup can take over without stopping the show.” A spare battery that takes time to install could help finish a show while still allowing an interruption.
+
+</details>
+:::
+
+::: practice-box
+### Case B · Did the new check-in process work?
+
+A campus advising office tried a new check-in procedure. The dean wants a two-sentence update before deciding whether to expand it. You receive these excerpts.
+
+- **Office dashboard.** “Monday pilot. Of 60 visitors recorded at the kiosk, 54 received a queue number within five minutes of starting check-in.”
+- **Director’s memo.** “The dashboard confirms that 90 percent of visitors saw an adviser within five minutes.”
+- **Student newspaper.** “According to the director, the new process cut advising waits to five minutes for 90 percent of students.”
+- **Observer’s notebook.** “I sat by the advising room on Monday. With their permission I followed ten visitors from kiosk check-in to the start of their meetings. Six waited more than five minutes to see an adviser.”
+
+The observer made the notes before reading the memo. All ten were among the 60 kiosk visitors. Each of the 60 had one meeting that day, and there were no other visitors. Assume the observer timed their waits accurately from the start of check-in. Treat the director’s 90 percent as an exact claim about all 60.
+
+Identify the earliest change in meaning. What does the newspaper add to the claim? Does the observer’s record contradict the dashboard? Does it refute the director’s percentage? What would change if the observer had recorded **seven** waits longer than five minutes among those ten?
+
+Write your two-sentence update. Then name the records you would request to evaluate whether waits actually decreased.
+
+<details>
+
+<summary>Hint</summary>
+
+A person can get a queue number quickly and then wait a long time. If exactly 54 of 60 people saw an adviser within five minutes, how many could have waited longer? You know something about ten visitors and less about the other fifty.
+
+</details>
+
+<details>
+
+<summary>Solution and sample response</summary>
+
+The first change occurs in the memo. A queue number and the start of an advising meeting are different events. The newspaper also introduces a comparison with earlier waits and attributes an improvement to the new procedure. Neither the dashboard nor the memo supplies the earlier figures.
+
+The observer independently recorded meeting waits for ten visitors. The dashboard could be completely accurate even if all ten waited longer than five minutes for a meeting. The two records concern different endpoints.
+
+Six long waits leave the director’s figure possible. The four other observed visitors and all 50 remaining visitors could have started within five minutes, giving 54 of 60. If even one of those remaining 50 waited longer, the percentage would fall below 90. Seven confirmed long waits would limit the count within five minutes to 53. That would refute the director’s exact figure without requiring a complete count of the other visitors.
+
+One possible update is “On Monday, 54 of 60 kiosk visitors received a queue number within five minutes. An observer recorded six waits longer than five minutes for actual meetings among ten visitors, and we do not yet know whether meeting waits improved.”
+
+Request linked check-in and meeting-start times for all visitors during the pilot and a comparable period under the earlier procedure. Use the same definition of waiting time in both periods. A difference would still leave open whether other changes, such as staffing, contributed to it.
+
+</details>
+:::
+
+## 5.10 Summary and mastery checklist
+
+At the beginning of the chapter, you had three publications and a four-hour claim. By the end, you could account for each run, identify the one machine behind the original average and explain why a shorter test on a different machine mattered more to the exhibit team.
+
+Try the following tasks without opening a solution.
+
+- Trace several accounts to their earliest shared observation and identify where the trail ends.
+- Explain how the same document can be a primary record for one question and a secondhand account for another.
+- Identify what a source had access to and which judgment requires relevant expertise.
+- Name a specific concern raised by an incentive and propose a check that could detect it.
+- Distinguish a copied report, an independent calculation and a fresh observation.
+- Identify an error that several apparently independent sources could share.
+- Locate the first unsupported change in a sequence of paraphrases.
+- State what you can verify while preserving the limits of the evidence.
+
+**Before Blackboard practice**, return to the advising office. Suppose a second analyst downloads the same kiosk records and confirms the count of 54. The director says, “Now we have independent confirmation that our students saw advisers quickly.”
+
+What would you change in that sentence?
+
+<details>
+
+<summary>Check your answer</summary>
+
+“A second analyst confirmed from the same records that 54 visitors received queue numbers within five minutes.” The analyst checked the count. The records still end at the kiosk. No amount of recalculation can tell us when a meeting started if that event was never recorded in the data being analyzed.
+
+</details>
+
+Complete the Module 05 practice in Blackboard. For one missed item, identify the earliest shared record and describe one error that could survive all the checks mentioned in the question.
+
+In Module 06 we will follow the visitors beyond the kiosk. Suppose the office now records exactly when every meeting starts. Would a decrease in the average wait establish that most students waited less? What information would you want before answering?
