@@ -1,0 +1,728 @@
+---
+title: "Samples and generalization"
+subtitle: "Module 07 · Reasoning and evidence"
+lang: en
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+---
+
+## 7.1 The twenty people who answered
+
+The advising office wants to know whether visitors thought Monday's wait was reasonable. You have the same figures you had at the end of Module 06. Sixty people visited. Twenty answered the question. Eighteen of those twenty said yes.
+
+The director asks you to put an estimate in the report. Before you answer, a staff member offers to show you how the office collected the responses.
+
+Consider two possible accounts of that afternoon.
+
+> **Account A.** I stood by the door until I had twenty responses. I asked people who came out of their meetings smiling. I thought they would be more willing to stop and talk.
+
+> **Account B.** I put one slip for each of the sixty visitors in a box. I mixed the slips thoroughly and drew twenty without looking. I called those twenty people that afternoon. Everyone I called answered the question.
+
+Assume that people answered honestly and that each person would have given the same answer by phone or at the door.
+
+Write down a sentence you would be willing to put in the report under either account. Then write down something you would be more comfortable saying under B than under A.
+
+### What changed?
+
+Under either account, 90% of respondents thought the wait was reasonable. Under either account, you can still imagine that all forty people whose answers you lack thought the wait was unreasonable. The arithmetic from Module 06 survives intact.
+
+Now imagine that only eighteen of the sixty visitors thought the wait was reasonable. To obtain our result, the staff member would have to find **every one of them** while hearing from only two of the other forty-two.
+
+If a short wait often sends people out smiling, the staff member in A has a way of finding many satisfied visitors. In B, the slips give the staff member no such assistance. Drawing every satisfied visitor in a draw of just twenty would be quite a surprise.
+
+This gives us two questions we can answer differently.
+
+1.  Could as few as eighteen visitors have considered the wait reasonable?
+2.  Under the method the office used, would we readily expect to hear eighteen favorable answers if there were only eighteen favorable visitors to find?
+
+In Module 03, finding one possible arrangement could settle whether a conclusion *had* to follow. Now we also care about how readily different arrangements could produce the evidence we have.
+
+::: core-box
+**For whom is this result informative?**
+
+Start with the people or things named in the conclusion. Trace the steps that put some of them into the records. Ask whether those steps would tend to favor one answer over another.
+:::
+
+By the end of this chapter, you should be able to
+
+- identify the group a claim concerns, the group available for selection and the cases actually observed,
+- explain how someone could be left out and why that might matter,
+- distinguish the effects of drawing a different sample from the effects of repeatedly favoring certain cases,
+- compare two ways of collecting evidence for the same claim, and
+- write a conclusion that distinguishes an observed result from an estimate for a larger group.
+
+The cases are fictional. Unless a question tells you otherwise, take the records and the descriptions of how they were obtained as accurate. Write your own answer before opening each solution. You can do the work in this chapter with counts, fractions and the reasoning you have already practiced.
+
+## 7.2 Who could appear in the records?
+
+A college wants to know whether students would use a late bus during final exams. The transportation director sends a questionnaire to a random selection of 200 names from the list of students who purchased a bus pass this semester. Of the 200 selected, 140 respond. Ninety-eight respondents say they would use the bus.
+
+The director writes, “Seventy percent of our students would use a late bus.”
+
+You check the arithmetic. Ninety-eight is indeed 70% of 140. Now put yourself in the position of a student who walks home because the last bus leaves too early. You would buy a pass if the route ran later. How could your answer have entered the director's calculation?
+
+### Four groups worth keeping separate
+
+The **target population** consists of the people or things we want to describe. The target comes from the question. In this case, take “our students” to mean everyone currently enrolled at the college.
+
+The **sampling frame** is the list or other means we use to identify cases available for selection. Here it is the pass purchase list. Assume the list contains each current student who bought a pass exactly once and nobody else.
+
+The **selected sample** consists of the cases chosen for the study. The **observed sample** consists of the cases for which we actually obtained the information in question. In a survey we often call the people who answer the **respondents**.
+
+| Role              | In the late bus survey                      |
+|:------------------|:--------------------------------------------|
+| Target population | All currently enrolled students             |
+| Sampling frame    | This semester's list of student pass buyers |
+| Selected sample   | The 200 students drawn from that list       |
+| Observed sample   | The 140 who answered the question           |
+
+Where do the 98 belong? They are the people in the observed sample who gave one particular answer. The other 42 respondents are just as much a part of the evidence.
+
+The student who walks home was missing before the first name was drawn. A pass buyer who received the questionnaire but ignored it disappeared at a later step. Those two students suggest different repairs.
+
+### Worked example · Change the question
+
+Suppose the director replaces “our students” with “students who bought a pass this semester.” The list now fits the target. We still have sixty people who were invited and whose opinions we do not know.
+
+Suppose instead that the director asks, “What share of the students who answered this question said they would use the late bus?” We can give an exact answer. All 140 responses are in hand.
+
+There is a further change we could make that would take us back to Module 06. The director might ask how many students *will board* a particular bus on the last night of exams. Even if every enrolled student answered the survey, a stated intention and an actual boarding are different events.
+
+::: practice-box
+### Practice 1 · The equipment room
+
+A school wants to estimate what share of all students enrolled in science courses need weekend access to equipment. Staff draw 80 names from a list of students who checked out equipment last month. Fifty reply, and 35 say they need weekend access.
+
+Identify the four groups in the study. What percentage can you report exactly? Give an example of a student whose need might help explain their absence from the list.
+
+<details>
+
+<summary>Hint</summary>
+
+Think of a student whose weekday schedule conflicts with every hour the equipment room is open.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The target is all students enrolled in science courses. The frame is last month's checkout list. The selected sample consists of the 80 drawn, and the observed sample consists of the 50 respondents. Exactly 35 of 50 respondents, or 70%, reported a need for weekend access.
+
+A student who works during all weekday opening hours may have been unable to check anything out. The very reason the student needs weekend access could keep that student off the list.
+
+</details>
+:::
+
+::: practice-box
+### Practice 2 · Four possible denominators
+
+A residence hall has 400 residents. All 400 appear once on its roster. Staff draw 100 names, receive 80 answers and count 60 votes for a quiet floor.
+
+Find the share of invited residents who responded, the share of respondents who voted yes and the share of all residents known to have voted yes in this survey. Which of these tells you the exact share of all residents who favor the proposal?
+
+<details>
+
+<summary>Hint</summary>
+
+Finish each statement as a count “out of” a named group. Distinguish casting a vote from holding an opinion.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Eighty out of 100 invitees responded, or 80%. Sixty out of 80 respondents voted yes, or 75%. Sixty out of 400 residents, or 15%, are recorded as voting yes.
+
+None gives the exact share of all residents who favor the proposal. In particular, saying 15% voted yes in this survey leaves open what the other 320 residents without recorded answers think.
+
+</details>
+:::
+
+## 7.3 How did some answers become easier to obtain?
+
+Imagine asking the following question about a campus dining hall.
+
+> During the past month, did you ever decide against eating here because the line was too long?
+
+A worker offers the survey to every tenth person who reaches the cash register. The worker is careful. Nobody is skipped, and everyone selected replies.
+
+A student in line tells you that she walked out twice last week. She will have a chance to report those experiences when she pays today. Her roommate walked out twice last week and has never made it to the register. The roommate has no such opportunity.
+
+Even among paying customers, a person who eats there every day has more chances to encounter the survey than someone who goes once. In Module 06 we learned to distinguish visits from visitors. The same distinction matters before we even start counting answers.
+
+### Coverage, volunteering and nonresponse
+
+**Undercoverage** occurs when the method leaves members of the target population out of reach. Drawing names from the pass list excludes students who did not buy a pass. Interviewing people at the register misses everyone who always turns away.
+
+In a **voluntary response** poll, people decide for themselves whether to enter the observed group. If the dining hall posts a public link asking for comments on line length, people with strong experiences might make a special effort to respond. Others may walk by without reading it.
+
+**Nonresponse** occurs when we seek information from a selected case and fail to obtain it. A student might ignore the invitation, miss the call or complete the survey while skipping the one question we need.
+
+These problems can occur together. A poll posted in a bus riders' app may exclude students without the app and attract volunteers among the ones who have it.
+
+### How to explain the concern
+
+It is easy to object that “some people might be missing.” Some people are missing from almost every sample. We need to explain why their absence could change the answer in a particular direction.
+
+Suppose the library asks students who are leaving at midnight whether it should stay open later. Anyone who cannot get home after the last bus leaves at ten is unlikely to be there. If those students would leave by ten even with longer hours, interviewing only late visitors could overstate demand among all students.
+
+Now suppose an interviewer tells you that a thunderstorm interrupted the survey and destroyed a sealed envelope containing ten completed forms. You have lost information. If the ten forms were drawn blindly from a well-mixed stack for transport, you have no particular reason from that fact alone to expect that the lost forms favored either answer.
+
+**Selection bias** is a systematic tendency for the way cases enter or remain in a study to distort the result for the target. A plausible way for distortion to occur gives us a reason for concern. To say how far the actual result missed the target, we would need further evidence.
+
+::: core-box
+Try completing this explanation.
+
+“People who \_\_\_\_\_\_ were easier to include because \_\_\_\_\_\_. If those people tend to answer \_\_\_\_\_\_ more often, the reported share could be too \_\_\_\_\_\_ for the target population.”
+
+If you can make a good case for either direction, say what you would need to learn to distinguish them.
+:::
+
+::: practice-box
+### Practice 3 · The last ferry
+
+A ferry operator wants to know what share of island residents would use a later departure. Staff interview passengers aboard the current last ferry. A planner says the survey must underestimate demand because people who already missed the boat cannot answer.
+
+Explain how the planner could be right. Then give a reason the same survey could overestimate demand among island residents. Assume everyone interviewed lives on the island.
+
+<details>
+
+<summary>Hint</summary>
+
+Compare a resident whose shift ends too late for this boat with one who rarely leaves the island.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Residents who finish work too late to take the current ferry might welcome a later trip. Missing them could pull reported demand down. Current last-ferry riders may also have more use for evening travel than the many residents who rarely leave the island. Emphasizing frequent evening travelers could push the result up.
+
+Both groups can be missing from the same survey. The method alone does not tell us which effect is larger. Drawing from a resident list and reaching people at different times would help us hear from both groups.
+
+</details>
+:::
+
+::: practice-box
+### Practice 4 · Same invitations, different replies
+
+A college draws 100 students from its complete roster to ask whether they have dependable internet access at home. The invitation goes by postal mail. Consider two versions of the follow-up.
+
+- **A.** The only way to answer is to join a live video call from home. Sixty students answer.
+- **B.** A prepaid reply card is also available. All 100 students answer.
+
+The selected names and the wording of the question stay the same. Assume that each student would give the same answer by either method.
+
+Which version better supports an estimate for the college? What could go wrong in A? Does B settle the exact college percentage?
+
+<details>
+
+<summary>Hint</summary>
+
+What resource does a student need in order to report a lack of that very resource?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+B obtains an answer from every selected student. In A, students with unreliable access may have more difficulty joining the call, so the observed share with dependable access could be too high. The postcard removes that particular barrier.
+
+B settles the percentage for the 100 students. To judge how well it describes the college, we still want to know how the 100 were drawn. A complete roster tells us who was available. It leaves the selection rule open.
+
+</details>
+:::
+
+::: practice-box
+### Practice 5 · A response rate of 100%
+
+Every employee on the day shift at a warehouse answers a question about whether the staff cafeteria is open during their meal break. The manager reports that 100% of employees responded. The warehouse also has an overnight shift that received no invitation.
+
+Repair the manager's statement. Would repeated reminders to the day shift improve the evidence about overnight access? What would you check if you wanted to verify the hours independently?
+
+<details>
+
+<summary>Hint</summary>
+
+Separate the group that received the question from the group named in the report.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+“Every day-shift employee responded.” The manager has complete responses for one shift. Reminders to people who already answered cannot bring in the overnight shift.
+
+Include overnight employees and compare the cafeteria's actual opening records with the meal breaks for each shift. A posted schedule alone would tell us when the cafeteria was supposed to open.
+
+</details>
+:::
+
+## 7.4 What does a random draw accomplish?
+
+A student proposes a repair for the dining hall survey. Put every enrolled student's name in a box exactly once. Mix thoroughly. Draw names without looking, setting each selected name aside. Ask everyone drawn about the past month, including people who never ate in the dining hall.
+
+In a **simple random sample** of a fixed size, every possible group of that size has the same chance of being selected. We will assume the box works that way whenever we describe a fair draw without replacement. *Without replacement* means that a name drawn once stays out of the box for the rest of that draw.
+
+This procedure lets us reason about which observations to expect under different accounts of the population. We can see how it works with a box small enough to inspect completely.
+
+### Worked example · Four names, two answers
+
+Four students are deciding whether to move a study session to Friday. Alex, Blair and Casey favor the move. Drew opposes it. For this example we know all four opinions. We will hide two of them by drawing just two names and asking those students.
+
+List all the pairs you could draw. Treat Alex with Blair as the same pair as Blair with Alex. Before looking at the table, predict whether you can draw a pair in which exactly 75% favor the move.
+
+| Names drawn     | Favor moving | Share in favor |
+|:----------------|-------------:|---------------:|
+| Alex and Blair  |       2 of 2 |           100% |
+| Alex and Casey  |       2 of 2 |           100% |
+| Alex and Drew   |       1 of 2 |            50% |
+| Blair and Casey |       2 of 2 |           100% |
+| Blair and Drew  |       1 of 2 |            50% |
+| Casey and Drew  |       1 of 2 |            50% |
+
+Every pair is equally eligible. Half the pairs give a unanimous yes and half give a split. The actual share in the group is 75%. **Every possible sample misses that exact percentage.**
+
+The differences we would see across samples drawn by the same chance procedure are called **sampling variation**. Nobody had to make a mistake for the results to vary. A second team can use exactly the same procedure on the same population and get a different answer.
+
+### Turn the question around
+
+Usually we see the sample and have to reason about the larger group. Suppose you draw two names fairly and both students favor the move. You have yet to hear from the other two.
+
+Consider three possible accounts of the four students. Use the same six pairs each time.
+
+| Possible number in favor among all four | Pairs that would give two yes answers |
+|:-----------------------------------|-----------------------------------:|
+| Exactly two | 1 of 6 |
+| Exactly three | 3 of 6 |
+| All four | 6 of 6 |
+
+If exactly two favor the move, only the pair containing those two gives you the result you saw. If three favor it, the first table shows three ways to get the result. If everyone favors it, any pair works.
+
+The observation rules out zero and one. It also gives us a way to compare the remaining possibilities. Two yes answers would be easier to obtain with widespread support than with only two supporters.
+
+::: note-box
+“Three of six pairs would say yes **if three students favor the move**” describes what a draw could produce under an assumption. It does not say there is a fifty-fifty chance that exactly three students favor the move now that we have heard two yes answers.
+
+To answer that second question we would also have to consider what we knew about the competing possibilities before the draw. We will return to this change in direction later in the course.
+:::
+
+### Change only the method
+
+Suppose the organizer asks two students who signed a petition supporting the move. Both answer yes. Which row of the second table describes the way the organizer chose people?
+
+None. We counted on every pair being equally likely to appear. If the organizer selects two known supporters, hearing two yes answers is easy even when those are the only two supporters in the group.
+
+The two answers still tell you something. You have located at least two supporters. What you have lost is the reason for treating two yes answers as surprising under the account with only two supporters.
+
+::: practice-box
+### Practice 6 · A split decision
+
+Return to the four students. This time a fair draw of two produces one yes and one no. Which totals are impossible among the four? If exactly two favor the move, how many of the six pairs would give a split? Compare this with the case in which three favor the move.
+
+<details>
+
+<summary>Hint</summary>
+
+Give Alex and Blair yes answers and Casey and Drew no answers. Pair each supporter with each opponent.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Zero and four supporters are impossible because we have seen both answers. One, two and three supporters are possible.
+
+With two supporters we get a split from Alex with Casey, Alex with Drew, Blair with Casey and Blair with Drew. Four of six pairs split. With three supporters only the three pairs containing the lone opponent split. A split is somewhat easier to obtain with two supporters, though it leaves the exact total unresolved.
+
+</details>
+:::
+
+::: practice-box
+### Practice 7 · Everyone had the same chance
+
+Four students share two apartments. Alex lives with Blair, and Casey lives with Drew. A researcher flips a fair coin to pick one apartment and interviews both residents. Each student has a one-in-two chance of being interviewed.
+
+Is this a simple random sample of two students from the four? Suppose the roommates in the first apartment both favor a rent proposal and those in the second both oppose it. What results can the researcher obtain?
+
+<details>
+
+<summary>Hint</summary>
+
+Can Alex and Drew ever be the two students interviewed together?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Only two pairs can appear. The four pairs drawn across apartments have no chance. Equal chances for individuals do not make all pairs equally likely.
+
+The researcher will hear either two yes answers or two no answers, even though the full group is evenly divided. A fair draw from all six pairs would also allow a split. The coin really is random. What the coin selects matters.
+
+</details>
+:::
+
+## 7.5 How much does sample size help?
+
+A college with 20,000 enrolled students has enough funding for one of two projects. It can extend library hours or add weekend bus service. The student newspaper wants to estimate the share of enrolled students who would choose the library. Each student has a preference and must choose one of the two projects.
+
+Two groups have already asked the same question during the same week. Each participant answered once. Assume the answers accurately reflect the students' preferences.
+
+| Study | How students entered | Library votes | Library share |
+|:-----------------|:-----------------|-----------------:|-----------------:|
+| A | Volunteers in the campus app | 3,500 of 5,000 | 70% |
+| B | Simple random sample from the full enrollment roster, with every selected student responding | 280 of 500 | 56% |
+
+The editor has room for one figure in a headline about campus opinion. Which would you recommend? Write a sentence defending your choice before reading on.
+
+### Worked example · Five thousand or five hundred?
+
+Start with A. The poll establishes that at least 3,500 enrolled students would choose the library. That is useful information. Suppose the library needs 3,000 expressions of interest to qualify for a grant. Provided the votes count under the grant rules, the poll settles that question.
+
+For the campus percentage, we need to know how the other 15,000 students might differ from the volunteers. Suppose library users regularly open the app to reserve study rooms while many weekend commuters check bus schedules on a separate service. Library supporters could then have more opportunities to notice the poll. We would want to check that explanation before saying it actually happened.
+
+Study B gives each possible group of 500 students the same chance of appearing. Everyone drawn answered. We have a reason to use 56% as an estimate for the college even though it is based on fewer answers. A different draw could give a different estimate.
+
+One possible headline is “Random survey puts support for longer library hours at 56% among enrolled students.” In the article, give the sample size and explain how the students were drawn. The figure makes a majority plausible. The exact outcome of a vote by the whole college remains uncertain.
+
+### Would another 500 answers help?
+
+Suppose we expand B by drawing 500 additional students fairly from the names left in the box and obtaining complete responses. The combined group is a simple random sample of 1,000. Under this procedure, larger samples generally give percentages that vary less from draw to draw. The full roster is the limiting case. When everyone answers, there is only one possible group to draw.
+
+The next 500 could still move this particular estimate farther from the true percentage. To see why, imagine a college where exactly half prefer the library. A first draw might happen to land exactly at 50%. If the next draw contains slightly more library supporters than bus supporters, the combined result will move away from 50%.
+
+Now imagine expanding A by keeping the app poll open. More volunteers could help, especially if the extra time reaches groups that missed the first announcement. The increase in the count alone tells us little about whether that happened.
+
+::: core-box
+For a fixed target, ask separately what you gain by reaching more cases and what you gain by changing the way cases enter the study. Either change can be useful. They solve different problems.
+:::
+
+### A census of whom?
+
+A **census** obtains the information of interest for every member of a defined population. Imagine that all 5,000 students who have activated the app answer a question about whether its latest update works on their phones. The other 15,000 have never activated it.
+
+For the question “What share of students with activated accounts reported a problem?” the 5,000 answers give complete coverage. A sample from the full college might contain many students who have no experience with the update.
+
+For the question “What share of all students want a campus service to require the app?” those same 15,000 people matter a great deal. A census of account holders still omits them. The word *census* needs a group attached to it.
+
+::: practice-box
+### Practice 8 · A tempting compromise
+
+The editor proposes averaging 70% and 56% to report 63%. A second editor proposes pooling all the responses so that the larger study receives more influence.
+
+What difficulty remains under either proposal? What additional complication arises if some of the students selected for B also volunteered for A? Recommend a way to report both results.
+
+<details>
+
+<summary>Hint</summary>
+
+Would either calculation change who could see the app poll or who chose to answer it?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Neither calculation explains how app volunteers compare with students who did not volunteer. Pooling lets the larger volunteer group dominate the result. Overlap could also count some students twice, giving those students extra influence.
+
+Report the 56% estimate from the complete-response random sample of 500. Report separately that 70% of the 5,000 app volunteers preferred the library. Readers can then see which group supplied each percentage and why the newspaper used one for its campus estimate.
+
+</details>
+:::
+
+::: practice-box
+### Practice 9 · The right study for the job
+
+An orchestra has 80 members. All 80 report whether their assigned music stands need repair. Separately, the school obtains responses from a simple random sample of 300 of its 2,000 students about whether they would attend an outdoor concert. Every selected student answers.
+
+Which record would you use to arrange stand repairs? Which would you use to estimate student interest in the concert? Would either establish attendance at a concert next month?
+
+<details>
+
+<summary>Hint</summary>
+
+Name the person or object that would occupy one row of each report. Then identify the outcome recorded in that row.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Use the complete set of orchestra reports to identify stands reported as needing repair. Inspect the stands if you need to verify the faults. For student interest, use the 300 answers drawn from the full student body. The concert survey measures stated intentions. A conflict with the concert date, among other things, could keep interested students away.
+
+</details>
+:::
+
+## 7.6 How far can we take the result?
+
+It is tempting to end every report with “We only know about the people who answered.” In some cases that throws away evidence. In others, it overlooks a conclusion we can establish even about people who never answered.
+
+### A majority without a random sample
+
+A cooperative has 100 members. Seventy choose to answer a poll. Fifty-four vote in favor of a proposal and sixteen vote against it. Assume each member has one fixed preference, votes honestly and can vote only once.
+
+Could a majority of the membership oppose the proposal? Give all thirty missing votes to the opposition. That would produce 46 opposed and still leave 54 in favor. A majority favors the proposal even under the most unfavorable arrangement of the missing answers.
+
+Could we say that exactly 54% favor it? All thirty missing members could favor it too. The number in favor could be anywhere from 54 through 84. The evidence settles the majority question while leaving the exact percentage open.
+
+Compare that case with the random sample of 500 college students. There we had a useful estimate of a percentage, but 280 observed supporters could not settle a majority among 20,000 by counting alone.
+
+::: reference-box
+**Three ways to report a result**
+
+| What the evidence supports | Wording you could use |
+|:-----------------------------------|:-----------------------------------|
+| An observed share | “Of the 500 students drawn, 280 chose the library.” |
+| An estimate based on the selection procedure | “We estimate that 56% of enrolled students prefer the library, based on a simple random sample with full response.” |
+| A conclusion that holds however the missing cases turn out | “At least 54 of the 100 members favor the proposal, so a majority favors it.” |
+
+When a stronger claim is unresolved, name what would settle it. Explain what makes an estimate useful if you offer one.
+:::
+
+### Moving to a different population
+
+Suppose a second college asks to use the library estimate. It is across town. It has the same enrollment and offers many of the same degrees. Are those similarities enough?
+
+Imagine that the second college already keeps its library open all night but ends bus service at noon on Saturdays. A choice between extending hours and adding buses would mean something quite different there. The first college's random draw included no students from the second.
+
+A useful response would identify what to check. Compare existing services, the specific improvements on offer and the transportation needs of students at each college. If the second college can collect answers directly from its own roster, it can avoid relying so heavily on those similarities.
+
+::: practice-box
+### Practice 10 · When can the count settle it?
+
+A club has 120 members. Ninety volunteer an answer. Fifty-nine favor a dues increase and 31 oppose it. Each member has one fixed preference and answers honestly.
+
+Is a majority of the club in favor? What is the smallest number of additional favorable answers that would establish a majority whatever the rest say? If you receive just one more favorable answer, is the majority claim contradicted?
+
+<details>
+
+<summary>Hint</summary>
+
+Write down the smallest count greater than half of 120. Then consider how many members remain unheard.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+A majority requires 61. The 59 known supporters could be the only supporters, or every one of the 30 unheard members could also favor the increase. There is insufficient information.
+
+Two additional favorable answers establish the majority. One brings us to 60. With 29 still unheard, the final total could remain at 60 or exceed it. The claim is still unresolved. Failing to establish a majority is different from establishing that there is none.
+
+</details>
+:::
+
+## 7.7 Integrated practice
+
+For each case, first write the sentence you would put in a public report. Then identify one conclusion that would go beyond the evidence. Give a reason specific to the way the information was collected.
+
+::: practice-box
+### Practice 11 · A city of cyclists?
+
+A city has 12,000 adult residents. A newspaper runs the headline “Three out of four adults in our city ride a bicycle to work each week.”
+
+The reporter sends you the material behind the article.
+
+- **Event sheet.** At a bicycle festival, 800 different adult city residents answered a question at a booth. Of those, 600 said they rode a bicycle to work at least once in the previous seven days.
+- **Radio segment.** A host quoted the 75% figure from the newspaper.
+- **City survey.** The city drew a simple random sample of 400 from a complete list of adult residents. All answered the same question about the same seven days. Eighty answered yes. Those without a job were instructed to answer no in both studies.
+
+1.  Repair the newspaper headline while retaining the 75% figure.
+2.  Which figure would you use to estimate the share of all adult residents who rode to work in that week? Explain the difference in the designs.
+3.  What does the radio segment add to the evidence about cycling?
+4.  The transit office now asks about the share of **employed** adults who cycled to work. What additional information would you request for the city sample?
+5.  Would a complete count for the original week establish that the same share rides to work every week?
+
+<details>
+
+<summary>Hint</summary>
+
+Check the group, the time period and the route by which each report obtained its number. When the target changes, decide which cases should remain in the denominator.
+
+</details>
+
+<details>
+
+<summary>Solution and sample response</summary>
+
+“Among 800 adult residents who answered at the bicycle festival, 75% said they cycled to work at least once in the previous seven days.”
+
+Use 80 out of 400, or 20%, as the city estimate for that week. The roster draw gave all groups of 400 the same chance of selection. People interested in cycling might be especially likely to attend the festival and answer at the booth. The festival result could therefore overstate the share citywide.
+
+The radio segment repeats the newspaper's figure and supplies no fresh observation.
+
+Ask for employment status linked to the city responses. Count the employed adults who answered yes and divide by all employed adults in the sample. The 400 include people outside this new target.
+
+Even a census of one week leaves other weeks unobserved. A temporary bridge closure, a festival or unusually good weather could make that week different.
+
+</details>
+:::
+
+::: practice-box
+### Practice 12 · The advising office opens its files
+
+Return to the sixty visitors on pilot Monday. The office finds the actual instructions used by the staff member who collected the twenty answers.
+
+> Draw thirty names by simple random sampling from the complete list of sixty visitors. Email those thirty a link that closes at 6 p.m. Record the responses received by that time.
+
+All invitations were delivered. Twenty people answered by six. Eighteen of them thought the wait reasonable. The office can link the invitations and responses to the waiting times from Module 06.
+
+| Time to see an adviser | All visitors | Invited | Answered | Said reasonable |
+|:-----------------------|-------------:|--------:|---------:|----------------:|
+| Five minutes or less   |           48 |      24 |       18 |              18 |
+| More than five minutes |           12 |       6 |        2 |               0 |
+| **Total**              |       **60** |  **30** |   **20** |          **18** |
+
+The director says, “Since we drew the names randomly, our twenty respondents are a simple random sample. We can report that 90% of Monday's visitors were satisfied with the office.”
+
+1.  Locate the step at which the director loses the guarantee provided by the draw.
+2.  Compare the share of long waits among all visitors, invitees and respondents. What does the table let you say about the direction of a possible error?
+3.  Can you establish that a majority of the thirty invitees considered the wait reasonable? What about a majority of all sixty visitors?
+4.  Repair the director's wording. Recommend a specific follow-up that preserves the original sample.
+
+<details>
+
+<summary>Hint</summary>
+
+The six invited visitors who waited longer supplied two replies. The other 24 supplied eighteen. Count the known favorable answers before making any assumptions about the missing ones. Recheck the wording of the survey question.
+
+</details>
+
+<details>
+
+<summary>Solution and sample response</summary>
+
+The office selected thirty names at random. Replying by six determined which twenty appeared in the final calculation. We have no guarantee that all groups of twenty were equally likely to answer.
+
+Long waits account for 12 of 60 visitors and 6 of 30 invitees, both 20%. They account for only 2 of 20 respondents, or 10%. Among invitees, two of six with long waits replied, compared with eighteen of 24 with shorter waits.
+
+Both respondents with long waits considered the wait unreasonable. If the missing long-wait visitors also tended to dislike the wait, their low participation could make the 90% figure too high. Two replies tell us very little about the views of the other ten visitors with long waits. The table shows the imbalance in participation. The size and direction of the actual error for all sixty remain unresolved.
+
+Eighteen favorable answers already exceed half of thirty. A majority of invitees therefore considered the wait reasonable. For all sixty, we know of eighteen favorable answers and two unfavorable ones. The other forty could put the total on either side of thirty.
+
+“Eighteen of twenty respondents considered Monday's wait reasonable. Visitors with longer waits made up a smaller share of respondents than of all visitors.” The question concerned the wait. Satisfaction with the office includes matters the survey never asked about.
+
+Contact the ten original invitees who did not reply. Offer another time and a phone option using the same question. Replacing them with ten new volunteers would leave the original gap unexplored.
+
+</details>
+
+### One additional record
+
+The ten remaining invitees all answer by phone. Six had waited five minutes or less. Five of those six say the wait was reasonable. Among the four with longer waits, one says it was reasonable. Assume each person reports the opinion they held on Monday.
+
+Revise the report. What can you now estimate for the sixty visitors? How many additional favorable answers from outside the selected group would settle the majority question by counting alone?
+
+<details>
+
+<summary>Solution</summary>
+
+The follow-up adds six favorable answers. We now have 24 of 30, or 80%, in the original simple random sample with complete response. We now have responses from all six of the selected visitors with long waits.
+
+“We estimate that 80% of Monday's visitors considered the wait reasonable. All thirty visitors selected at random from the day's sixty visitors answered, including ten reached on follow-up.”
+
+The first twenty respondents gave a higher percentage than the completed sample. The exact percentage across all sixty remains unknown. We would need seven more favorable answers to reach 31 known supporters and establish a majority by counting alone. We already have good evidence for a majority without those seven answers.
+
+</details>
+:::
+
+## 7.8 Summary and mastery checklist
+
+The first twenty replies and the final thirty replies both gave us accurate percentages for the people who answered. The follow-up restored something we had reason to care about before seeing a single answer. We could now account for everyone the random draw selected.
+
+Try the following tasks without opening a solution.
+
+- Name the target population, sampling frame, selected sample and observed sample in an unfamiliar case.
+- Describe someone who could never appear in the records and someone who could have appeared but did not respond.
+- Explain why a selection procedure could favor a particular answer. State when you cannot determine the direction.
+- Use the six pairs of four people to explain why two fair draws can disagree.
+- Give a question for which a small random sample is useful and a different question for which a large volunteer count settles the matter.
+- Decide whether the missing answers could change a majority claim.
+- Write an exact description of the sample and a separate estimate for a defensible target.
+
+**Before Blackboard practice**, consider the director's next claim.
+
+> We drew a simple random sample of thirty visitors and heard from all of them. Eighty percent considered the wait reasonable. The new kiosk made visitors more satisfied with their waits.
+
+Suppose you could ask everyone who visited on pilot Monday and obtained exactly the same 80%. What question would still be open?
+
+<details>
+
+<summary>Check your answer</summary>
+
+A complete count would settle what Monday's visitors thought of the wait under the new system. We still do not know what those visitors would have thought of the wait under the old system in otherwise comparable circumstances. More staff, a different mix of appointments or lighter demand could affect the experience.
+
+</details>
+
+Complete the Module 07 practice in Blackboard. For one missed item, identify the first step at which the observed group could have come to differ from the target. If the design supports the claim, explain which feature makes the comparison defensible.
+
+In Module 08 we will ask what would have happened without a change. Keep track of what the office chose at random. Drawing names for a survey and deciding by lot which check-in system each visitor uses answer different questions.
+
+## 7.9 Optional reading · From logic to probability
+
+::: reference-box
+**For future study.** The required work for Module 07 ends with the mastery checklist and Blackboard practice. Neither book below is required. You can skip this section without missing anything assessed in this course.
+:::
+
+### A question worth taking with you
+
+Return to the box with four names. We drew two names and heard two yes answers. Three claims survived our first check. Exactly two, exactly three or all four students might favor the move.
+
+If someone asks whether all four *must* favor the move, one counterexample settles the matter. Let the two people we missed be opponents. We have preserved the evidence and made the conclusion false.
+
+Suppose instead someone asks, “After hearing those two answers, should I take unanimous support more seriously than I did before?”
+
+You already know how to begin. If all four support the move, every pair gives two yes answers. If just two support it, only one of the six pairs does. Under a fair draw, what we observed favors unanimity over the possibility of exactly two supporters. We can say which way the evidence points without deciding that unanimity is now the most plausible account.
+
+Imagine that yesterday you heard Drew make a convincing case against moving the session. Someone else missed that conversation. You both see today's draw and hear the same two yes answers, with the names kept private. You have different information about unanimity. A useful theory of inference should help each of you combine what you already knew with what you just learned.
+
+One approach to probability takes this problem as its starting point. It asks how to reason consistently when what we know falls short of a deduction. The two books below approach that project from different directions.
+
+### A first route through models
+
+**Richard McElreath.** [*Statistical Rethinking: A Bayesian Course with Examples in R and Stan*](https://www.routledge.com/statistical-rethinking-a-bayesian-course-with-examples-in-r-and-stan/mcelreath/p/book/9780367139919). Second edition, CRC Press, 2020.
+
+Start with Chapter 2, “Small Worlds and Large Worlds,” especially the discussion of the garden of forking data. Read the opening examples once for the reasoning. When you come to a calculation, try describing in words which possibilities the author is comparing and how each could give rise to the observations.
+
+Our six pairs are a small model you already understand. We decided what belonged in the box, what counted as a draw and what an answer meant. Try writing those assumptions for the advising survey. Which part of the first twenty replies would be left out if you modeled the entire survey as a single draw from a box?
+
+<details>
+
+<summary>One connection to the chapter</summary>
+
+The draw selected thirty people. A second process determined which twenty replied by the deadline. A model that draws twenty names and treats them as the replies silently skips that second process. It could give a very precise answer to a question about a survey the office never conducted.
+
+</details>
+
+For a later pass, basic probability and some experience reading short programs will help you work through the examples. The [author's companion page](https://xcelab.net/rm/statistical-rethinking/) collects lectures and computing resources. If you are new to programming, leave the code for that later pass.
+
+### A longer route through logic
+
+**E. T. Jaynes.** [*Probability Theory: The Logic of Science*](https://www.cambridge.org/core/books/abs/probability-theory/plausible-reasoning/9D7621850D3DF832EDE2F96482B94FE4). Edited by G. Larry Bretthorst, Cambridge University Press, 2003.
+
+For a short first encounter, try §1.1, “Deductive and plausible reasoning.” Keep the two questions about unanimity beside you. What does a counterexample accomplish for the first question? What would it leave unfinished for the second?
+
+I would save a sustained reading of Jaynes for after a course in probability and some experience with mathematical arguments. When you are ready, follow the development of the probability rules in Chapter 2. Then return to the box of names while reading [§3.1 on sampling without replacement](https://www.cambridge.org/core/books/abs/probability-theory/elementary-sampling-theory/7BA098ED6BB91ACCDE8A8D31A471F456). You have already worked through a very small instance by listing the pairs.
+
+### A way to read either book
+
+Keep one page of notes with three questions.
+
+1.  What possibilities am I considering, and what information am I taking for granted?
+2.  If each possibility were true, how could I have obtained the evidence in front of me?
+3.  What does that evidence give me reason to change my mind about?
+
+If you can answer the second question for a fair draw, try it again for an interviewer who deliberately seeks out supporters. The answers on the page can stay exactly the same while their value as evidence changes.

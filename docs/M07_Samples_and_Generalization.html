@@ -1,0 +1,1340 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.20">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Samples and generalization – COURSE</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-17888a1159294d3eb470f19f6f52f5a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-7f2fd26b669c19c010417720255ddf26.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./M01_Claims_Reasons_and_Conclusions.html">Modules</a></li><li class="breadcrumb-item"><a href="./M07_Samples_and_Generalization.html">Samples and generalization</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">COURSE</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Course Info</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Course Template</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./conventions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Content Conventions</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Modules</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M01_Claims_Reasons_and_Conclusions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Claims, reasons, and conclusions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M02_Meaning_Precision_and_Scope.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Meaning, precision, and scope</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M03_Conditions_Validity_and_Counterexamples.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Conditions, validity, and counterexamples</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M04_Assumptions_and_Argument_Repair.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Assumptions and argument repair</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M05_Sources_Credibility_and_Corroboration.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Sources, credibility, and corroboration</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M06_Measurement_and_Quantitative_Comparisons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Measurement and quantitative comparisons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M07_Samples_and_Generalization.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Samples and generalization</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#the-twenty-people-who-answered" id="toc-the-twenty-people-who-answered" class="nav-link active" data-scroll-target="#the-twenty-people-who-answered">7.1 The twenty people who answered</a></li>
+  <li><a href="#who-could-appear-in-the-records" id="toc-who-could-appear-in-the-records" class="nav-link" data-scroll-target="#who-could-appear-in-the-records">7.2 Who could appear in the records?</a></li>
+  <li><a href="#how-did-some-answers-become-easier-to-obtain" id="toc-how-did-some-answers-become-easier-to-obtain" class="nav-link" data-scroll-target="#how-did-some-answers-become-easier-to-obtain">7.3 How did some answers become easier to obtain?</a></li>
+  <li><a href="#what-does-a-random-draw-accomplish" id="toc-what-does-a-random-draw-accomplish" class="nav-link" data-scroll-target="#what-does-a-random-draw-accomplish">7.4 What does a random draw accomplish?</a></li>
+  <li><a href="#how-much-does-sample-size-help" id="toc-how-much-does-sample-size-help" class="nav-link" data-scroll-target="#how-much-does-sample-size-help">7.5 How much does sample size help?</a></li>
+  <li><a href="#how-far-can-we-take-the-result" id="toc-how-far-can-we-take-the-result" class="nav-link" data-scroll-target="#how-far-can-we-take-the-result">7.6 How far can we take the result?</a></li>
+  <li><a href="#integrated-practice" id="toc-integrated-practice" class="nav-link" data-scroll-target="#integrated-practice">7.7 Integrated practice</a></li>
+  <li><a href="#summary-and-mastery-checklist" id="toc-summary-and-mastery-checklist" class="nav-link" data-scroll-target="#summary-and-mastery-checklist">7.8 Summary and mastery checklist</a></li>
+  <li><a href="#optional-reading-from-logic-to-probability" id="toc-optional-reading-from-logic-to-probability" class="nav-link" data-scroll-target="#optional-reading-from-logic-to-probability">7.9 Optional reading · From logic to probability</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./M01_Claims_Reasons_and_Conclusions.html">Modules</a></li><li class="breadcrumb-item"><a href="./M07_Samples_and_Generalization.html">Samples and generalization</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Samples and generalization</h1>
+<p class="subtitle lead">Module 07 · Reasoning and evidence</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="the-twenty-people-who-answered" class="level2">
+<h2 class="anchored" data-anchor-id="the-twenty-people-who-answered">7.1 The twenty people who answered</h2>
+<p>The advising office wants to know whether visitors thought Monday’s wait was reasonable. You have the same figures you had at the end of Module 06. Sixty people visited. Twenty answered the question. Eighteen of those twenty said yes.</p>
+<p>The director asks you to put an estimate in the report. Before you answer, a staff member offers to show you how the office collected the responses.</p>
+<p>Consider two possible accounts of that afternoon.</p>
+<blockquote class="blockquote">
+<p><strong>Account A.</strong> I stood by the door until I had twenty responses. I asked people who came out of their meetings smiling. I thought they would be more willing to stop and talk.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Account B.</strong> I put one slip for each of the sixty visitors in a box. I mixed the slips thoroughly and drew twenty without looking. I called those twenty people that afternoon. Everyone I called answered the question.</p>
+</blockquote>
+<p>Assume that people answered honestly and that each person would have given the same answer by phone or at the door.</p>
+<p>Write down a sentence you would be willing to put in the report under either account. Then write down something you would be more comfortable saying under B than under A.</p>
+<section id="what-changed" class="level3">
+<h3 class="anchored" data-anchor-id="what-changed">What changed?</h3>
+<p>Under either account, 90% of respondents thought the wait was reasonable. Under either account, you can still imagine that all forty people whose answers you lack thought the wait was unreasonable. The arithmetic from Module 06 survives intact.</p>
+<p>Now imagine that only eighteen of the sixty visitors thought the wait was reasonable. To obtain our result, the staff member would have to find <strong>every one of them</strong> while hearing from only two of the other forty-two.</p>
+<p>If a short wait often sends people out smiling, the staff member in A has a way of finding many satisfied visitors. In B, the slips give the staff member no such assistance. Drawing every satisfied visitor in a draw of just twenty would be quite a surprise.</p>
+<p>This gives us two questions we can answer differently.</p>
+<ol type="1">
+<li>Could as few as eighteen visitors have considered the wait reasonable?</li>
+<li>Under the method the office used, would we readily expect to hear eighteen favorable answers if there were only eighteen favorable visitors to find?</li>
+</ol>
+<p>In Module 03, finding one possible arrangement could settle whether a conclusion <em>had</em> to follow. Now we also care about how readily different arrangements could produce the evidence we have.</p>
+<div class="core-box">
+<p><strong>For whom is this result informative?</strong></p>
+<p>Start with the people or things named in the conclusion. Trace the steps that put some of them into the records. Ask whether those steps would tend to favor one answer over another.</p>
+</div>
+<p>By the end of this chapter, you should be able to</p>
+<ul>
+<li>identify the group a claim concerns, the group available for selection and the cases actually observed,</li>
+<li>explain how someone could be left out and why that might matter,</li>
+<li>distinguish the effects of drawing a different sample from the effects of repeatedly favoring certain cases,</li>
+<li>compare two ways of collecting evidence for the same claim, and</li>
+<li>write a conclusion that distinguishes an observed result from an estimate for a larger group.</li>
+</ul>
+<p>The cases are fictional. Unless a question tells you otherwise, take the records and the descriptions of how they were obtained as accurate. Write your own answer before opening each solution. You can do the work in this chapter with counts, fractions and the reasoning you have already practiced.</p>
+</section>
+</section>
+<section id="who-could-appear-in-the-records" class="level2">
+<h2 class="anchored" data-anchor-id="who-could-appear-in-the-records">7.2 Who could appear in the records?</h2>
+<p>A college wants to know whether students would use a late bus during final exams. The transportation director sends a questionnaire to a random selection of 200 names from the list of students who purchased a bus pass this semester. Of the 200 selected, 140 respond. Ninety-eight respondents say they would use the bus.</p>
+<p>The director writes, “Seventy percent of our students would use a late bus.”</p>
+<p>You check the arithmetic. Ninety-eight is indeed 70% of 140. Now put yourself in the position of a student who walks home because the last bus leaves too early. You would buy a pass if the route ran later. How could your answer have entered the director’s calculation?</p>
+<section id="four-groups-worth-keeping-separate" class="level3">
+<h3 class="anchored" data-anchor-id="four-groups-worth-keeping-separate">Four groups worth keeping separate</h3>
+<p>The <strong>target population</strong> consists of the people or things we want to describe. The target comes from the question. In this case, take “our students” to mean everyone currently enrolled at the college.</p>
+<p>The <strong>sampling frame</strong> is the list or other means we use to identify cases available for selection. Here it is the pass purchase list. Assume the list contains each current student who bought a pass exactly once and nobody else.</p>
+<p>The <strong>selected sample</strong> consists of the cases chosen for the study. The <strong>observed sample</strong> consists of the cases for which we actually obtained the information in question. In a survey we often call the people who answer the <strong>respondents</strong>.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Role</th>
+<th style="text-align: left;">In the late bus survey</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Target population</td>
+<td style="text-align: left;">All currently enrolled students</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sampling frame</td>
+<td style="text-align: left;">This semester’s list of student pass buyers</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Selected sample</td>
+<td style="text-align: left;">The 200 students drawn from that list</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Observed sample</td>
+<td style="text-align: left;">The 140 who answered the question</td>
+</tr>
+</tbody>
+</table>
+<p>Where do the 98 belong? They are the people in the observed sample who gave one particular answer. The other 42 respondents are just as much a part of the evidence.</p>
+<p>The student who walks home was missing before the first name was drawn. A pass buyer who received the questionnaire but ignored it disappeared at a later step. Those two students suggest different repairs.</p>
+</section>
+<section id="worked-example-change-the-question" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-change-the-question">Worked example · Change the question</h3>
+<p>Suppose the director replaces “our students” with “students who bought a pass this semester.” The list now fits the target. We still have sixty people who were invited and whose opinions we do not know.</p>
+<p>Suppose instead that the director asks, “What share of the students who answered this question said they would use the late bus?” We can give an exact answer. All 140 responses are in hand.</p>
+<p>There is a further change we could make that would take us back to Module 06. The director might ask how many students <em>will board</em> a particular bus on the last night of exams. Even if every enrolled student answered the survey, a stated intention and an actual boarding are different events.</p>
+</section>
+<section id="practice-1-the-equipment-room" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-1-the-equipment-room">Practice 1 · The equipment room</h3>
+<p>A school wants to estimate what share of all students enrolled in science courses need weekend access to equipment. Staff draw 80 names from a list of students who checked out equipment last month. Fifty reply, and 35 say they need weekend access.</p>
+<p>Identify the four groups in the study. What percentage can you report exactly? Give an example of a student whose need might help explain their absence from the list.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Think of a student whose weekday schedule conflicts with every hour the equipment room is open.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The target is all students enrolled in science courses. The frame is last month’s checkout list. The selected sample consists of the 80 drawn, and the observed sample consists of the 50 respondents. Exactly 35 of 50 respondents, or 70%, reported a need for weekend access.</p>
+<p>A student who works during all weekday opening hours may have been unable to check anything out. The very reason the student needs weekend access could keep that student off the list.</p>
+</details>
+</section>
+<section id="practice-2-four-possible-denominators" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-2-four-possible-denominators">Practice 2 · Four possible denominators</h3>
+<p>A residence hall has 400 residents. All 400 appear once on its roster. Staff draw 100 names, receive 80 answers and count 60 votes for a quiet floor.</p>
+<p>Find the share of invited residents who responded, the share of respondents who voted yes and the share of all residents known to have voted yes in this survey. Which of these tells you the exact share of all residents who favor the proposal?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Finish each statement as a count “out of” a named group. Distinguish casting a vote from holding an opinion.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Eighty out of 100 invitees responded, or 80%. Sixty out of 80 respondents voted yes, or 75%. Sixty out of 400 residents, or 15%, are recorded as voting yes.</p>
+<p>None gives the exact share of all residents who favor the proposal. In particular, saying 15% voted yes in this survey leaves open what the other 320 residents without recorded answers think.</p>
+</details>
+</section>
+</section>
+<section id="how-did-some-answers-become-easier-to-obtain" class="level2">
+<h2 class="anchored" data-anchor-id="how-did-some-answers-become-easier-to-obtain">7.3 How did some answers become easier to obtain?</h2>
+<p>Imagine asking the following question about a campus dining hall.</p>
+<blockquote class="blockquote">
+<p>During the past month, did you ever decide against eating here because the line was too long?</p>
+</blockquote>
+<p>A worker offers the survey to every tenth person who reaches the cash register. The worker is careful. Nobody is skipped, and everyone selected replies.</p>
+<p>A student in line tells you that she walked out twice last week. She will have a chance to report those experiences when she pays today. Her roommate walked out twice last week and has never made it to the register. The roommate has no such opportunity.</p>
+<p>Even among paying customers, a person who eats there every day has more chances to encounter the survey than someone who goes once. In Module 06 we learned to distinguish visits from visitors. The same distinction matters before we even start counting answers.</p>
+<section id="coverage-volunteering-and-nonresponse" class="level3">
+<h3 class="anchored" data-anchor-id="coverage-volunteering-and-nonresponse">Coverage, volunteering and nonresponse</h3>
+<p><strong>Undercoverage</strong> occurs when the method leaves members of the target population out of reach. Drawing names from the pass list excludes students who did not buy a pass. Interviewing people at the register misses everyone who always turns away.</p>
+<p>In a <strong>voluntary response</strong> poll, people decide for themselves whether to enter the observed group. If the dining hall posts a public link asking for comments on line length, people with strong experiences might make a special effort to respond. Others may walk by without reading it.</p>
+<p><strong>Nonresponse</strong> occurs when we seek information from a selected case and fail to obtain it. A student might ignore the invitation, miss the call or complete the survey while skipping the one question we need.</p>
+<p>These problems can occur together. A poll posted in a bus riders’ app may exclude students without the app and attract volunteers among the ones who have it.</p>
+</section>
+<section id="how-to-explain-the-concern" class="level3">
+<h3 class="anchored" data-anchor-id="how-to-explain-the-concern">How to explain the concern</h3>
+<p>It is easy to object that “some people might be missing.” Some people are missing from almost every sample. We need to explain why their absence could change the answer in a particular direction.</p>
+<p>Suppose the library asks students who are leaving at midnight whether it should stay open later. Anyone who cannot get home after the last bus leaves at ten is unlikely to be there. If those students would leave by ten even with longer hours, interviewing only late visitors could overstate demand among all students.</p>
+<p>Now suppose an interviewer tells you that a thunderstorm interrupted the survey and destroyed a sealed envelope containing ten completed forms. You have lost information. If the ten forms were drawn blindly from a well-mixed stack for transport, you have no particular reason from that fact alone to expect that the lost forms favored either answer.</p>
+<p><strong>Selection bias</strong> is a systematic tendency for the way cases enter or remain in a study to distort the result for the target. A plausible way for distortion to occur gives us a reason for concern. To say how far the actual result missed the target, we would need further evidence.</p>
+<div class="core-box">
+<p>Try completing this explanation.</p>
+<p>“People who ______ were easier to include because ______. If those people tend to answer ______ more often, the reported share could be too ______ for the target population.”</p>
+<p>If you can make a good case for either direction, say what you would need to learn to distinguish them.</p>
+</div>
+</section>
+<section id="practice-3-the-last-ferry" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-3-the-last-ferry">Practice 3 · The last ferry</h3>
+<p>A ferry operator wants to know what share of island residents would use a later departure. Staff interview passengers aboard the current last ferry. A planner says the survey must underestimate demand because people who already missed the boat cannot answer.</p>
+<p>Explain how the planner could be right. Then give a reason the same survey could overestimate demand among island residents. Assume everyone interviewed lives on the island.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Compare a resident whose shift ends too late for this boat with one who rarely leaves the island.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Residents who finish work too late to take the current ferry might welcome a later trip. Missing them could pull reported demand down. Current last-ferry riders may also have more use for evening travel than the many residents who rarely leave the island. Emphasizing frequent evening travelers could push the result up.</p>
+<p>Both groups can be missing from the same survey. The method alone does not tell us which effect is larger. Drawing from a resident list and reaching people at different times would help us hear from both groups.</p>
+</details>
+</section>
+<section id="practice-4-same-invitations-different-replies" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-4-same-invitations-different-replies">Practice 4 · Same invitations, different replies</h3>
+<p>A college draws 100 students from its complete roster to ask whether they have dependable internet access at home. The invitation goes by postal mail. Consider two versions of the follow-up.</p>
+<ul>
+<li><strong>A.</strong> The only way to answer is to join a live video call from home. Sixty students answer.</li>
+<li><strong>B.</strong> A prepaid reply card is also available. All 100 students answer.</li>
+</ul>
+<p>The selected names and the wording of the question stay the same. Assume that each student would give the same answer by either method.</p>
+<p>Which version better supports an estimate for the college? What could go wrong in A? Does B settle the exact college percentage?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>What resource does a student need in order to report a lack of that very resource?</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>B obtains an answer from every selected student. In A, students with unreliable access may have more difficulty joining the call, so the observed share with dependable access could be too high. The postcard removes that particular barrier.</p>
+<p>B settles the percentage for the 100 students. To judge how well it describes the college, we still want to know how the 100 were drawn. A complete roster tells us who was available. It leaves the selection rule open.</p>
+</details>
+</section>
+<section id="practice-5-a-response-rate-of-100" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-5-a-response-rate-of-100">Practice 5 · A response rate of 100%</h3>
+<p>Every employee on the day shift at a warehouse answers a question about whether the staff cafeteria is open during their meal break. The manager reports that 100% of employees responded. The warehouse also has an overnight shift that received no invitation.</p>
+<p>Repair the manager’s statement. Would repeated reminders to the day shift improve the evidence about overnight access? What would you check if you wanted to verify the hours independently?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Separate the group that received the question from the group named in the report.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>“Every day-shift employee responded.” The manager has complete responses for one shift. Reminders to people who already answered cannot bring in the overnight shift.</p>
+<p>Include overnight employees and compare the cafeteria’s actual opening records with the meal breaks for each shift. A posted schedule alone would tell us when the cafeteria was supposed to open.</p>
+</details>
+</section>
+</section>
+<section id="what-does-a-random-draw-accomplish" class="level2">
+<h2 class="anchored" data-anchor-id="what-does-a-random-draw-accomplish">7.4 What does a random draw accomplish?</h2>
+<p>A student proposes a repair for the dining hall survey. Put every enrolled student’s name in a box exactly once. Mix thoroughly. Draw names without looking, setting each selected name aside. Ask everyone drawn about the past month, including people who never ate in the dining hall.</p>
+<p>In a <strong>simple random sample</strong> of a fixed size, every possible group of that size has the same chance of being selected. We will assume the box works that way whenever we describe a fair draw without replacement. <em>Without replacement</em> means that a name drawn once stays out of the box for the rest of that draw.</p>
+<p>This procedure lets us reason about which observations to expect under different accounts of the population. We can see how it works with a box small enough to inspect completely.</p>
+<section id="worked-example-four-names-two-answers" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-four-names-two-answers">Worked example · Four names, two answers</h3>
+<p>Four students are deciding whether to move a study session to Friday. Alex, Blair and Casey favor the move. Drew opposes it. For this example we know all four opinions. We will hide two of them by drawing just two names and asking those students.</p>
+<p>List all the pairs you could draw. Treat Alex with Blair as the same pair as Blair with Alex. Before looking at the table, predict whether you can draw a pair in which exactly 75% favor the move.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Names drawn</th>
+<th style="text-align: right;">Favor moving</th>
+<th style="text-align: right;">Share in favor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Alex and Blair</td>
+<td style="text-align: right;">2 of 2</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Alex and Casey</td>
+<td style="text-align: right;">2 of 2</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Alex and Drew</td>
+<td style="text-align: right;">1 of 2</td>
+<td style="text-align: right;">50%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Blair and Casey</td>
+<td style="text-align: right;">2 of 2</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Blair and Drew</td>
+<td style="text-align: right;">1 of 2</td>
+<td style="text-align: right;">50%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Casey and Drew</td>
+<td style="text-align: right;">1 of 2</td>
+<td style="text-align: right;">50%</td>
+</tr>
+</tbody>
+</table>
+<p>Every pair is equally eligible. Half the pairs give a unanimous yes and half give a split. The actual share in the group is 75%. <strong>Every possible sample misses that exact percentage.</strong></p>
+<p>The differences we would see across samples drawn by the same chance procedure are called <strong>sampling variation</strong>. Nobody had to make a mistake for the results to vary. A second team can use exactly the same procedure on the same population and get a different answer.</p>
+</section>
+<section id="turn-the-question-around" class="level3">
+<h3 class="anchored" data-anchor-id="turn-the-question-around">Turn the question around</h3>
+<p>Usually we see the sample and have to reason about the larger group. Suppose you draw two names fairly and both students favor the move. You have yet to hear from the other two.</p>
+<p>Consider three possible accounts of the four students. Use the same six pairs each time.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Possible number in favor among all four</th>
+<th style="text-align: right;">Pairs that would give two yes answers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Exactly two</td>
+<td style="text-align: right;">1 of 6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Exactly three</td>
+<td style="text-align: right;">3 of 6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">All four</td>
+<td style="text-align: right;">6 of 6</td>
+</tr>
+</tbody>
+</table>
+<p>If exactly two favor the move, only the pair containing those two gives you the result you saw. If three favor it, the first table shows three ways to get the result. If everyone favors it, any pair works.</p>
+<p>The observation rules out zero and one. It also gives us a way to compare the remaining possibilities. Two yes answers would be easier to obtain with widespread support than with only two supporters.</p>
+<div class="note-box">
+<p>“Three of six pairs would say yes <strong>if three students favor the move</strong>” describes what a draw could produce under an assumption. It does not say there is a fifty-fifty chance that exactly three students favor the move now that we have heard two yes answers.</p>
+<p>To answer that second question we would also have to consider what we knew about the competing possibilities before the draw. We will return to this change in direction later in the course.</p>
+</div>
+</section>
+<section id="change-only-the-method" class="level3">
+<h3 class="anchored" data-anchor-id="change-only-the-method">Change only the method</h3>
+<p>Suppose the organizer asks two students who signed a petition supporting the move. Both answer yes. Which row of the second table describes the way the organizer chose people?</p>
+<p>None. We counted on every pair being equally likely to appear. If the organizer selects two known supporters, hearing two yes answers is easy even when those are the only two supporters in the group.</p>
+<p>The two answers still tell you something. You have located at least two supporters. What you have lost is the reason for treating two yes answers as surprising under the account with only two supporters.</p>
+</section>
+<section id="practice-6-a-split-decision" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-6-a-split-decision">Practice 6 · A split decision</h3>
+<p>Return to the four students. This time a fair draw of two produces one yes and one no. Which totals are impossible among the four? If exactly two favor the move, how many of the six pairs would give a split? Compare this with the case in which three favor the move.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Give Alex and Blair yes answers and Casey and Drew no answers. Pair each supporter with each opponent.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Zero and four supporters are impossible because we have seen both answers. One, two and three supporters are possible.</p>
+<p>With two supporters we get a split from Alex with Casey, Alex with Drew, Blair with Casey and Blair with Drew. Four of six pairs split. With three supporters only the three pairs containing the lone opponent split. A split is somewhat easier to obtain with two supporters, though it leaves the exact total unresolved.</p>
+</details>
+</section>
+<section id="practice-7-everyone-had-the-same-chance" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-7-everyone-had-the-same-chance">Practice 7 · Everyone had the same chance</h3>
+<p>Four students share two apartments. Alex lives with Blair, and Casey lives with Drew. A researcher flips a fair coin to pick one apartment and interviews both residents. Each student has a one-in-two chance of being interviewed.</p>
+<p>Is this a simple random sample of two students from the four? Suppose the roommates in the first apartment both favor a rent proposal and those in the second both oppose it. What results can the researcher obtain?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Can Alex and Drew ever be the two students interviewed together?</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Only two pairs can appear. The four pairs drawn across apartments have no chance. Equal chances for individuals do not make all pairs equally likely.</p>
+<p>The researcher will hear either two yes answers or two no answers, even though the full group is evenly divided. A fair draw from all six pairs would also allow a split. The coin really is random. What the coin selects matters.</p>
+</details>
+</section>
+</section>
+<section id="how-much-does-sample-size-help" class="level2">
+<h2 class="anchored" data-anchor-id="how-much-does-sample-size-help">7.5 How much does sample size help?</h2>
+<p>A college with 20,000 enrolled students has enough funding for one of two projects. It can extend library hours or add weekend bus service. The student newspaper wants to estimate the share of enrolled students who would choose the library. Each student has a preference and must choose one of the two projects.</p>
+<p>Two groups have already asked the same question during the same week. Each participant answered once. Assume the answers accurately reflect the students’ preferences.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Study</th>
+<th style="text-align: left;">How students entered</th>
+<th style="text-align: right;">Library votes</th>
+<th style="text-align: right;">Library share</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">Volunteers in the campus app</td>
+<td style="text-align: right;">3,500 of 5,000</td>
+<td style="text-align: right;">70%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">B</td>
+<td style="text-align: left;">Simple random sample from the full enrollment roster, with every selected student responding</td>
+<td style="text-align: right;">280 of 500</td>
+<td style="text-align: right;">56%</td>
+</tr>
+</tbody>
+</table>
+<p>The editor has room for one figure in a headline about campus opinion. Which would you recommend? Write a sentence defending your choice before reading on.</p>
+<section id="worked-example-five-thousand-or-five-hundred" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-five-thousand-or-five-hundred">Worked example · Five thousand or five hundred?</h3>
+<p>Start with A. The poll establishes that at least 3,500 enrolled students would choose the library. That is useful information. Suppose the library needs 3,000 expressions of interest to qualify for a grant. Provided the votes count under the grant rules, the poll settles that question.</p>
+<p>For the campus percentage, we need to know how the other 15,000 students might differ from the volunteers. Suppose library users regularly open the app to reserve study rooms while many weekend commuters check bus schedules on a separate service. Library supporters could then have more opportunities to notice the poll. We would want to check that explanation before saying it actually happened.</p>
+<p>Study B gives each possible group of 500 students the same chance of appearing. Everyone drawn answered. We have a reason to use 56% as an estimate for the college even though it is based on fewer answers. A different draw could give a different estimate.</p>
+<p>One possible headline is “Random survey puts support for longer library hours at 56% among enrolled students.” In the article, give the sample size and explain how the students were drawn. The figure makes a majority plausible. The exact outcome of a vote by the whole college remains uncertain.</p>
+</section>
+<section id="would-another-500-answers-help" class="level3">
+<h3 class="anchored" data-anchor-id="would-another-500-answers-help">Would another 500 answers help?</h3>
+<p>Suppose we expand B by drawing 500 additional students fairly from the names left in the box and obtaining complete responses. The combined group is a simple random sample of 1,000. Under this procedure, larger samples generally give percentages that vary less from draw to draw. The full roster is the limiting case. When everyone answers, there is only one possible group to draw.</p>
+<p>The next 500 could still move this particular estimate farther from the true percentage. To see why, imagine a college where exactly half prefer the library. A first draw might happen to land exactly at 50%. If the next draw contains slightly more library supporters than bus supporters, the combined result will move away from 50%.</p>
+<p>Now imagine expanding A by keeping the app poll open. More volunteers could help, especially if the extra time reaches groups that missed the first announcement. The increase in the count alone tells us little about whether that happened.</p>
+<div class="core-box">
+<p>For a fixed target, ask separately what you gain by reaching more cases and what you gain by changing the way cases enter the study. Either change can be useful. They solve different problems.</p>
+</div>
+</section>
+<section id="a-census-of-whom" class="level3">
+<h3 class="anchored" data-anchor-id="a-census-of-whom">A census of whom?</h3>
+<p>A <strong>census</strong> obtains the information of interest for every member of a defined population. Imagine that all 5,000 students who have activated the app answer a question about whether its latest update works on their phones. The other 15,000 have never activated it.</p>
+<p>For the question “What share of students with activated accounts reported a problem?” the 5,000 answers give complete coverage. A sample from the full college might contain many students who have no experience with the update.</p>
+<p>For the question “What share of all students want a campus service to require the app?” those same 15,000 people matter a great deal. A census of account holders still omits them. The word <em>census</em> needs a group attached to it.</p>
+</section>
+<section id="practice-8-a-tempting-compromise" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-8-a-tempting-compromise">Practice 8 · A tempting compromise</h3>
+<p>The editor proposes averaging 70% and 56% to report 63%. A second editor proposes pooling all the responses so that the larger study receives more influence.</p>
+<p>What difficulty remains under either proposal? What additional complication arises if some of the students selected for B also volunteered for A? Recommend a way to report both results.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Would either calculation change who could see the app poll or who chose to answer it?</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Neither calculation explains how app volunteers compare with students who did not volunteer. Pooling lets the larger volunteer group dominate the result. Overlap could also count some students twice, giving those students extra influence.</p>
+<p>Report the 56% estimate from the complete-response random sample of 500. Report separately that 70% of the 5,000 app volunteers preferred the library. Readers can then see which group supplied each percentage and why the newspaper used one for its campus estimate.</p>
+</details>
+</section>
+<section id="practice-9-the-right-study-for-the-job" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-9-the-right-study-for-the-job">Practice 9 · The right study for the job</h3>
+<p>An orchestra has 80 members. All 80 report whether their assigned music stands need repair. Separately, the school obtains responses from a simple random sample of 300 of its 2,000 students about whether they would attend an outdoor concert. Every selected student answers.</p>
+<p>Which record would you use to arrange stand repairs? Which would you use to estimate student interest in the concert? Would either establish attendance at a concert next month?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Name the person or object that would occupy one row of each report. Then identify the outcome recorded in that row.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Use the complete set of orchestra reports to identify stands reported as needing repair. Inspect the stands if you need to verify the faults. For student interest, use the 300 answers drawn from the full student body. The concert survey measures stated intentions. A conflict with the concert date, among other things, could keep interested students away.</p>
+</details>
+</section>
+</section>
+<section id="how-far-can-we-take-the-result" class="level2">
+<h2 class="anchored" data-anchor-id="how-far-can-we-take-the-result">7.6 How far can we take the result?</h2>
+<p>It is tempting to end every report with “We only know about the people who answered.” In some cases that throws away evidence. In others, it overlooks a conclusion we can establish even about people who never answered.</p>
+<section id="a-majority-without-a-random-sample" class="level3">
+<h3 class="anchored" data-anchor-id="a-majority-without-a-random-sample">A majority without a random sample</h3>
+<p>A cooperative has 100 members. Seventy choose to answer a poll. Fifty-four vote in favor of a proposal and sixteen vote against it. Assume each member has one fixed preference, votes honestly and can vote only once.</p>
+<p>Could a majority of the membership oppose the proposal? Give all thirty missing votes to the opposition. That would produce 46 opposed and still leave 54 in favor. A majority favors the proposal even under the most unfavorable arrangement of the missing answers.</p>
+<p>Could we say that exactly 54% favor it? All thirty missing members could favor it too. The number in favor could be anywhere from 54 through 84. The evidence settles the majority question while leaving the exact percentage open.</p>
+<p>Compare that case with the random sample of 500 college students. There we had a useful estimate of a percentage, but 280 observed supporters could not settle a majority among 20,000 by counting alone.</p>
+<div class="reference-box">
+<p><strong>Three ways to report a result</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">What the evidence supports</th>
+<th style="text-align: left;">Wording you could use</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">An observed share</td>
+<td style="text-align: left;">“Of the 500 students drawn, 280 chose the library.”</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">An estimate based on the selection procedure</td>
+<td style="text-align: left;">“We estimate that 56% of enrolled students prefer the library, based on a simple random sample with full response.”</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">A conclusion that holds however the missing cases turn out</td>
+<td style="text-align: left;">“At least 54 of the 100 members favor the proposal, so a majority favors it.”</td>
+</tr>
+</tbody>
+</table>
+<p>When a stronger claim is unresolved, name what would settle it. Explain what makes an estimate useful if you offer one.</p>
+</div>
+</section>
+<section id="moving-to-a-different-population" class="level3">
+<h3 class="anchored" data-anchor-id="moving-to-a-different-population">Moving to a different population</h3>
+<p>Suppose a second college asks to use the library estimate. It is across town. It has the same enrollment and offers many of the same degrees. Are those similarities enough?</p>
+<p>Imagine that the second college already keeps its library open all night but ends bus service at noon on Saturdays. A choice between extending hours and adding buses would mean something quite different there. The first college’s random draw included no students from the second.</p>
+<p>A useful response would identify what to check. Compare existing services, the specific improvements on offer and the transportation needs of students at each college. If the second college can collect answers directly from its own roster, it can avoid relying so heavily on those similarities.</p>
+</section>
+<section id="practice-10-when-can-the-count-settle-it" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-10-when-can-the-count-settle-it">Practice 10 · When can the count settle it?</h3>
+<p>A club has 120 members. Ninety volunteer an answer. Fifty-nine favor a dues increase and 31 oppose it. Each member has one fixed preference and answers honestly.</p>
+<p>Is a majority of the club in favor? What is the smallest number of additional favorable answers that would establish a majority whatever the rest say? If you receive just one more favorable answer, is the majority claim contradicted?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Write down the smallest count greater than half of 120. Then consider how many members remain unheard.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>A majority requires 61. The 59 known supporters could be the only supporters, or every one of the 30 unheard members could also favor the increase. There is insufficient information.</p>
+<p>Two additional favorable answers establish the majority. One brings us to 60. With 29 still unheard, the final total could remain at 60 or exceed it. The claim is still unresolved. Failing to establish a majority is different from establishing that there is none.</p>
+</details>
+</section>
+</section>
+<section id="integrated-practice" class="level2">
+<h2 class="anchored" data-anchor-id="integrated-practice">7.7 Integrated practice</h2>
+<p>For each case, first write the sentence you would put in a public report. Then identify one conclusion that would go beyond the evidence. Give a reason specific to the way the information was collected.</p>
+<section id="practice-11-a-city-of-cyclists" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-11-a-city-of-cyclists">Practice 11 · A city of cyclists?</h3>
+<p>A city has 12,000 adult residents. A newspaper runs the headline “Three out of four adults in our city ride a bicycle to work each week.”</p>
+<p>The reporter sends you the material behind the article.</p>
+<ul>
+<li><strong>Event sheet.</strong> At a bicycle festival, 800 different adult city residents answered a question at a booth. Of those, 600 said they rode a bicycle to work at least once in the previous seven days.</li>
+<li><strong>Radio segment.</strong> A host quoted the 75% figure from the newspaper.</li>
+<li><strong>City survey.</strong> The city drew a simple random sample of 400 from a complete list of adult residents. All answered the same question about the same seven days. Eighty answered yes. Those without a job were instructed to answer no in both studies.</li>
+</ul>
+<ol type="1">
+<li>Repair the newspaper headline while retaining the 75% figure.</li>
+<li>Which figure would you use to estimate the share of all adult residents who rode to work in that week? Explain the difference in the designs.</li>
+<li>What does the radio segment add to the evidence about cycling?</li>
+<li>The transit office now asks about the share of <strong>employed</strong> adults who cycled to work. What additional information would you request for the city sample?</li>
+<li>Would a complete count for the original week establish that the same share rides to work every week?</li>
+</ol>
+<details>
+<summary>
+Hint
+</summary>
+<p>Check the group, the time period and the route by which each report obtained its number. When the target changes, decide which cases should remain in the denominator.</p>
+</details>
+<details>
+<summary>
+Solution and sample response
+</summary>
+<p>“Among 800 adult residents who answered at the bicycle festival, 75% said they cycled to work at least once in the previous seven days.”</p>
+<p>Use 80 out of 400, or 20%, as the city estimate for that week. The roster draw gave all groups of 400 the same chance of selection. People interested in cycling might be especially likely to attend the festival and answer at the booth. The festival result could therefore overstate the share citywide.</p>
+<p>The radio segment repeats the newspaper’s figure and supplies no fresh observation.</p>
+<p>Ask for employment status linked to the city responses. Count the employed adults who answered yes and divide by all employed adults in the sample. The 400 include people outside this new target.</p>
+<p>Even a census of one week leaves other weeks unobserved. A temporary bridge closure, a festival or unusually good weather could make that week different.</p>
+</details>
+</section>
+<div class="practice-box">
+<section id="practice-12-the-advising-office-opens-its-files" class="level3">
+<h3 class="anchored" data-anchor-id="practice-12-the-advising-office-opens-its-files">Practice 12 · The advising office opens its files</h3>
+<p>Return to the sixty visitors on pilot Monday. The office finds the actual instructions used by the staff member who collected the twenty answers.</p>
+<blockquote class="blockquote">
+<p>Draw thirty names by simple random sampling from the complete list of sixty visitors. Email those thirty a link that closes at 6 p.m. Record the responses received by that time.</p>
+</blockquote>
+<p>All invitations were delivered. Twenty people answered by six. Eighteen of them thought the wait reasonable. The office can link the invitations and responses to the waiting times from Module 06.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Time to see an adviser</th>
+<th style="text-align: right;">All visitors</th>
+<th style="text-align: right;">Invited</th>
+<th style="text-align: right;">Answered</th>
+<th style="text-align: right;">Said reasonable</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Five minutes or less</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">18</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">More than five minutes</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: right;"><strong>60</strong></td>
+<td style="text-align: right;"><strong>30</strong></td>
+<td style="text-align: right;"><strong>20</strong></td>
+<td style="text-align: right;"><strong>18</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The director says, “Since we drew the names randomly, our twenty respondents are a simple random sample. We can report that 90% of Monday’s visitors were satisfied with the office.”</p>
+<ol type="1">
+<li>Locate the step at which the director loses the guarantee provided by the draw.</li>
+<li>Compare the share of long waits among all visitors, invitees and respondents. What does the table let you say about the direction of a possible error?</li>
+<li>Can you establish that a majority of the thirty invitees considered the wait reasonable? What about a majority of all sixty visitors?</li>
+<li>Repair the director’s wording. Recommend a specific follow-up that preserves the original sample.</li>
+</ol>
+<details>
+<summary>
+Hint
+</summary>
+<p>The six invited visitors who waited longer supplied two replies. The other 24 supplied eighteen. Count the known favorable answers before making any assumptions about the missing ones. Recheck the wording of the survey question.</p>
+</details>
+<details>
+<summary>
+Solution and sample response
+</summary>
+<p>The office selected thirty names at random. Replying by six determined which twenty appeared in the final calculation. We have no guarantee that all groups of twenty were equally likely to answer.</p>
+<p>Long waits account for 12 of 60 visitors and 6 of 30 invitees, both 20%. They account for only 2 of 20 respondents, or 10%. Among invitees, two of six with long waits replied, compared with eighteen of 24 with shorter waits.</p>
+<p>Both respondents with long waits considered the wait unreasonable. If the missing long-wait visitors also tended to dislike the wait, their low participation could make the 90% figure too high. Two replies tell us very little about the views of the other ten visitors with long waits. The table shows the imbalance in participation. The size and direction of the actual error for all sixty remain unresolved.</p>
+<p>Eighteen favorable answers already exceed half of thirty. A majority of invitees therefore considered the wait reasonable. For all sixty, we know of eighteen favorable answers and two unfavorable ones. The other forty could put the total on either side of thirty.</p>
+<p>“Eighteen of twenty respondents considered Monday’s wait reasonable. Visitors with longer waits made up a smaller share of respondents than of all visitors.” The question concerned the wait. Satisfaction with the office includes matters the survey never asked about.</p>
+<p>Contact the ten original invitees who did not reply. Offer another time and a phone option using the same question. Replacing them with ten new volunteers would leave the original gap unexplored.</p>
+</details>
+</section>
+<section id="one-additional-record" class="level3">
+<h3 class="anchored" data-anchor-id="one-additional-record">One additional record</h3>
+<p>The ten remaining invitees all answer by phone. Six had waited five minutes or less. Five of those six say the wait was reasonable. Among the four with longer waits, one says it was reasonable. Assume each person reports the opinion they held on Monday.</p>
+<p>Revise the report. What can you now estimate for the sixty visitors? How many additional favorable answers from outside the selected group would settle the majority question by counting alone?</p>
+<details>
+<summary>
+Solution
+</summary>
+<p>The follow-up adds six favorable answers. We now have 24 of 30, or 80%, in the original simple random sample with complete response. We now have responses from all six of the selected visitors with long waits.</p>
+<p>“We estimate that 80% of Monday’s visitors considered the wait reasonable. All thirty visitors selected at random from the day’s sixty visitors answered, including ten reached on follow-up.”</p>
+<p>The first twenty respondents gave a higher percentage than the completed sample. The exact percentage across all sixty remains unknown. We would need seven more favorable answers to reach 31 known supporters and establish a majority by counting alone. We already have good evidence for a majority without those seven answers.</p>
+</details>
+</section>
+</div>
+</section>
+<section id="summary-and-mastery-checklist" class="level2">
+<h2 class="anchored" data-anchor-id="summary-and-mastery-checklist">7.8 Summary and mastery checklist</h2>
+<p>The first twenty replies and the final thirty replies both gave us accurate percentages for the people who answered. The follow-up restored something we had reason to care about before seeing a single answer. We could now account for everyone the random draw selected.</p>
+<p>Try the following tasks without opening a solution.</p>
+<ul>
+<li>Name the target population, sampling frame, selected sample and observed sample in an unfamiliar case.</li>
+<li>Describe someone who could never appear in the records and someone who could have appeared but did not respond.</li>
+<li>Explain why a selection procedure could favor a particular answer. State when you cannot determine the direction.</li>
+<li>Use the six pairs of four people to explain why two fair draws can disagree.</li>
+<li>Give a question for which a small random sample is useful and a different question for which a large volunteer count settles the matter.</li>
+<li>Decide whether the missing answers could change a majority claim.</li>
+<li>Write an exact description of the sample and a separate estimate for a defensible target.</li>
+</ul>
+<p><strong>Before Blackboard practice</strong>, consider the director’s next claim.</p>
+<blockquote class="blockquote">
+<p>We drew a simple random sample of thirty visitors and heard from all of them. Eighty percent considered the wait reasonable. The new kiosk made visitors more satisfied with their waits.</p>
+</blockquote>
+<p>Suppose you could ask everyone who visited on pilot Monday and obtained exactly the same 80%. What question would still be open?</p>
+<details>
+<summary>
+Check your answer
+</summary>
+<p>A complete count would settle what Monday’s visitors thought of the wait under the new system. We still do not know what those visitors would have thought of the wait under the old system in otherwise comparable circumstances. More staff, a different mix of appointments or lighter demand could affect the experience.</p>
+</details>
+<p>Complete the Module 07 practice in Blackboard. For one missed item, identify the first step at which the observed group could have come to differ from the target. If the design supports the claim, explain which feature makes the comparison defensible.</p>
+<p>In Module 08 we will ask what would have happened without a change. Keep track of what the office chose at random. Drawing names for a survey and deciding by lot which check-in system each visitor uses answer different questions.</p>
+</section>
+<section id="optional-reading-from-logic-to-probability" class="level2">
+<h2 class="anchored" data-anchor-id="optional-reading-from-logic-to-probability">7.9 Optional reading · From logic to probability</h2>
+<div class="reference-box">
+<p><strong>For future study.</strong> The required work for Module 07 ends with the mastery checklist and Blackboard practice. Neither book below is required. You can skip this section without missing anything assessed in this course.</p>
+</div>
+<section id="a-question-worth-taking-with-you" class="level3">
+<h3 class="anchored" data-anchor-id="a-question-worth-taking-with-you">A question worth taking with you</h3>
+<p>Return to the box with four names. We drew two names and heard two yes answers. Three claims survived our first check. Exactly two, exactly three or all four students might favor the move.</p>
+<p>If someone asks whether all four <em>must</em> favor the move, one counterexample settles the matter. Let the two people we missed be opponents. We have preserved the evidence and made the conclusion false.</p>
+<p>Suppose instead someone asks, “After hearing those two answers, should I take unanimous support more seriously than I did before?”</p>
+<p>You already know how to begin. If all four support the move, every pair gives two yes answers. If just two support it, only one of the six pairs does. Under a fair draw, what we observed favors unanimity over the possibility of exactly two supporters. We can say which way the evidence points without deciding that unanimity is now the most plausible account.</p>
+<p>Imagine that yesterday you heard Drew make a convincing case against moving the session. Someone else missed that conversation. You both see today’s draw and hear the same two yes answers, with the names kept private. You have different information about unanimity. A useful theory of inference should help each of you combine what you already knew with what you just learned.</p>
+<p>One approach to probability takes this problem as its starting point. It asks how to reason consistently when what we know falls short of a deduction. The two books below approach that project from different directions.</p>
+</section>
+<section id="a-first-route-through-models" class="level3">
+<h3 class="anchored" data-anchor-id="a-first-route-through-models">A first route through models</h3>
+<p><strong>Richard McElreath.</strong> <a href="https://www.routledge.com/statistical-rethinking-a-bayesian-course-with-examples-in-r-and-stan/mcelreath/p/book/9780367139919"><em>Statistical Rethinking: A Bayesian Course with Examples in R and Stan</em></a>. Second edition, CRC Press, 2020.</p>
+<p>Start with Chapter 2, “Small Worlds and Large Worlds,” especially the discussion of the garden of forking data. Read the opening examples once for the reasoning. When you come to a calculation, try describing in words which possibilities the author is comparing and how each could give rise to the observations.</p>
+<p>Our six pairs are a small model you already understand. We decided what belonged in the box, what counted as a draw and what an answer meant. Try writing those assumptions for the advising survey. Which part of the first twenty replies would be left out if you modeled the entire survey as a single draw from a box?</p>
+<details>
+<summary>
+One connection to the chapter
+</summary>
+<p>The draw selected thirty people. A second process determined which twenty replied by the deadline. A model that draws twenty names and treats them as the replies silently skips that second process. It could give a very precise answer to a question about a survey the office never conducted.</p>
+</details>
+<p>For a later pass, basic probability and some experience reading short programs will help you work through the examples. The <a href="https://xcelab.net/rm/statistical-rethinking/">author’s companion page</a> collects lectures and computing resources. If you are new to programming, leave the code for that later pass.</p>
+</section>
+<section id="a-longer-route-through-logic" class="level3">
+<h3 class="anchored" data-anchor-id="a-longer-route-through-logic">A longer route through logic</h3>
+<p><strong>E. T. Jaynes.</strong> <a href="https://www.cambridge.org/core/books/abs/probability-theory/plausible-reasoning/9D7621850D3DF832EDE2F96482B94FE4"><em>Probability Theory: The Logic of Science</em></a>. Edited by G. Larry Bretthorst, Cambridge University Press, 2003.</p>
+<p>For a short first encounter, try §1.1, “Deductive and plausible reasoning.” Keep the two questions about unanimity beside you. What does a counterexample accomplish for the first question? What would it leave unfinished for the second?</p>
+<p>I would save a sustained reading of Jaynes for after a course in probability and some experience with mathematical arguments. When you are ready, follow the development of the probability rules in Chapter 2. Then return to the box of names while reading <a href="https://www.cambridge.org/core/books/abs/probability-theory/elementary-sampling-theory/7BA098ED6BB91ACCDE8A8D31A471F456">§3.1 on sampling without replacement</a>. You have already worked through a very small instance by listing the pairs.</p>
+</section>
+<section id="a-way-to-read-either-book" class="level3">
+<h3 class="anchored" data-anchor-id="a-way-to-read-either-book">A way to read either book</h3>
+<p>Keep one page of notes with three questions.</p>
+<ol type="1">
+<li>What possibilities am I considering, and what information am I taking for granted?</li>
+<li>If each possibility were true, how could I have obtained the evidence in front of me?</li>
+<li>What does that evidence give me reason to change my mind about?</li>
+</ol>
+<p>If you can answer the second question for a fair draw, try it again for an interviewer who deliberately seeks out supporters. The answers on the page can stay exactly the same while their value as evidence changes.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

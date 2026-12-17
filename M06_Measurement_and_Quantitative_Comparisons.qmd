@@ -1,0 +1,710 @@
+---
+title: "Measurement and quantitative comparisons"
+subtitle: "Module 06 · Reasoning and evidence"
+lang: en
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+---
+
+## 6.1 Did most students wait less?
+
+The advising office has located the records you requested at the end of Module 05. The director sends you a draft announcement.
+
+> The average wait to see an adviser fell from ten minutes to eight minutes. Most students saved time with the new check-in system.
+
+This time, you can verify the first sentence. Staff linked each visitor’s check-in time to the start of the advising meeting. They did this for all 60 visitors on the Monday of the pilot and all 60 visitors on the preceding Monday. Each person had one meeting on the day they visited.
+
+A student who helped with the pilot reads the announcement and asks, “How many of us actually got in sooner?”
+
+Take a moment to write your answer. If you need more information, describe the record you would like to see. Be specific about what you would look for in that record.
+
+### What the office can already tell us
+
+The office calculated its average by adding up all the minutes visitors waited and dividing by the number of visits. We can reverse that calculation.
+
+| Monday  | Visits | Average wait | Total minutes spent waiting |
+|:--------|-------:|-------------:|----------------------------:|
+| Earlier |     60 |   10 minutes |                         600 |
+| Pilot   |     60 |    8 minutes |                         480 |
+
+The visitors on the pilot Monday spent a combined 120 fewer minutes waiting. Imagine that you have to account for those two hours. Would you take two minutes from each of 60 waits? Could you take ten minutes from each of twelve long waits and leave the other 48 alone?
+
+Both arrangements work. There is another difficulty. We have yet to ask whether anyone came on both Mondays.
+
+::: core-box
+**Does the number reported actually measure what the conclusion requires?**
+
+Try to describe one entry in the original record. Then describe the question you could answer by putting all the entries together. Compare that question with the one you were asked.
+:::
+
+By the end of this chapter, you should be able to
+
+- specify what to measure and explain how a convenient substitute could mislead you,
+- choose between a count and a rate and defend your choice of denominator,
+- describe a change in the original units and relative to a stated baseline,
+- explain how two accurate summaries of the same records can point in different directions, and
+- write a conclusion that preserves what the records establish and identifies what remains open.
+
+The cases are fictional. Work from the supplied records and treat the figures as exact unless a question says otherwise. Write a brief answer before opening a hint or solution. You may use a calculator. The important part of a calculation is being able to say what your answer means.
+
+## 6.2 What did we measure?
+
+A visitor arrives at the advising office at 9 a.m. She gets in line to use the kiosk. At 9:04 she touches the screen for the first time. A number prints at 9:05. An adviser calls her in and begins the meeting at 9:16.
+
+How long did she wait?
+
+| Person asking | Question | Answer |
+|:-----------------------|:-----------------------|-----------------------:|
+| Kiosk designer | How long did it take to get a number once she started using the screen? | 1 minute |
+| Office director | How long did she wait from the start of check-in to the start of the meeting? | 12 minutes |
+| Visitor | How long did I spend at the office before I could speak with an adviser? | 16 minutes |
+
+Suppose the visitor complains about a sixteen-minute wait. The director checks the log and replies that the wait was only twelve minutes. The log could be accurate down to the second. It begins four minutes into the visitor’s experience.
+
+The **quantity of interest** is what we want to know. An **operational definition** gives a procedure for deciding what to observe, count or calculate. A useful test of your definition is to hand it to someone else and ask them to measure the same visit.
+
+“Time until service” leaves room for disagreement. “Count minutes from the visitor’s first touch of the check-in screen until an adviser begins the meeting” gives the next observer two events to watch for. Whether those are the right events depends on the question.
+
+### When one measure stands in for another
+
+A **proxy** is a measure we use as a substitute for something else we care about. The office already knows how quickly the kiosk prints numbers. It would be convenient to use that figure to judge how quickly visitors get to see advisers.
+
+Think about a morning when an adviser calls in sick. The remaining adviser has to meet with everyone. The kiosk can keep printing numbers at its usual speed while the line outside the advising room grows.
+
+This gives us a way to evaluate the proxy. Ask what could change the quantity of interest while leaving the proxy alone. You can also try the reverse. A faster printer might get numbers into visitors’ hands sooner while everybody keeps the same meeting time.
+
+::: note-box
+A measure can be direct for one question and a proxy for another. The printer log is exactly the record you want if the contract requires a number to print within two minutes of starting check-in.
+:::
+
+### Worked example · The first reply
+
+A repair desk promises that a technician will begin reviewing each request within one working day. Its monthly report says that every customer received a reply within ten minutes.
+
+Start by describing a day on which both statements about service could come apart. An automatic message acknowledges every request as soon as it arrives. The technician is away for two days. Every customer receives a prompt reply, even though some requests wait more than a working day for review.
+
+A better record would pair the submission time with the technician’s first documented review. We would also need the desk’s working hours. A request submitted at closing time on Friday could sit for much of the weekend without using any of the next working day.
+
+Now change the promise. The desk guarantees that each customer will receive confirmation of receipt within ten minutes. If the replies confirmed receipt and the delivery times are accurate, the same report establishes compliance for the month. We changed the claim and kept the evidence.
+
+::: practice-box
+### Practice 1 · A trip to the library
+
+A library is considering a second pickup counter. Its goal is to reduce the time visitors spend in the building collecting reserved books. The library can record four events.
+
+1.  A visitor enters the building.
+2.  A clerk scans the visitor’s card at the counter.
+3.  The clerk hands over the books.
+4.  The visitor exits the building.
+
+Some visitors stay to study after collecting their books. Assume each visitor goes directly to the pickup line on arrival.
+
+Which two events would you use? What question would the interval from event 2 to event 3 answer? Give an example in which that interval gets shorter while the wait to collect books gets longer.
+
+<details>
+
+<summary>Hint</summary>
+
+Place yourself at the end of a long line. Which parts of your trip would a clerk’s two timestamps miss?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Use entry and handoff, events 1 and 3. This includes time in line and time at the counter. Using the exit would add time some visitors choose to spend studying.
+
+Events 2 and 3 measure the time from card scan to handoff. Suppose that part falls from three minutes to one, while the time from entry to scan rises from two minutes to eight. Collection now takes nine minutes instead of five. A clerk can process each order faster while a visitor spends longer collecting it.
+
+</details>
+:::
+
+::: practice-box
+### Practice 2 · A quiet study room
+
+The library counts complaints about noise each evening. In October it moves the complaint form from the room entrance to a page that requires students to sign in. The count falls.
+
+Give one explanation consistent with a quieter room and one consistent with unchanged noise. Propose a check that would help distinguish them. What conclusion can you already draw?
+
+<details>
+
+<summary>Hint</summary>
+
+What has to happen between a loud conversation and an entry in the complaint file?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Visitors might have started taking conversations into the hallway. They might also have continued talking just as much while fewer people found or completed the form. The library received fewer recorded complaints. The change in sound levels remains open.
+
+If comparable recordings of sound levels exist for both months, examine them for the same hours and locations using the same equipment settings. If you only have the complaint files, first check whether the decline coincides with the change of form. That timing would give you a reason to investigate reporting, although it would still leave room for a change in noise.
+
+</details>
+:::
+
+## 6.3 How many, and out of how many?
+
+A company sells desk lamps. Its customer service manager receives a short report.
+
+> We received 100 complaints about the spring sales and 70 about the fall sales.
+
+The manager has to assign each complaint to a staff member. The product designer wants to know whether complaints became less frequent for the number of lamps sold.
+
+Write down which person can use the report right away. What would you request for the other person?
+
+### Worked example · The missing sales figures
+
+The company records every complaint received within 30 days of sale. Both groups of sales have completed that period. Staff use the same rules for recording a complaint in each period.
+
+| Sales period | Lamps sold | Complaints | Complaints per 100 lamps sold |
+|:-------------|-----------:|-----------:|------------------------------:|
+| Spring       |     10,000 |        100 |                           1.0 |
+| Fall         |      5,000 |         70 |                           1.4 |
+
+The **count** tells us how many complaints staff received. The manager has 30 fewer complaints to assign. If the question were how many staff hours to schedule, we would also want to know how long the complaints take to handle.
+
+A **rate** tells us how much of one quantity we observed per unit of another. Here we want complaints per 100 lamps sold. Imagine setting the lamps out in groups of 100.
+
+- Spring sales make 100 groups. The 100 complaints amount to one per group on average.
+- Fall sales make 50 groups. The 70 complaints amount to 1.4 per group on average.
+
+The count fell, but the rate rose. Sales fell by half. If complaints had kept pace with sales, we would have expected 50 complaints at the spring rate. The 70 actually received are 20 above that comparison.
+
+You can get the same result by dividing 70 complaints by 5,000 lamps and multiplying by 100. The final multiplication expresses the rate on a convenient scale. We could just as accurately report 14 complaints per 1,000 lamps.
+
+::: core-box
+Read a rate aloud, including the word *per*. The **numerator** tells you what was counted. The **denominator** supplies the amount you are counting it against. Finish the sentence before you compare the numbers.
+:::
+
+### Can we say that 1.4% of the lamps drew complaints?
+
+Consider two possible versions of the fall file.
+
+- Each of 70 different lamps drew one complaint.
+- Each of 35 different lamps drew two complaints.
+
+Both files contain 70 complaints about 5,000 sales. In the first file, 1.4% of lamps drew a complaint. In the second, only 0.7% did.
+
+To calculate the **percentage of lamps with at least one complaint**, count each lamp with a complaint once and divide by all lamps sold in that period. A serial number on each complaint could help distinguish the two files.
+
+Even the improved figure would leave a further question. Some customers may never report a defective lamp. Others might complain about the color of a lamp that works exactly as specified. To study defects, we need a definition of a defect and a way to check lamps against it.
+
+::: practice-box
+### Practice 3 · Two print rooms
+
+East logged 18 paper jams last week. West logged 12. A technician visits once for every jam. A student wants to use the room with fewer jams per 1,000 pages printed.
+
+Which room required more visits? Can you answer the student yet? Choose between asking for the number of printers, the number of pages printed and the number of hours each room was open. Explain your choice.
+
+<details>
+
+<summary>Additional records</summary>
+
+East printed 9,000 pages. West printed 3,000 pages. Both rooms used the same definition of a jam.
+
+</details>
+
+<details>
+
+<summary>Hint</summary>
+
+Count how many groups of 1,000 pages each room printed. Divide the jams among those groups.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+East required 18 visits and West required 12. The initial report gives insufficient information about jams per 1,000 pages. Pages printed supply the denominator the student asked for.
+
+East had 18 jams across nine groups of 1,000 pages, or two per 1,000. West had 12 across three groups, or four per 1,000. East had the lower rate last week. Whether it will have the lower rate next week is a prediction.
+
+</details>
+:::
+
+::: practice-box
+### Practice 4 · One student, several visits
+
+Eighty students made 200 visits to a tutoring center. Twelve visits ended without the student seeing a tutor. The coordinator announces that 6% of students left without seeing a tutor at least once.
+
+Repair the statement using the number 6%. Then give two possible counts of affected students and explain what information would settle the original question.
+
+<details>
+
+<summary>Hint</summary>
+
+Imagine highlighting the twelve rows in the visit log. How many different student IDs might you see?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+“Six percent of visits ended without a meeting with a tutor.” The calculation uses 12 visits out of 200 visits.
+
+One student could have made all twelve unsuccessful visits, or twelve students could each have made one. Both arrangements leave enough other visits to account for all 80 students. Count the distinct student IDs on the highlighted rows and divide by 80.
+
+There is also a useful check on the exact wording. Exactly 6% of 80 would be 4.8 students. No whole number of students gives that exact percentage. Even if the coordinator meant a rounded figure, we would still need the IDs.
+
+</details>
+:::
+
+::: practice-box
+### Practice 5 · Making a comparison possible
+
+A theater reports 24 late arrivals in April and 18 in May. It counts each admission once. No one knows how many people attended in either month.
+
+Construct one pair of attendance totals for which the late arrival percentage fell and another for which it rose. Can you make the percentages equal?
+
+<details>
+
+<summary>Hint</summary>
+
+Try 240 admissions in April. Change May attendance while leaving its 18 late arrivals alone.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+With 240 April admissions, 10% were late. With 240 May admissions, 7.5% were late. With only 120 May admissions, 15% were late. With 180 May admissions, exactly 10% were late.
+
+The late count fell in every version. Each direction for the percentage is possible. That is a concrete reason to answer “insufficient information” when asked about the percentage.
+
+</details>
+:::
+
+## 6.4 Compared with what?
+
+A student organization announces that attendance at its weekly workshop has doubled. Before deciding whether to reserve a larger room, you ask how many people came.
+
+“Four,” the organizer replies. “We had two last week.”
+
+Would your decision be different if the club had grown from 40 to 80? Both clubs doubled. One needs two additional seats and the other needs forty.
+
+The **baseline** is the reference value for a comparison. When we describe change over time, we usually take the earlier value as the baseline. A comparison with a target or a competing service may have a different reference. Identify it before interpreting the change.
+
+### Two ways to describe a change
+
+An **absolute change** gives the difference in the original units. Subtract the baseline from the new value. A negative result indicates a decrease. In words, we can say “fell by 30 complaints” and let *fell* convey the direction.
+
+A **relative change** expresses that difference as a share of the baseline. Ask how large the change was compared with what you started with.
+
+Return to the lamp company. Cover the last two columns and try to supply the descriptions yourself.
+
+| Quantity                 | Spring |  Fall | Absolute change      | Relative change |
+|:-------------------------|-------:|------:|:---------------------|:----------------|
+| Complaints               |    100 |    70 | Down 30 complaints   | Down 30%        |
+| Lamps sold               | 10,000 | 5,000 | Down 5,000 lamps     | Down 50%        |
+| Complaints per 100 lamps |    1.0 |   1.4 | Up 0.4 per 100 lamps | Up 40%          |
+
+For the last row, the increase of 0.4 is four tenths of the original rate of 1.0. If the decimal bothers you, use the rates per 1,000 lamps. The rate rose from 10 to 14. The four additional complaints per 1,000 are 40% of the original ten.
+
+Notice how much you have to supply to interpret “complaints improved by 30%.” Which row? Which direction? What does the writer consider an improvement? A more informative sentence is “The company received 30% fewer complaints on half as many sales.”
+
+### Turning a comparison around
+
+A repair that used to take ten minutes now takes eight. The difference is two minutes. Going from ten to eight removes two of the original ten minutes, a 20% decrease.
+
+Suppose the repair time goes back to ten minutes. The increase is two minutes out of the eight minutes we started with this time. That is a 25% increase.
+
+You can check this without calculating either percentage. One fifth of ten is two. One quarter of eight is also two. The difference in minutes is the same size in both directions. The fractions refer to different starting values.
+
+::: note-box
+If last month had zero complaints and this month had three, the count rose by three. The usual percentage change would require dividing by zero. Report the two counts or their difference. A 100% increase from a positive baseline would mean the count doubled.
+:::
+
+### Choosing the reference period
+
+A transit office publishes the following figures for the same route. Staff classify a trip as on time when it reaches the last stop within five minutes of its scheduled arrival, early or late.
+
+| Period              | Trips on time |
+|:--------------------|--------------:|
+| September last year |           90% |
+| August this year    |           75% |
+| September this year |           84% |
+
+“Service improved in September” sounds reasonable if you have just lived through August. A rider comparing the start of this school year with the start of last school year may have a different view.
+
+For the month-to-month question, use August. For the year-to-year question, use the previous September. For a contract that requires at least 85% on time each month, compare 84% with 85%. The office can report a month-to-month gain, a year-to-year decline and a missed target for the same September.
+
+::: practice-box
+### Practice 6 · The price of a pass
+
+A monthly pass rises from 40 dollars to 50 dollars. A student says, “That is a 25% increase. A 25% discount on the new price would get us right back to the old price.”
+
+Evaluate each sentence. What discount would restore the old price?
+
+<details>
+
+<summary>Hint</summary>
+
+Name the price used to calculate each 25%. How much money must the discount remove?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The increase is 10 dollars out of 40, or 25%. The discount would remove a quarter of 50 dollars, which is 12.50 dollars. That would leave a price of 37.50 dollars. Restoring the original price requires removing 10 dollars out of 50, a 20% discount.
+
+</details>
+:::
+
+::: practice-box
+### Practice 7 · A record month
+
+A food pantry filled 240 orders in March, 300 in April and 270 in May. Last May it filled 225. The board wants to know whether it filled more orders this May than last May. A volunteer says, “Orders are down 10%.”
+
+Which comparison makes the volunteer’s statement accurate? Answer the board’s question in orders and in percent. Is there enough information to call this May the busiest month on record by orders filled?
+
+<details>
+
+<summary>Hint</summary>
+
+For each comparison, identify the number that would represent 100% of the starting volume. A record claim can sometimes be settled with just one earlier month.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+From April to May the count fell by 30 out of 300, or 10%. The board asked for last May’s 225 as the baseline. This May had 45 additional orders, a 20% increase because 45 is one fifth of 225.
+
+The record claim is contradicted. April alone had more orders. We do not need every earlier month to rule out this May as the busiest.
+
+</details>
+:::
+
+## 6.5 When the starting value is a percentage
+
+A college tracks the share of equipment loans returned late. Last term 2% were late. This term 3% were late.
+
+Two students draft headlines.
+
+> Late returns rise by one percentage point.
+
+> Late return rate rises by 50%.
+
+Before looking at the arithmetic, decide whether you would accept either headline. What might a reader think the second headline means?
+
+### Worked example · Put both percentages on the same scale
+
+Imagine 100 loans at each rate. At the earlier rate, two of the 100 would be late. At the new rate, three would be late.
+
+The difference is one more late return per 100 loans. When subtracting two percentages, we report this difference in **percentage points**. The change from 2% to 3% is an increase of one percentage point.
+
+Now compare that one additional late return with the two we started with. One is half of two. The new rate is 50% higher than the old rate.
+
+Both headlines describe the change in the rate if readers take “late returns” to mean the share of loans returned late. We can make that explicit and give readers enough information to check either description.
+
+> The share of loans returned late rose from 2% to 3%, an increase of one percentage point, or 50% relative to last term’s rate.
+
+### Did the staff have more late returns to process?
+
+Our groups of 100 let us compare rates. We never said that the college made the same number of loans each term. Here are the actual totals for this example.
+
+| Term    | Loans | Returned late | Share returned late |
+|:--------|------:|--------------:|--------------------:|
+| Earlier | 1,000 |            20 |                  2% |
+| Current |   500 |            15 |                  3% |
+
+Staff had five fewer late returns to process. If you had concluded that they had 50% more late returns, you would have applied the change in one column to a different column.
+
+### What if the report says “up 1%”?
+
+A 1% relative increase in a rate of 2% adds one hundredth of the original 2%. The result is 2.02%. An increase of one percentage point takes the rate to 3%. In ordinary conversation people sometimes use the same wording for both. Ask for the starting and ending figures if the distinction matters.
+
+::: reference-box
+**Choose the question before doing the arithmetic.**
+
+| Question | Operation | Example |
+|:-----------------------|:-----------------------|:-----------------------|
+| How many more or fewer? | Subtract the earlier count from the later count. | 15 − 20 gives five fewer late returns. |
+| What share of these loans was late? | Divide late loans by all loans in that term. | 15 out of 500 gives 3%. |
+| How far apart are the percentages? | Subtract the percentages and use percentage points. | 3% − 2% gives one percentage point. |
+| How large was the change relative to the start? | Divide the change by the starting value and express the result as a percent. | One point divided by two points gives 50%. |
+
+In the last row, use the same units for the change and the starting value. If the starting value is zero, report the absolute change.
+:::
+
+::: practice-box
+### Practice 8 · Two descriptions of a decline
+
+The share of orders requiring a second delivery fell from 12% to 9%. Write two accurate descriptions of the decline before opening the choices.
+
+<details>
+
+<summary>Compare your wording with these statements</summary>
+
+Which statements are established?
+
+- **A.** The share fell by three percentage points.
+- **B.** The share fell by 25% relative to its earlier value.
+- **C.** Three fewer orders required a second delivery.
+- **D.** Nine of every 100 orders required a second delivery on average in the later period.
+
+</details>
+
+<details>
+
+<summary>Hint</summary>
+
+Picture 100 orders at each rate. Then ask whether either period actually contained 100 orders.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+A, B and D are established. The difference is three percentage points. Three is a quarter of the initial twelve, so the relative decline is 25%. The ending rate is nine per 100.
+
+C could be true if both periods contained 100 orders. If each contained 1,000 orders, the counts would fall from 120 to 90, a difference of 30. The rates alone leave C unsettled.
+
+</details>
+:::
+
+::: practice-box
+### Practice 9 · Two descriptions of success
+
+At a training center the share of students who passed a test on their first attempt rose from 90% to 95%. Every first attempt receives either a pass or a fail.
+
+The director says, “We cut the first-attempt failure rate in half.” A student replies, “That is impossible. The pass rate went up by only five percentage points.”
+
+Can both numerical descriptions be correct? Would the same records establish that half as many students failed on their first attempt?
+
+<details>
+
+<summary>Hint</summary>
+
+Start with the first-attempt failure percentage in each period. Identify the baseline used by the director.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The failure rate went from 10% to 5%. It fell by five percentage points, which is half of its original value. The pass rate rose by five percentage points. The student is right about the size of the gain in points and wrong about the alleged impossibility.
+
+If 100 students took the test in the first period and 200 in the second, ten students failed in each. We need the numbers of first attempts to compare counts. The figures also leave open what produced the change in rates.
+
+</details>
+:::
+
+## 6.6 What can an average tell us?
+
+Return to the advising office. We know that the average wait fell by two minutes. Suppose for a moment that the same five students visited on each of two days. You have their permission to match their visits.
+
+| Student     | First wait, minutes | Second wait, minutes |
+|:------------|--------------------:|---------------------:|
+| Alex        |                   5 |                    6 |
+| Bailey      |                   5 |                    6 |
+| Casey       |                   5 |                    6 |
+| Devon       |                   5 |                    6 |
+| Ellis       |                  30 |                   16 |
+| **Total**   |              **50** |               **40** |
+| **Average** |              **10** |                **8** |
+
+Four students waited an extra minute each. Ellis saved fourteen minutes. The group saved ten minutes in all. Dividing by five gives the familiar two-minute reduction.
+
+Read the table a second time, this time ignoring the size of each difference. Put a check beside each person who waited less. You should have just one check.
+
+Adding minutes gives a large change for one person more influence than a small change for another. Counting people who improved gives each person one vote. Both procedures make sense. They answer different questions.
+
+### The same averages with a different answer
+
+Keep the first column. Replace the second waits with 3, 3, 3, 3 and 28 minutes, respectively. The total is still 40 minutes. All five students now waited less.
+
+This is the counterexample method from Module 03. The claim that a lower average guarantees improvement for most students fails in the first table. The second version shows why we cannot simply reverse the conclusion and claim that most students did *worse* whenever the average falls.
+
+::: core-box
+To ask whether most **visits** met a standard, count visits that met it. To ask whether most **returning students** improved, compare each returning student with their own earlier visit. State who qualifies for the comparison.
+:::
+
+::: practice-box
+### Practice 10 · Same records, different matches
+
+Three students each visit twice. Their first waits are 2, 5 and 8 minutes. Their second waits are 1, 4 and 7 minutes. The two lists were sorted separately and the names removed.
+
+One reader pairs the shortest wait with the shortest, the middle with the middle and the longest with the longest. How many students appear to improve? Can you match the same waits so that only one improves? What fact would allow you to decide?
+
+<details>
+
+<summary>Hint</summary>
+
+Try giving the one-minute wait to the person who waited eight minutes the first time.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Pairing 2 with 1, 5 with 4 and 8 with 7 gives three improvements. Pairing 2 with 4, 5 with 7 and 8 with 1 gives one improvement and two longer waits.
+
+Even complete lists of times can lose information when the links between visits are removed. An identifier that connects each person’s two visits would settle the question. A second analyst sorting the same two lists again would encounter the same difficulty.
+
+</details>
+:::
+
+## 6.7 Integrated practice
+
+For each case, write the sentence you would be willing to publish. Then identify one question a reader might reasonably ask that your sentence leaves unanswered.
+
+::: practice-box
+### Practice 11 · The repair shop’s guarantee
+
+A shop advertises that it finishes at least 90% of repairs within two days of receiving the item. A repair counts as finished when the item is ready for pickup. The shop accepts one item per ticket.
+
+The owner sends you this table. Every item has been returned to its owner.
+
+| Month received | Tickets | Marked complete within two days | Share |
+|:---------------|--------:|--------------------------------:|------:|
+| April          |     200 |                             160 |   80% |
+| May            |     300 |                             270 |   90% |
+
+The owner says, “We met the guarantee in May. The share we finished on time increased by 10%, and fewer customers had to wait more than two days.”
+
+Before reading the shop’s instructions to employees, identify what you would need to verify about the table. Calculate how many tickets missed the two-day mark in each month.
+
+<details>
+
+<summary>Read the instructions to employees</summary>
+
+In both months the clock started when the shop received the item. In April staff marked a ticket complete when the item was ready for pickup. In May they marked it complete as soon as a technician finished the repair. A final inspection followed. An item could be picked up only after passing inspection.
+
+The shop’s records are accurate. Treat two days as exactly 48 hours in both months.
+
+</details>
+
+Now evaluate the guarantee, the reported change and the statement about customers. What is the smallest number of delayed inspections that could put May below the guarantee if they pushed otherwise timely repairs past 48 hours?
+
+<details>
+
+<summary>Hint</summary>
+
+How many May items need to be ready on time? Can an item be ready before a technician finishes? Can one customer bring in several items?
+
+</details>
+
+<details>
+
+<summary>Solution and sample response</summary>
+
+Forty April tickets and 30 May tickets missed their respective recording deadlines. The recorded share rose by ten percentage points. Relative to 80%, the ten-point increase is 12.5%. The endpoint changed, so this difference does not tell us how much the share ready for pickup changed.
+
+The 90% minimum requires at least 270 of 300 items to be ready on time. All 30 repairs finished late necessarily missed the pickup deadline. If all 270 timely repairs passed inspection by the deadline, the shop met the guarantee. Just one of those 270 crossing the deadline during inspection would leave at most 269 ready on time. We have insufficient information to decide which happened.
+
+The ticket counts also do not identify distinct customers. Even with consistent endpoints, several late items might belong to one person.
+
+A suitable report is “In May technicians finished work on 270 of 300 items within 48 hours of receipt. We need the inspection completion times to determine whether the shop met its pickup guarantee.”
+
+</details>
+:::
+
+::: practice-box
+### Practice 12 · Back at the advising office
+
+The director sends a fuller report. The records below cover every visit on the two Mondays. Staff used the same definitions on both days. Each visitor had one meeting that day. All timing began when the visitor started check-in.
+
+| Measure                           | Earlier Monday | Pilot Monday |
+|:----------------------------------|---------------:|-------------:|
+| Visits                            |             60 |           60 |
+| Queue number within five minutes  |             48 |           54 |
+| Meeting began within five minutes |             40 |           48 |
+| Average wait for a meeting        |     10 minutes |    8 minutes |
+
+The office’s service target is for at least 80% of visitors to begin their meeting within five minutes. The director wants to publish the following announcement.
+
+> On pilot Monday, 90% saw an adviser within five minutes. We exceeded our service target. The average wait fell by 20%, so most returning students waited less.
+
+1.  Classify each of the four claims as established, contradicted or insufficient information.
+2.  Give the absolute and relative changes in the average wait.
+3.  A student remembers that six of the ten people observed on pilot Monday waited longer than five minutes for a meeting. Could that observation and the table both be accurate? Account for the other 50 visits.
+4.  Write a two-sentence replacement announcement.
+
+<details>
+
+<summary>Hint</summary>
+
+Underline the event in the service target. Distinguish reaching the boundary from exceeding it. To check the observer’s record, count the long waits you have left to distribute.
+
+</details>
+
+<details>
+
+<summary>Solution and sample response</summary>
+
+The 90% claim is **contradicted**. The 54 visitors received queue numbers within five minutes. The 48 who began meetings within five minutes represent 80% of all 60. The office met the target exactly, so the claim that it exceeded the target is also **contradicted**.
+
+The 20% decline is **established**. The average fell by two minutes from a baseline of ten minutes. The claim about most returning students has **insufficient information**. We still lack the links between visits.
+
+Twelve pilot visitors waited longer than five minutes. Six were among the ten observed. That leaves six long waits and 44 timely meetings among the other 50. Adding the four timely meetings in the observed group gives the recorded 48.
+
+“On pilot Monday, 48 of 60 visitors began meeting with an adviser within five minutes of starting check-in, meeting our 80% target. The average wait fell from ten minutes on the earlier Monday to eight minutes on pilot Monday.”
+
+</details>
+
+### One additional record
+
+The office now links the two lists. Twenty students visited on both Mondays. Of those twenty, nine waited less, seven waited longer and four waited exactly as long.
+
+Which of your four judgments changes? A colleague wants to leave out the four ties because “nothing happened to them.” Write the question the colleague’s calculation would answer.
+
+<details>
+
+<summary>Solution</summary>
+
+The claim that most returning students waited less changes from insufficient information to contradicted. Only nine of twenty, or 45%, waited less. A majority would require at least eleven. The other three judgments stand.
+
+Among returning students **whose waits changed**, nine of sixteen waited less. That is a majority of this narrower group. Removing ties changes the denominator and the question. The four students with unchanged waits still count as returning students.
+
+</details>
+:::
+
+## 6.8 Summary and mastery checklist
+
+The advising office began with a real improvement in average waiting time. We were able to keep that finding through every revision of the announcement. Establishing whether the office met its target required a count of timely meetings. Establishing whether most returning students improved required matching individual visits. Each new record answered a particular question.
+
+Try the following tasks without opening a solution.
+
+- Describe the starting event, ending event and units for a time measurement.
+- Give a situation in which a proxy changes while the quantity of interest stays fixed.
+- Explain which decision calls for a count and which calls for a rate.
+- Name the numerator and denominator, including whether they count events, objects or people.
+- Describe a change in original units and relative to a named baseline.
+- Explain how a one-percentage-point increase can also be a 50% increase.
+- Construct two sets of records consistent with a summary but giving different answers to a question.
+- Repair a headline while retaining each finding the evidence supports.
+
+**Before Blackboard practice**, consider one last message from the director.
+
+> Of the 60 visitors on pilot Monday, 20 completed a survey. Eighteen of those 20 said the wait was reasonable. We can now report that 90% of Monday’s visitors thought the wait was reasonable.
+
+What can you report with confidence? Could a majority of the 60 have considered the wait unreasonable? Assume that everyone would choose either reasonable or unreasonable and that the recorded answers are accurate.
+
+<details>
+
+<summary>Check your answer</summary>
+
+Ninety percent of the respondents considered the wait reasonable. If all 40 visitors who skipped the survey thought the wait unreasonable, 42 of 60 would have considered it unreasonable. If all 40 thought it reasonable, 58 of 60 would have considered it reasonable. The survey alone leaves both possibilities open.
+
+</details>
+
+Complete the Module 06 practice in Blackboard. For one item you found difficult, write the question your first choice actually answered. Identify the word or unit that would have to change for that choice to be correct.
+
+In Module 07 we will ask how those 20 visitors came to be the ones who answered. Would you interpret the result differently if the office drew 20 names at random from the day’s complete visitor list and every selected visitor responded?
