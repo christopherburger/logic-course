@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.20">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Decisions under uncertainty – COURSE</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-17888a1159294d3eb470f19f6f52f5a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-7f2fd26b669c19c010417720255ddf26.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">
+      COURSE
+      </li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">COURSE</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Course Info</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Course Template</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./conventions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Content Conventions</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Modules</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M01_Claims_Reasons_and_Conclusions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Claims, reasons, and conclusions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M02_Meaning_Precision_and_Scope.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Meaning, precision, and scope</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M03_Conditions_Validity_and_Counterexamples.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Conditions, validity, and counterexamples</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M04_Assumptions_and_Argument_Repair.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Assumptions and argument repair</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M05_Sources_Credibility_and_Corroboration.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Sources, credibility, and corroboration</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M06_Measurement_and_Quantitative_Comparisons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Measurement and quantitative comparisons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./M07_Samples_and_Generalization.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Samples and generalization</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#the-room-is-yours-until-noon" id="toc-the-room-is-yours-until-noon" class="nav-link active" data-scroll-target="#the-room-is-yours-until-noon">11.1 The room is yours until noon</a></li>
+  <li><a href="#what-is-missing-from-the-recommendation" id="toc-what-is-missing-from-the-recommendation" class="nav-link" data-scroll-target="#what-is-missing-from-the-recommendation">11.2 What is missing from the recommendation?</a></li>
+  <li><a href="#putting-the-consequences-side-by-side" id="toc-putting-the-consequences-side-by-side" class="nav-link" data-scroll-target="#putting-the-consequences-side-by-side">11.3 Putting the consequences side by side</a></li>
+  <li><a href="#when-the-uncertainty-makes-no-difference" id="toc-when-the-uncertainty-makes-no-difference" class="nav-link" data-scroll-target="#when-the-uncertainty-makes-no-difference">11.4 When the uncertainty makes no difference</a></li>
+  <li><a href="#choosing-before-you-know" id="toc-choosing-before-you-know" class="nav-link" data-scroll-target="#choosing-before-you-know">11.5 Choosing before you know</a></li>
+  <li><a href="#would-you-pay-to-find-out" id="toc-would-you-pay-to-find-out" class="nav-link" data-scroll-target="#would-you-pay-to-find-out">11.6 Would you pay to find out?</a></li>
+  <li><a href="#integrated-practice" id="toc-integrated-practice" class="nav-link" data-scroll-target="#integrated-practice">11.7 Integrated practice</a></li>
+  <li><a href="#summary-and-mastery-checklist" id="toc-summary-and-mastery-checklist" class="nav-link" data-scroll-target="#summary-and-mastery-checklist">11.8 Summary and mastery checklist</a></li>
+  <li><a href="#optional-reading-from-evidence-to-action" id="toc-optional-reading-from-evidence-to-action" class="nav-link" data-scroll-target="#optional-reading-from-evidence-to-action">11.9 Optional reading · From evidence to action</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Decisions under uncertainty</h1>
+<p class="subtitle lead">Module 11 · Reasoning and evidence</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="the-room-is-yours-until-noon" class="level2">
+<h2 class="anchored" data-anchor-id="the-room-is-yours-until-noon">11.1 The room is yours until noon</h2>
+<p>At 11:40 a.m. the director of the advising office places two messages on your desk.</p>
+<blockquote class="blockquote">
+<p><strong>Reservations.</strong> We can move tomorrow’s information session to the auditorium for an additional 80 dollars. We need your answer by noon today. If we hear nothing, you keep your original room.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Registration.</strong> We will have a guaranteed attendance count for you at 2 p.m. today.</p>
+</blockquote>
+<p>You have been expecting the second message since the end of Module 10. The count will arrive two hours after the office has committed to a room.</p>
+<p>The original room seats 60. The auditorium seats 120. There will be at most 100 people, and changing rooms will have no effect on who attends. If more than 60 people come and you keep the original room, the building manager will open a staffed overflow room for a flat charge of 300 dollars. The overflow room can accommodate everyone who needs it. With 60 or fewer, keeping the original room costs nothing extra.</p>
+<p>The director asks two questions.</p>
+<ol type="1">
+<li>Will more than 60 people come?</li>
+<li>Should we spend the 80 dollars?</li>
+</ol>
+<p>Write a reply to each. If you think you need more information, say what you would ask for. Is the same information missing in both cases?</p>
+<section id="one-more-instruction" class="level3">
+<h3 class="anchored" data-anchor-id="one-more-instruction">One more instruction</h3>
+<p>At 11:43 the director adds a sentence.</p>
+<blockquote class="blockquote">
+<p>We have several other events to pay for. Of the arrangements available to us, choose the one with the smallest possible ceiling on our additional costs. We need to know how much money to set aside today.</p>
+</blockquote>
+<p>Read your two replies again. Which one can you now finish?</p>
+<p>If you keep the original room, you might spend nothing. To be sure you can cover the bill, however, you have to set aside 300 dollars. If you move, setting aside 80 dollars covers either attendance level.</p>
+<p>You can now give the director a definite recommendation.</p>
+<blockquote class="blockquote">
+<p>I do not know whether more than 60 people will attend. Move to the auditorium. That limits the additional bill to 80 dollars. Keeping the original room would require us to reserve 300 dollars to cover a possible overflow charge.</p>
+</blockquote>
+<p>The director gave us no new evidence about attendance. She told us how to compare the alternatives.</p>
+<div class="core-box">
+<p><strong>When can we choose an action while a factual question remains open?</strong></p>
+<p>Write down what you know about the situation and what you are trying to achieve. A decision can be justified when the available choices, their consequences and a stated rule give you enough to compare them.</p>
+</div>
+<p>By the end of this chapter, you should be able to</p>
+<ul>
+<li>separate claims about the world from objectives, preferences and constraints,</li>
+<li>compare what different actions would produce under the same circumstances,</li>
+<li>recognize when an option does at least as well as another in every case under consideration,</li>
+<li>apply a rule that minimizes the largest possible cost and recognize a tie,</li>
+<li>judge whether an additional check could change a choice in time to matter, and</li>
+<li>defend a recommendation without claiming to know which outcome will occur.</li>
+</ul>
+<p>All cases are fictional. Treat the costs and rules supplied in each problem as exact. Dollar figures describe additional costs unless stated otherwise. Complete your own comparison before opening the next record or solution.</p>
+</section>
+</section>
+<section id="what-is-missing-from-the-recommendation" class="level2">
+<h2 class="anchored" data-anchor-id="what-is-missing-from-the-recommendation">11.2 What is missing from the recommendation?</h2>
+<p>A campus organization is ordering shirts. One printer charges 180 dollars and will deliver on Friday. A second charges 220 dollars and will deliver on Wednesday. Both have guaranteed the dates. The shirts are identical.</p>
+<p>A member says, “We should take the Friday delivery. It saves forty dollars.”</p>
+<p>Which part of that statement can you check by subtraction? Which part would make you ask when the organization needs the shirts?</p>
+<section id="facts-objectives-and-constraints" class="level3">
+<h3 class="anchored" data-anchor-id="facts-objectives-and-constraints">Facts, objectives and constraints</h3>
+<p>A <strong>factual claim</strong> describes something that can be true or false. The claim that Friday delivery costs forty dollars less follows from the two quotations. The claim that the shirts will arrive in time depends on the date they are needed.</p>
+<p>An <strong>objective</strong> describes what we are trying to achieve. The organization might want to keep expenses down, have shirts ready for a photograph or give members time to exchange sizes.</p>
+<p>A <strong>constraint</strong> limits what we are allowed or able to choose. If a grant allows at most 200 dollars for shirts and no other funds are available, the Wednesday order is out of reach even if everyone likes it better.</p>
+<p>A <strong>preference</strong> tells us how someone ranks alternatives or consequences. The members might prefer Wednesday delivery if the prices were equal. That leaves open whether they would pay forty dollars for it.</p>
+<p>These distinctions help identify where a disagreement lies. Two members can agree completely about the prices and delivery dates while disagreeing about the importance of the photograph.</p>
+</section>
+<section id="worked-example-three-instructions" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-three-instructions">Worked example · Three instructions</h3>
+<p>Keep both quotations fixed. Assume each instruction below comes from a different organization.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Instruction</th>
+<th style="text-align: left;">What follows?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">The shirts must arrive by Thursday. Spend as little as possible while meeting that deadline.</td>
+<td style="text-align: left;">Choose Wednesday. Friday misses the deadline.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">The shirts must arrive by Saturday. Spend as little as possible while meeting that deadline.</td>
+<td style="text-align: left;">Choose Friday. Both qualify, and Friday costs less.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">The shirts must arrive by Thursday. We can spend at most 200 dollars.</td>
+<td style="text-align: left;">Neither quotation meets both requirements.</td>
+</tr>
+</tbody>
+</table>
+<p>In the third case, picking Wednesday would quietly discard the spending limit. Picking Friday would quietly discard the deadline. A useful reply would be “Neither quotation meets both requirements. I will ask whether a smaller order can arrive by Thursday within the budget.”</p>
+<p>This is a different use of an idea from Module 04. Before accepting a choice between two proposals, check whether the problem actually requires choosing one of them.</p>
+<div class="note-box">
+<p>A statement about a preference can itself be a factual claim. “The director told us to limit the largest possible bill” can be checked against her message. Whether that is a good objective for the office is a separate question.</p>
+</div>
+</section>
+<section id="practice-1-a-shorter-walk" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-1-a-shorter-walk">Practice 1 · A shorter walk</h3>
+<p>A club can reserve a free meeting room twelve minutes from the residence hall or pay 30 dollars for an equally suitable room two minutes away. Both rooms are available at the requested time. The chair says, “The closer room saves ten minutes each way, so we should pay for it.”</p>
+<p>What does the evidence establish? Give a further instruction that would justify paying and another that would justify using the free room. Keep the facts about the rooms unchanged.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>One instruction could set a maximum walking time. Another could set a spending priority once a room is within an acceptable distance.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The difference in walking time is ten minutes each way. The statement leaves out how the club values that saving relative to 30 dollars.</p>
+<p>“Choose the least expensive room within a five-minute walk” selects the closer room. “Choose the least expensive room within a fifteen-minute walk” selects the free room. Both recommendations can use exactly the same measurements.</p>
+</details>
+</section>
+<section id="practice-2-an-attractive-quotation" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-2-an-attractive-quotation">Practice 2 · An attractive quotation</h3>
+<p>A department needs 40 identical kits delivered by August 20. It can spend at most 500 dollars including shipping. A supplier offers 40 kits for 480 dollars plus 35 dollars shipping, arriving August 18. Another offers the same quantity for 490 dollars delivered August 22.</p>
+<p>A colleague recommends the second supplier because its total is lower. Evaluate the calculation and the recommendation separately.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Write down a total and a delivery date for each supplier. Check both requirements before ranking the prices.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The first total is 515 dollars. The second is 490 dollars, so the comparison of totals is correct. The first offer exceeds the limit by 15 dollars. The second arrives two days late. Neither is acceptable under the stated requirements.</p>
+<p>A useful next question is whether the second supplier can deliver by August 20 for at most ten dollars more. We have no assurance yet that it can.</p>
+</details>
+</section>
+</section>
+<section id="putting-the-consequences-side-by-side" class="level2">
+<h2 class="anchored" data-anchor-id="putting-the-consequences-side-by-side">11.3 Putting the consequences side by side</h2>
+<p>Return to the advising office. You can choose which room to reserve. You cannot choose how many people arrive. When the director asks for a recommendation, it helps to keep these two roles separate.</p>
+<p>An <strong>action</strong> is a choice available to the decision maker. A <strong>state</strong> describes a possible situation relevant to the choice. A <strong>consequence</strong> is what results from taking a particular action in a particular state.</p>
+<p>We could make a column for every possible attendance count from zero to 100. Look at the charges. Would anything in our cost calculation change if we knew that attendance would be 42 instead of 43? What about 60 instead of 61?</p>
+<p>For this question, two columns capture all the differences in the bill.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Action before noon</th>
+<th style="text-align: right;">60 or fewer attend</th>
+<th style="text-align: right;">61 to 100 attend</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Keep the original room</td>
+<td style="text-align: right;">0 dollars</td>
+<td style="text-align: right;">300 dollars</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Move to the auditorium</td>
+<td style="text-align: right;">80 dollars</td>
+<td style="text-align: right;">80 dollars</td>
+</tr>
+</tbody>
+</table>
+<p>This is a <strong>consequence table</strong>. One way to check it is to read each cell as a complete sentence. “If we move and 72 people come, the additional cost is 80 dollars.” The overflow charge applies only if we stay in the original room.</p>
+<section id="read-down-a-column" class="level3">
+<h3 class="anchored" data-anchor-id="read-down-a-column">Read down a column</h3>
+<p>Suppose a reliable count tells you that 55 will attend. Read down the first column. Keeping the room saves 80 dollars.</p>
+<p>Now suppose the count is 75. Read down the second column. Moving saves 220 dollars.</p>
+<p>You have learned something useful even though you still lack the count. You know precisely where your recommendation would change if you were choosing the less expensive room with attendance known.</p>
+</section>
+<section id="read-across-a-row" class="level3">
+<h3 class="anchored" data-anchor-id="read-across-a-row">Read across a row</h3>
+<p>Read across the first row. What bills could result if you stay? Read across the second row. What bills could result if you move?</p>
+<p>Reading across a row helps you evaluate a commitment you must make before learning which column applies. The director’s instruction about setting money aside asks you to do just that.</p>
+</section>
+<section id="compare-like-with-like" class="level3">
+<h3 class="anchored" data-anchor-id="compare-like-with-like">Compare like with like</h3>
+<p>A student argues, “Staying costs nothing and moving costs eighty dollars. Why would anyone pay to move?” Another replies, “Staying costs three hundred dollars. Why would anyone stay?”</p>
+<p>Both students can point to a correct entry in the table. Each has silently selected a different attendance level. Ask them to finish the sentence “If attendance is ______, then ______ costs less.”</p>
+<div class="core-box">
+<p>Compare actions in the same column before comparing their possible outcomes across columns. If the best action changes from column to column, keep track of the fact that would tell you which column applies.</p>
+</div>
+</section>
+<section id="which-differences-belong-in-the-table" class="level3">
+<h3 class="anchored" data-anchor-id="which-differences-belong-in-the-table">Which differences belong in the table?</h3>
+<p>Suppose the director adds that the office wants every attendee in the same room. Our table records costs alone. If everyone must be together, the overflow arrangement fails that requirement at high attendance even if another department pays the entire overflow charge.</p>
+<p>If the director simply prefers one room, ask how that preference should affect the comparison. Would the director spend 80 dollars to guarantee everyone sits together? Would she spend 800? We cannot recover those answers from the attendance list.</p>
+</section>
+<section id="practice-3-the-borrowed-van" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-3-the-borrowed-van">Practice 3 · The borrowed van</h3>
+<p>A team can borrow a van for a trip. It has enough seats for eight passengers. If nine or ten passengers travel, the team must also hire a car for 90 dollars. Alternatively, the team can reserve a larger van now for 55 dollars, regardless of attendance. Either way, the team pays the same 20-dollar parking charge for the trip, even if it brings two vehicles.</p>
+<p>Between six and ten passengers will travel. The hired car can carry both additional passengers. Build a table of total costs, including parking. At what passenger count does the cheaper choice change? Would omitting parking from both rows change that choice?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Start with exactly eight passengers. Add one passenger. Check which charge changes and which applies to everyone.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Arrangement</th>
+<th style="text-align: right;">6 to 8 passengers</th>
+<th style="text-align: right;">9 or 10 passengers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Borrow the van and hire a car if needed</td>
+<td style="text-align: right;">20 dollars</td>
+<td style="text-align: right;">110 dollars</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Reserve the larger van</td>
+<td style="text-align: right;">75 dollars</td>
+<td style="text-align: right;">75 dollars</td>
+</tr>
+</tbody>
+</table>
+<p>The cheaper arrangement changes at nine. Removing the same 20 dollars from every cell preserves the ordering in each column. Keep parking in the totals if the question is how much money the team needs.</p>
+</details>
+</section>
+<section id="practice-4-one-column-too-few" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-4-one-column-too-few">Practice 4 · One column too few</h3>
+<p>A print shop charges 25 dollars for orders of up to 50 posters, 40 dollars for 51 through 100 and 75 dollars for 101 through 150. A campus printer charges a flat 50 dollars for any order of up to 150. At least one poster will be ordered.</p>
+<p>An organizer proposes two columns, “50 or fewer” and “more than 50.” The final order cannot exceed 150. What information would those columns hide? Build a table that answers both which printer costs less and how much each would charge.</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Try an order of 80 posters and an order of 120. Where would each go in the proposed table?</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Printer</th>
+<th style="text-align: right;">1 to 50</th>
+<th style="text-align: right;">51 to 100</th>
+<th style="text-align: right;">101 to 150</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Print shop</td>
+<td style="text-align: right;">25 dollars</td>
+<td style="text-align: right;">40 dollars</td>
+<td style="text-align: right;">75 dollars</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Campus printer</td>
+<td style="text-align: right;">50 dollars</td>
+<td style="text-align: right;">50 dollars</td>
+<td style="text-align: right;">50 dollars</td>
+</tr>
+</tbody>
+</table>
+<p>The proposed second column combines an order of 80, for which the shop costs less, with an order of 120, for which the campus printer costs less. If you needed only the name of the cheaper printer, you could combine the first two columns of the corrected table. That would lose the exact shop price.</p>
+</details>
+</section>
+</section>
+<section id="when-the-uncertainty-makes-no-difference" class="level2">
+<h2 class="anchored" data-anchor-id="when-the-uncertainty-makes-no-difference">11.4 When the uncertainty makes no difference</h2>
+<p>A student organization needs a sound system for an outdoor event. If it rains, the event moves indoors. Three companies offer suitable systems. The equipment, support and cancellation terms are equivalent. Each quote includes every charge that applies in the indicated setting. The organization wants to pay as little as possible.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Company</th>
+<th style="text-align: right;">Outdoors</th>
+<th style="text-align: right;">Indoors</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Pine</td>
+<td style="text-align: right;">90 dollars</td>
+<td style="text-align: right;">120 dollars</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Lake</td>
+<td style="text-align: right;">110 dollars</td>
+<td style="text-align: right;">150 dollars</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ridge</td>
+<td style="text-align: right;">100 dollars</td>
+<td style="text-align: right;">120 dollars</td>
+</tr>
+</tbody>
+</table>
+<p>Suppose you could get a perfect weather forecast. Is there any result that would make Lake the least expensive choice? Is there any result that would make Ridge cheaper than Pine?</p>
+<section id="dominance" class="level3">
+<h3 class="anchored" data-anchor-id="dominance">Dominance</h3>
+<p>Pine costs twenty dollars less than Lake outdoors and thirty dollars less indoors. We can set Lake aside without learning anything about the weather.</p>
+<p>Pine and Ridge require a little more care. Pine costs ten dollars less outdoors and exactly the same indoors. If the event moves inside, Ridge ties for the lowest price. Still, choosing Pine now can never cost more than Ridge and could save ten dollars.</p>
+<p>We will say one action <strong>dominates</strong> another for the stated objective if it does at least as well in every state under consideration and strictly better in at least one. When one action does strictly better in every state, we will call that <strong>strict dominance</strong>.</p>
+<p>Under this convention Pine dominates Ridge and strictly dominates Lake. If two quotes are identical in every column, neither dominates the other. There is no strict advantage anywhere.</p>
+</section>
+<section id="what-did-the-forecast-contribute" class="level3">
+<h3 class="anchored" data-anchor-id="what-did-the-forecast-contribute">What did the forecast contribute?</h3>
+<p>The forecast could help the organization decide how much money to bring, whether to arrange a tent for the registration table or where to direct guests. It cannot give a price advantage to a competitor over Pine under the original quotes.</p>
+<p>Now change Ridge’s indoor price to 85 dollars. If the event is outside, Pine still wins. Indoors, Ridge now wins. A new price has made the forecast relevant to the supplier choice without improving the forecast itself.</p>
+<div class="note-box">
+<p>Check what you held equal. If Ridge includes a technician and Pine requires a volunteer to run the equipment, price alone may leave out something the organization values. The original conclusion rested on equivalent service and an objective stated in dollars.</p>
+</div>
+</section>
+<section id="practice-5-a-delivery-contract" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-5-a-delivery-contract">Practice 5 · A delivery contract</h3>
+<p>Three services offer the same delivery guarantee. The charge depends on the final weight of a shipment.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Service</th>
+<th style="text-align: right;">Light</th>
+<th style="text-align: right;">Medium</th>
+<th style="text-align: right;">Heavy</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A</td>
+<td style="text-align: right;">12 dollars</td>
+<td style="text-align: right;">20 dollars</td>
+<td style="text-align: right;">34 dollars</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">B</td>
+<td style="text-align: right;">14 dollars</td>
+<td style="text-align: right;">22 dollars</td>
+<td style="text-align: right;">36 dollars</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">C</td>
+<td style="text-align: right;">16 dollars</td>
+<td style="text-align: right;">20 dollars</td>
+<td style="text-align: right;">29 dollars</td>
+</tr>
+</tbody>
+</table>
+<p>Which option can you remove on cost grounds before learning the weight? Does that settle which service to choose? What if you later learn that the shipment cannot be heavy?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Compare A with B one column at a time. Then do the same for A and C. Cross out the heavy column for the last question.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>A strictly dominates B. It costs two dollars less at every weight. A wins over C for light shipments, they tie for medium shipments and C wins for heavy shipments. Removing B leaves a real choice.</p>
+<p>If heavy shipments are ruled out, A dominates C. A is cheaper for light shipments and ties for medium. You can choose A without asking which of those two weights applies.</p>
+</details>
+</section>
+<section id="practice-6-a-tie-in-every-column" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-6-a-tie-in-every-column">Practice 6 · A tie in every column</h3>
+<p>A club compares two caterers. Both charge 180 dollars for a small group and 260 for a large group. The club’s only stated objective is to minimize the bill. A member argues that the first caterer dominates the second because it never costs more.</p>
+<p>What is missing from the argument? Would a guaranteed count of diners give either caterer a price advantage?</p>
+<details>
+<summary>
+Solution
+</summary>
+<p>The first caterer never costs more, but it also never costs less. Our definition requires an advantage in at least one state. Neither dominates. A count settles the size of the bill while leaving the two prices equal.</p>
+<p>The club could use a further preference, such as menu variety, to resolve the tie. We would need information about that preference and the menus before using it.</p>
+</details>
+</section>
+</section>
+<section id="choosing-before-you-know" class="level2">
+<h2 class="anchored" data-anchor-id="choosing-before-you-know">11.5 Choosing before you know</h2>
+<p>The original room costs less at low attendance. The auditorium costs less at high attendance. Neither dominates. If we must commit today, we need a way to compare a possible bill of zero or 300 dollars with a fixed bill of 80 dollars.</p>
+<p>The director has supplied a <strong>decision rule</strong>, an instruction for selecting among the available actions using their consequences. Her rule is to choose the action with the smallest maximum cost. We will call this the <strong>worst-case cost rule</strong>. You may also encounter the name <em>minimax cost</em>.</p>
+<section id="worked-example-what-must-we-reserve" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-what-must-we-reserve">Worked example · What must we reserve?</h3>
+<p>Take one action at a time. Find its largest cost over the states still possible. Once you have an upper bound for each action, choose the smallest of those bounds.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Action</th>
+<th style="text-align: right;">60 or fewer</th>
+<th style="text-align: right;">61 to 100</th>
+<th style="text-align: right;">Largest cost</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Stay</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">300</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Move</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">80</td>
+</tr>
+</tbody>
+</table>
+<p>All entries are in dollars. To check your work, imagine setting aside the amount in the final column. Could any attendance level in the table leave you short? Could you set aside any less for that action and still guarantee enough?</p>
+<p>With the original room, setting aside 299 dollars would leave you a dollar short if 61 people came. With the auditorium, 80 covers every case. The director can release 220 dollars of the money she would otherwise need to hold in reserve.</p>
+<p>That last figure deserves care. <strong>Reducing the required reserve by 220 dollars does not guarantee an actual saving of 220 dollars.</strong> If 45 attend, moving will have cost 80 dollars more than staying would have cost.</p>
+</section>
+<section id="what-did-we-assume-about-attendance" class="level3">
+<h3 class="anchored" data-anchor-id="what-did-we-assume-about-attendance">What did we assume about attendance?</h3>
+<p>Nothing in the calculation requires high attendance to be likely. It needs high attendance to remain possible under the conditions the director told us to consider.</p>
+<p>Suppose someone shows you that only one of the previous twenty sessions exceeded 60. That would be useful evidence for a forecast if those sessions were comparable. It would leave the largest possible bill unchanged under the director’s instruction, provided more than 60 can still come.</p>
+<p>Now suppose the event is restricted to a verified list of 58 eligible people. Nobody else can attend. We can remove the high-attendance column. The largest remaining cost of staying is zero. The recommendation changes even though we still lack an exact count.</p>
+<p>The difference between “unlikely” and “ruled out” matters a great deal for this rule.</p>
+</section>
+<section id="do-two-columns-mean-equal-chances" class="level3">
+<h3 class="anchored" data-anchor-id="do-two-columns-mean-equal-chances">Do two columns mean equal chances?</h3>
+<p>A staff member suggests averaging the two entries for staying and comparing the resulting 150 dollars with 80. Here that happens to select the same room. But the headings of our table give us no reason to treat the two attendance ranges as equally likely.</p>
+<p>Try splitting the low column into 1 to 30 and 31 to 60, with a separate column for zero. The original room now has three zero entries and one entry of 300. Averaging the four entries gives 75 dollars. We have changed the apparent winner merely by adding column boundaries. No new attendance evidence arrived.</p>
+<p>The worst-case rule gives the same answer before and after that change. Its purpose is to limit the largest bill. Other objectives can call for other rules. We will use the rule specified in each case.</p>
+</section>
+<section id="practice-7-the-festival-booth" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-7-the-festival-booth">Practice 7 · The festival booth</h3>
+<p>A society must choose one booth before learning whether a festival will run for one day or two. The charges below are totals in dollars, including setup.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Booth</th>
+<th style="text-align: right;">One day</th>
+<th style="text-align: right;">Two days</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Courtyard</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">160</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Arcade</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Hall</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">110</td>
+</tr>
+</tbody>
+</table>
+<p>The treasurer wants the smallest guaranteed upper bound on the bill. Which booth should you choose? Which booth can be removed by dominance? If the festival runs for one day, what would it have cost to use the cheapest booth for that day count?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>The first question compares the largest entry in each row. The last question uses just one column.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The largest bills are 160 for the courtyard, 100 for the arcade and 110 for the hall. Choose the arcade. It strictly dominates the hall because it costs less for either duration.</p>
+<p>If the festival runs for one day, the courtyard would have cost only 30 dollars. The arcade costs 90 in that state. Knowing the outcome later can identify a cheaper choice for that outcome without showing an error in the earlier application of the rule.</p>
+</details>
+</section>
+<section id="practice-8-what-if-the-rule-ties" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-8-what-if-the-rule-ties">Practice 8 · What if the rule ties?</h3>
+<p>A printing service offers two plans. Under a short run, Plan A costs 25 dollars and Plan B costs 55. Under a medium run, A costs 70 and B costs 45. Under a long run, either costs 90. All three lengths are possible.</p>
+<p>Apply the smallest-maximum-cost rule. A supervisor recommends Plan A because it has the lowest single price in the table. Does that follow from the rule? What changes if a signed order rules out the long run?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>Look for the largest bill each plan can produce. If they tie, check whether one plan is at least as good in every column.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>Both plans have a maximum of 90. A costs less on short runs and B costs less on medium runs. Neither dominates. The stated rule admits both. Preferring the lowest single price introduces another criterion.</p>
+<p>Without the long run, the largest remaining bill for A is 70 and for B it is 55. Choose B under the stated rule. We still do not know whether the run will be short or medium.</p>
+</details>
+</section>
+<section id="practice-9-an-unexpectedly-inexpensive-day" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-9-an-unexpectedly-inexpensive-day">Practice 9 · An unexpectedly inexpensive day</h3>
+<p>A field trip organizer must choose between paying 40 dollars in advance for equipment delivery and paying on arrival. Payment on arrival will be 10 dollars if a student can transport the equipment and 100 dollars otherwise. The organizer follows a written rule to minimize the highest possible delivery cost and pays 40.</p>
+<p>The next morning a student offers to transport the equipment. A parent says, “We could have saved 30 dollars. That proves the organizer made the wrong choice.”</p>
+<p>Evaluate the two sentences separately. What additional fact about the time of the original decision would make you reconsider the organizer’s application of the rule?</p>
+<details>
+<summary>
+Solution
+</summary>
+<p>With student transport, payment on arrival would have been 10 dollars. The 30-dollar difference is correct.</p>
+<p>If both possibilities were open when payment was due, the maximum bills were 40 and 100. The organizer applied the rule correctly. A later offer tells us which outcome occurred.</p>
+<p>If the organizer already had a binding guarantee of student transport before committing, the 100-dollar case should have been removed. Then payment on arrival would have guaranteed the lower cost. The timing and reliability of the guarantee matter.</p>
+</details>
+</section>
+</section>
+<section id="would-you-pay-to-find-out" class="level2">
+<h2 class="anchored" data-anchor-id="would-you-pay-to-find-out">11.6 Would you pay to find out?</h2>
+<p>It is 11:48 a.m. The office has yet to submit the room reservation. The registration service offers a new arrangement. For ten dollars, payable regardless of the answer, it can provide the guaranteed count at 11:55. The director can submit a room choice immediately afterward. Both rooms will remain available until noon at the original prices.</p>
+<p>The assistant says, “We should buy the count. Once we know attendance, we can always pick the cheaper room.”</p>
+<p>The director replies, “That sounds right. Can I set aside less than eighty dollars if I do that?”</p>
+<p>Write your own answer to the director. Remember to include the fee even if the count tells you to keep the free room.</p>
+<section id="compare-complete-plans" class="level3">
+<h3 class="anchored" data-anchor-id="compare-complete-plans">Compare complete plans</h3>
+<p>The assistant’s proposal contains an initial choice and a later choice. We pay for the count now. If attendance is low, we stay. If it is high, we move. Put the entire plan in a single row so that you can compare it with the alternatives available now.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Plan</th>
+<th style="text-align: right;">60 or fewer</th>
+<th style="text-align: right;">61 to 100</th>
+<th style="text-align: right;">Largest cost</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Stay without checking</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">300</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Move without checking</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">80</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pay 10, then use the cheaper room</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">90</td>
+</tr>
+</tbody>
+</table>
+<p>All entries are in dollars. At low attendance the assistant’s plan costs ten dollars, which saves seventy relative to moving immediately. At high attendance it costs ninety, which is ten more than moving immediately.</p>
+<p>The assistant is correct that the office can select the cheaper room once the count arrives. But even the cheaper room costs eighty when attendance is high. The additional fee raises the largest possible bill to ninety. Under the director’s rule, move now without purchasing the count.</p>
+</section>
+<section id="what-if-the-count-is-free" class="level3">
+<h3 class="anchored" data-anchor-id="what-if-the-count-is-free">What if the count is free?</h3>
+<p>Change only the price of the early count.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Plan</th>
+<th style="text-align: right;">60 or fewer</th>
+<th style="text-align: right;">61 to 100</th>
+<th style="text-align: right;">Largest cost</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Move without checking</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">80</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Check for free, then use the cheaper room</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">80</td>
+</tr>
+</tbody>
+</table>
+<p>The two maxima tie. The free check saves eighty in the low state and costs nothing extra in the high state. With both rooms still available and no other cost of waiting, the free plan dominates moving immediately.</p>
+<p>If asked which plans achieve the smallest maximum bill, name both. If asked which one also offers a saving without making any outcome worse, choose the free check. It is worth knowing precisely what each comparison establishes.</p>
+</section>
+<section id="what-if-the-count-comes-at-2-p.m." class="level3">
+<h3 class="anchored" data-anchor-id="what-if-the-count-comes-at-2-p.m.">What if the count comes at 2 p.m.?</h3>
+<p>Return to the original offer. The count is free and accurate. The booking becomes final at noon. By 2 p.m. there is no option to change rooms.</p>
+<p>A plan that says “stay if low, move if high” needs the result before noon. Putting that plan in the table with a 2 p.m. delivery time would include an option the director cannot carry out.</p>
+<p>The same count could be useful for a catering order due at three. When evaluating a check, name the decision it is meant to inform.</p>
+</section>
+<section id="how-precise-does-the-answer-have-to-be" class="level3">
+<h3 class="anchored" data-anchor-id="how-precise-does-the-answer-have-to-be">How precise does the answer have to be?</h3>
+<p>A staff member offers to find out whether attendance exceeds 60, without telling us the exact figure. If this answer is guaranteed and timely, what have we lost for the room decision?</p>
+<p>The office would take the same action for 61 as for 100, and the same action for 18 as for 60. The simpler report provides every distinction the room decision needs. Catering might require a more precise count.</p>
+<div class="reference-box">
+<p><strong>Before paying for information</strong></p>
+<ol type="1">
+<li>What can I do now, and what would I choose under the stated rule?</li>
+<li>What results can the check deliver? Which possibilities would remain after each result?</li>
+<li>Would I choose differently after different results?</li>
+<li>Will those options still be available when the result arrives?</li>
+<li>What does the complete plan cost in each state, including the check itself?</li>
+<li>Under the same rule, how does that plan compare with the best one available without checking?</li>
+</ol>
+<p>If a check can be wrong, include what happens when it is wrong. The room example used a guaranteed count.</p>
+</div>
+</section>
+<section id="practice-10-a-forecast-that-can-earn-its-fee" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-10-a-forecast-that-can-earn-its-fee">Practice 10 · A forecast that can earn its fee</h3>
+<p>A photographer needs one background for a single shoot. A blue background works in Studio B and a green background works in Studio G. The studio assignment is uncertain. Renting either background costs 35 dollars. If the photographer brings the wrong one, an emergency exchange adds 100 dollars. Renting both in advance costs 60 dollars total and avoids the exchange.</p>
+<p>The scheduler can guarantee the studio assignment before the rental deadline for a separate fee of 10 dollars. The photographer wants the smallest maximum cost.</p>
+<p>Which plan should the photographer choose without the early report? With the report available, is it worth buying? Why does the same ten-dollar fee produce a different recommendation here than at the advising office?</p>
+<details>
+<summary>
+Hint
+</summary>
+<p>In the high-attendance case, even the cheaper room cost 80 dollars. In either studio, how much would the photographer pay for the right background if the assignment were known?</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Plan</th>
+<th style="text-align: right;">Studio B</th>
+<th style="text-align: right;">Studio G</th>
+<th style="text-align: right;">Largest cost</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Rent blue</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">135</td>
+<td style="text-align: right;">135</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Rent green</td>
+<td style="text-align: right;">135</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">135</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Rent both</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">60</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pay for the report, then rent the right one</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">45</td>
+</tr>
+</tbody>
+</table>
+<p>Without the report, renting both gives the smallest maximum cost of 60 dollars. Buying the report and renting the correct background costs 45 in either studio. The report improves the guarantee by 15 dollars.</p>
+<p>In each studio there is a 35-dollar choice if we know the assignment. The report lets us make that choice in both states. At the advising office there was no way to get below eighty dollars when attendance was high, even with perfect information.</p>
+</details>
+<details>
+<summary>
+Change one fact
+</summary>
+<p>Suppose the photographer must pay the fee in advance and the guaranteed assignment arrives five minutes after the rental order becomes final. No other arrangements can be changed using the report. What changes?</p>
+</details>
+<details>
+<summary>
+Revised answer
+</summary>
+<p>The photographer cannot condition the rental on the assignment. The best maximum cost without the report is still 60. Paying for a late answer and renting both would cost 70. Decline the late report for this decision.</p>
+</details>
+</section>
+</section>
+<section id="integrated-practice" class="level2">
+<h2 class="anchored" data-anchor-id="integrated-practice">11.7 Integrated practice</h2>
+<p>For each case, write a short recommendation before opening the next record. Keep two headings on your page, “What I can establish” and “What I recommend.” When you revise, identify which heading needs a change.</p>
+<section id="practice-11-the-equipment-desk" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-11-the-equipment-desk">Practice 11 · The equipment desk</h3>
+<p>A department must book equipment for an afternoon class. Either 20 or 30 students will need a kit. Each student must have one kit for the entire class. A supplier guarantees that it can deliver any extra kits needed before class begins, even on short notice.</p>
+<p>The coordinator has three offers. Prices include delivery.</p>
+<ul>
+<li>Reserve 20 kits for 100 dollars. If 30 students need kits, the extra ten cost another 90 dollars altogether.</li>
+<li>Reserve 30 kits for 150 dollars.</li>
+<li>Reserve 20 kits for 110 dollars. If 30 students need kits, the extra ten cost another 100 dollars altogether.</li>
+</ul>
+<p>The department wants the smallest maximum bill. Identify any offer you can remove before applying that rule. Write your initial recommendation and state whether you know how many students will need kits.</p>
+<details>
+<summary>
+Record 1 · A message from the instructor
+</summary>
+<p>“Only twenty students have replied to my email so far. All twenty need kits. The other ten have until tomorrow to reply. The equipment reservation is due today.”</p>
+</details>
+<p>Does the message change your recommendation? What conclusion would require knowing the answers of the other ten?</p>
+<details>
+<summary>
+Record 2 · An offer from the registrar
+</summary>
+<p>The registrar can check the final enrollment status of the ten remaining students before the deadline. All enrolled students need kits and nobody else can attend. The check will settle whether the class needs 20 or 30 kits. It costs 12 dollars in addition to the chosen rental. All original offers remain available until after the check.</p>
+</details>
+<p>Should the department buy the check under its rule? A colleague says the check will pay for itself because it sometimes avoids a 50-dollar expense. Evaluate that argument.</p>
+<details>
+<summary>
+Solution and sample recommendation
+</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Plan</th>
+<th style="text-align: right;">20 students</th>
+<th style="text-align: right;">30 students</th>
+<th style="text-align: right;">Largest bill</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">First offer</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">190</td>
+<td style="text-align: right;">190</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Second offer</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">150</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Third offer</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">210</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pay 12, then choose the cheaper rental</td>
+<td style="text-align: right;">112</td>
+<td style="text-align: right;">162</td>
+<td style="text-align: right;">162</td>
+</tr>
+</tbody>
+</table>
+<p>The first offer strictly dominates the third. Before the additional records, the second offer has the smallest maximum bill. We cannot establish the final number of students.</p>
+<p>The replies verify a need for at least twenty kits. We still need to know whether the other ten will attend to conclude that twenty are enough. Both starting possibilities remain open.</p>
+<p>The colleague correctly identifies a 50-dollar difference in rental charges when only twenty kits are needed. After the fee the saving is 38 dollars. When thirty are needed, the cheaper rental already costs 150, and the fee brings the total to 162.</p>
+<p>“I recommend reserving thirty kits for 150 dollars and declining the paid check. We have twenty confirmed requests and could need thirty. The reservation covers either class size and keeps the maximum bill twelve dollars below the plan that includes the check.”</p>
+</details>
+</section>
+<section id="practice-12-the-last-five-minutes" class="level3 practice-box">
+<h3 class="anchored" data-anchor-id="practice-12-the-last-five-minutes">Practice 12 · The last five minutes</h3>
+<p>It is 11:55 a.m. The advising director still has the original choices. Staying costs nothing extra for 60 or fewer attendees and 300 dollars for more than 60. Moving costs 80 dollars either way. The maximum possible attendance is 100. The director wants the smallest maximum additional bill. She has declined the paid count.</p>
+<p>A student assistant sends the director a screen capture showing 54 names and writes, “We fit. I recommend staying.”</p>
+<p>Before reading the next message, write down what you need to know about the list.</p>
+<details>
+<summary>
+Record 1 · Where the names came from
+</summary>
+<p>The list contains every person who accepted an invitation through the campus app. Those 54 people are certain to attend. People invited by email can also attend. The app list omits anyone who accepted only by email. Nobody has yet counted that group.</p>
+</details>
+<p>Write the director’s reply. Include the smallest number of additional attendees that would make the original room too small.</p>
+<details>
+<summary>
+Record 2 · A free estimate
+</summary>
+<p>An assistant offers a free prediction of low or high attendance before noon. On past occasions it was usually right. The assistant confirms that a low prediction is still possible when more than 60 will attend, and a high prediction is possible when 60 or fewer will attend.</p>
+<p>The assistant proposes staying after a low prediction and moving after a high prediction.</p>
+</details>
+<p>What is the largest bill under that plan? Is the office required to follow the prediction just because it is free? What distinction from Module 09 matters here?</p>
+<details>
+<summary>
+Record 3 · The final message
+</summary>
+<p>At 11:58 the registrar confirms that only six people outside the app list are eligible to attend. No other participants or guests are allowed. The six may attend or stay home. The director has time to submit either booking.</p>
+</details>
+<p>Write a final two-sentence recommendation. Identify the fact that changed the choice and the question that remains unanswered.</p>
+<details>
+<summary>
+Solution and sample response
+</summary>
+<p>We first need to know whom the list covers and whether it gives a lower bound, an upper bound or an exact count. The app list establishes at least 54 attendees. Seven additional people would bring the total to 61. Without a limit on additional attendance, both cost columns remain possible. Move under the original rule.</p>
+<p>A forecast gives evidence about attendance. To evaluate the proposed plan we also need to consider what happens when it is wrong.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Actual attendance</th>
+<th style="text-align: right;">Low prediction, stay</th>
+<th style="text-align: right;">High prediction, move</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">60 or fewer</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">80</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">More than 60</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">80</td>
+</tr>
+</tbody>
+</table>
+<p>If the assistant predicts low and attendance is high, the bill is 300 dollars. The maximum for that plan is therefore 300. The director can hear the forecast and still move regardless of it, limiting the bill to 80. A signal may be useful for estimating what will happen while leaving an expensive possibility open.</p>
+<p>After the registrar’s message, even if all six eligible people come, the total is 60. The high-attendance state is ruled out. A suitable reply is</p>
+<blockquote class="blockquote">
+<p>Keep the original room at no additional cost. The 54 confirmed attendees and at most six others will fit, although we still do not know the exact attendance.</p>
+</blockquote>
+<p>A count at 2 p.m. may still help with refreshments. For the room choice, we have learned enough.</p>
+</details>
+</section>
+</section>
+<section id="summary-and-mastery-checklist" class="level2">
+<h2 class="anchored" data-anchor-id="summary-and-mastery-checklist">11.8 Summary and mastery checklist</h2>
+<p>At 11:43 the office could justify moving without knowing attendance. At 11:58 it could justify staying without knowing attendance. The spending rule stayed the same. The registrar established an upper bound that changed which costs were possible.</p>
+<p>Try the following tasks without opening a solution.</p>
+<ul>
+<li>Separate what someone expects to happen from what they want to achieve.</li>
+<li>Identify a constraint that could eliminate an otherwise attractive option.</li>
+<li>Build a consequence table with enough columns to preserve the differences that matter.</li>
+<li>Identify dominance and explain the role of a strict advantage in at least one column.</li>
+<li>Apply the smallest-maximum-cost rule and recognize when it leaves a tie.</li>
+<li>Explain why the cheapest choice in hindsight may differ from a justified choice at the deadline.</li>
+<li>Compare acting now with checking first. Include the fee, the time of the answer and any mistakes the check could make.</li>
+<li>Write a recommendation that leaves an unresolved factual question explicit.</li>
+</ul>
+<p><strong>Before Blackboard practice</strong>, a library director asks you to review a proposal. The library stayed open late on six pilot evenings. Every available seat was occupied on all six evenings at the scheduled count. A student group recommends extending the hours permanently.</p>
+<p>The library has a written rule. Four full pilot evenings authorize a four-week extension. Permanent expansion requires a separate cost review. That review has yet to take place.</p>
+<p>What action is authorized? What would you want to know before predicting whether the extra hours would be heavily used throughout the year?</p>
+<details>
+<summary>
+Check your answer
+</summary>
+<p>The six full evenings meet the rule for a four-week extension. The separate review required for permanent expansion is still missing. Authorization gives the director permission to extend the pilot. It does not say that the director must do so.</p>
+<p>Ask when the pilot occurred, how often staff counted and whether ordinary weeks would have similar demand. A full room at a scheduled count establishes use at that time. It cannot by itself tell us how many additional students wanted a seat.</p>
+</details>
+<p>Complete the Module 11 practice in Blackboard. For one item you found difficult, write the rule that controlled the choice and the particular cost, deadline or constraint that mattered. If you could not choose, identify the missing instruction or the tie.</p>
+<p>In Module 12 you will return to the library proposal. New records will arrive while you are considering it. Keep your factual conclusion and recommendation separate so that you can revise either one without having to start over.</p>
+</section>
+<section id="optional-reading-from-evidence-to-action" class="level2">
+<h2 class="anchored" data-anchor-id="optional-reading-from-evidence-to-action">11.9 Optional reading · From evidence to action</h2>
+<div class="reference-box">
+<p><strong>For future study.</strong> The required chapter ends with the mastery checklist and Blackboard practice. The books below are optional. The examination uses the decision rules developed in this chapter.</p>
+</div>
+<section id="start-with-the-decision-you-are-actually-facing" class="level3">
+<h3 class="anchored" data-anchor-id="start-with-the-decision-you-are-actually-facing">Start with the decision you are actually facing</h3>
+<p><strong>John S. Hammond, Ralph L. Keeney and Howard Raiffa.</strong> <a href="https://books.google.com/books/about/Smart_Choices.html?id=OlpkCQAAQBAJ"><em>Smart Choices: A Practical Guide to Making Better Decisions</em></a>. Harvard Business Review Press, 2015.</p>
+<p>This is a good starting point if you want to work on a decision of your own. As you read about objectives and alternatives, revisit the director’s original choice between staying and moving. What other arrangements could the office investigate if it had a week to plan?</p>
+<p>Try proposing an additional session, a different starting time or a way to reserve the auditorium temporarily. For each proposal, name a fact you would need before treating it as an available option. An idea worth investigating can be a poor addition to a list of things you have five minutes to do.</p>
+</section>
+<section id="compare-rules-for-choosing" class="level3">
+<h3 class="anchored" data-anchor-id="compare-rules-for-choosing">Compare rules for choosing</h3>
+<p><strong>Martin Peterson.</strong> <a href="https://www.cambridge.org/highereducation/books/an-introduction-to-decision-theory/93E043CC210347D7F3FE39665FD26C9F"><em>An Introduction to Decision Theory</em></a>. Second edition, Cambridge University Press, 2017.</p>
+<p>Look for the discussion of decisions under ignorance. In the room problem, we could describe the consequences of each choice without assigning chances to attendance levels. Ask why a director responsible for covering every bill might adopt the rule we used.</p>
+<p>Now imagine someone responsible for hundreds of similar events with a single shared budget. That person might care more about spending over the full year than about the largest bill for one session. What records about earlier events would become worth collecting? What would make those events comparable?</p>
+</section>
+<section id="return-to-probability-and-the-consequences-of-error" class="level3">
+<h3 class="anchored" data-anchor-id="return-to-probability-and-the-consequences-of-error">Return to probability and the consequences of error</h3>
+<p><strong>E. T. Jaynes.</strong> <a href="https://assets.cambridge.org/97805215/92710/frontmatter/9780521592710_frontmatter.pdf"><em>Probability Theory: The Logic of Science</em></a>. Edited by G. Larry Bretthorst, Cambridge University Press, 2003. The link opens the publisher’s front matter and contents.</p>
+<p>For a later reading after formal probability, look at §§13.10–13.11. Bring back the scanner from Module 09. In one batch, nine defective parts and 99 acceptable parts were flagged.</p>
+<p>Two factories can agree about every entry in that table and disagree about what to do with flagged parts. In one factory, inspecting a part takes a few seconds. In another, a complete inspection destroys the part. What consequences would you need to compare before recommending the same policy to both?</p>
+<p>That question connects the last three chapters. The scanner gives us evidence. A further check might change our judgment. Whether we should perform the check also depends on what it costs and what we could do differently afterward.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

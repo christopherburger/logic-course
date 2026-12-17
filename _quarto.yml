@@ -23,6 +23,11 @@ website:
           - M05_Sources_Credibility_and_Corroboration.qmd
           - M06_Measurement_and_Quantitative_Comparisons.qmd
           - M07_Samples_and_Generalization.qmd
+          - M08_Causal_Explanations.qmd
+          - M09_Diagnostic_Evidence.qmd
+          - M10_Updating_and_Further_Inquiry.qmd
+          - M11_Decisions_Under_Uncertainty.qmd
+          - M12_Integrated_Judgment.qmd
 format:
   html:
     theme: cosmo

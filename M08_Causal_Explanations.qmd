@@ -1,0 +1,719 @@
+---
+title: "Causal explanations"
+subtitle: "Module 08 · Reasoning and evidence"
+lang: en
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+---
+
+## 8.1 Would you buy the kiosk?
+
+The advising office has a decision to make. The company that loaned the office a check-in kiosk will collect it on Friday unless the director agrees to buy it. The director has prepared a short justification.
+
+> We used the kiosk on Monday. Our visitors waited an average of eight minutes to see an adviser, down from ten minutes the previous Monday. The kiosk saved two minutes per visit. Over sixty visits, that gives our students two hours back.
+
+You have checked the records yourself. On both Mondays, staff timed every visit from the start of check-in to the start of the advising meeting. There were sixty visits each day. The averages are exact.
+
+You also have the survey from Module 07. Twenty-four of the thirty visitors drawn at random from pilot Monday's list considered their wait reasonable. After the follow-up calls, everyone selected had answered.
+
+The director asks you to sign the justification. Which sentence would you hesitate to sign first? Write a replacement that keeps as much useful information as possible.
+
+### A late addition to the file
+
+While you are writing, the office manager drops off the staffing schedule. On the earlier Monday, three advisers saw students. On pilot Monday, a fourth adviser covered the busiest part of the day.
+
+Does this make you want to change either of the averages? Would you now give the fourth adviser credit for the entire two hours?
+
+Here are two ways to complete the same sentence.
+
+- Compared with the **previous Monday**, visitors on pilot Monday spent 120 fewer minutes waiting in total.
+- Compared with **what those visitors would have experienced on pilot Monday using the old procedure**, they spent 120 fewer minutes waiting in total.
+
+The first comparison uses two totals we have. The second uses one total we have and one we would very much like to have.
+
+::: core-box
+**What would have happened without the intervention?**
+
+Name the change, the alternative, the outcome and the people or things affected. Then ask which part of that comparison the records actually supply.
+:::
+
+By the end of this chapter, you should be able to
+
+- distinguish a difference in observed outcomes from a claim about what produced it,
+- describe the missing comparison in a causal question,
+- explain how a common cause or a reversed direction could account for an association,
+- judge what a comparison group and random assignment contribute,
+- distinguish who was selected from who received each condition, and
+- state a defensible causal conclusion and its limits.
+
+The cases are fictional. Take the stated records as accurate. Work through each question before opening its solution. When proposing another explanation, say how it could produce the particular pattern you see.
+
+## 8.2 The comparison we cannot observe directly
+
+Imagine that you are running late for an exam. You usually walk across campus, but today you take the shuttle. You reach the exam room in twelve minutes. Yesterday you walked there in eighteen.
+
+How much time did you save today?
+
+Six minutes is the difference between the trips. Whether you saved six minutes depends on how long the walk would have taken **today**. Yesterday you stopped to talk to a friend. Today you would have hurried. On the other hand, a construction crew closed the shortest footpath this morning.
+
+The trip you would have made today on foot is a **counterfactual**. It describes what would have happened under an alternative to the course of events that actually occurred.
+
+The **intervention** is the change we are considering making. In this case, take the shuttle instead of walking. The **outcome** is the quantity we care about. Here it is elapsed time from leaving your residence to entering the exam room, including any time spent waiting at the stop.
+
+A **causal effect** compares the outcome under one condition with the outcome under a specified alternative. Change the alternative and you can change the answer. The shuttle might save time compared with walking and cost time compared with cycling.
+
+### Worked example · Three possible mornings
+
+Keep the observed shuttle trip fixed at twelve minutes. Consider three accounts of the walk you did not take.
+
+| Possible walking time today | Observed shuttle time | Effect of taking the shuttle |
+|:-----------------------|-----------------------:|:-----------------------|
+| 18 minutes | 12 minutes | Saved 6 minutes |
+| 12 minutes | 12 minutes | Saved no time |
+| 9 minutes | 12 minutes | Cost 3 minutes |
+
+These are possibilities for reasoning through the question. We have yet to establish which account is closest to the truth.
+
+You might ask a friend to leave at the same time and walk the route. That gives you a useful observation. How quickly does your friend walk compared with you? Did your friend know about the closed path? A friend who walks at your pace and takes the route you would have chosen gives a more useful comparison than a runner taking a shortcut you cannot use.
+
+We often have to use someone else's outcome, an earlier outcome or an outcome under similar circumstances to estimate the missing one. Our job is to explain why the substitute is informative for this particular question.
+
+::: note-box
+In Module 03, a counterexample showed that a conclusion need not follow. In this chapter, a counterfactual describes an alternative outcome. A hypothetical case can do both jobs. The nine-minute walk describes what you might have done and gives a counterexample to the claim that yesterday's and today's travel times guarantee a saving.
+:::
+
+::: practice-box
+### Practice 1 · A second oven
+
+A bakery rented a second oven on Saturday and finished its orders by noon. The previous Saturday it used one oven and finished at 2 p.m. The owner says the rental let everyone finish two hours earlier.
+
+Describe the missing outcome as precisely as you can. Name one record that would help you judge whether the earlier Saturday provides a useful comparison.
+
+<details>
+
+<summary>Hint</summary>
+
+Which Saturday's orders would you want baked again? What should happen to the number of ovens?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+We want the time the bakery would have finished the rental Saturday's orders using one oven, with that day's starting time, staff and other relevant circumstances.
+
+Compare the orders and the oven time each required. If the earlier Saturday included a large batch that had to bake slowly, the earlier finish this week could partly reflect the work scheduled. The first Saturday's 2 p.m. finish gives us a possible comparison. It does not supply the missing outcome directly.
+
+</details>
+:::
+
+::: practice-box
+### Practice 2 · A faster trip?
+
+A train passenger usually drives to a meeting. On Tuesday the train trip took 35 minutes, including the walk to the station. A colleague drove the same route from the same starting point at the same departure time and arrived in 50 minutes. The passenger says, “Taking the train saved me fifteen minutes.”
+
+What makes the colleague a useful comparison? Give one fact that would weaken it. Would the passenger's train ticket help resolve that concern?
+
+<details>
+
+<summary>Hint</summary>
+
+Suppose the colleague spent time looking for parking. Would the passenger have had to do the same?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The colleague encountered Tuesday's traffic at the relevant time on the relevant route. If the colleague spent fifteen minutes finding parking while the passenger had a reserved space beside the meeting room, the colleague's trip could overstate the time the passenger would have needed.
+
+The ticket could help establish that the passenger took the train. It tells us little about parking arrangements. A useful check concerns the proposed difference between the two drivers.
+
+</details>
+:::
+
+## 8.3 When two things occur together
+
+A college offers a voluntary six-week tutoring program. At the end of the term, the instructor reports the following averages on the same assessment, scored out of 100.
+
+| Students          | Number | Average score |
+|:------------------|-------:|--------------:|
+| Attended tutoring |     80 |            84 |
+| Did not attend    |    120 |            76 |
+
+There is an **association** between attendance and score in these records. Knowing which group a student belonged to tells us something about the scores we would expect to see. It does not let us read off an individual student's score.
+
+The department chair says, “Students who attended scored eight points higher on average.” A recruiter says, “Attend tutoring and you can expect an eight-point improvement.”
+
+The chair compares two groups of students. To evaluate the recruiter's claim for the attendees, we would like to compare their average of 84 with the average **those same students** would have earned without tutoring.
+
+### Worked example · What did the students know in week one?
+
+The instructor locates an assessment given before tutoring began. Students with stronger preparation were more familiar with the department, learned about the program early and were more likely to sign up. Prior preparation also helped students on the final assessment.
+
+Here are the results after separating the students into two groups using their earlier assessment.
+
+| Prior preparation | Attended tutoring       | Did not attend          |
+|:------------------|:------------------------|:------------------------|
+| Stronger          | 60 students, average 88 | 30 students, average 88 |
+| Less extensive    | 20 students, average 72 | 90 students, average 72 |
+
+Read across the first row. What is the difference in average score? Read across the second. Now compare how much of each column comes from the first row.
+
+Three quarters of the attendees are in the higher-scoring row. Only one quarter of the nonattendees are in that row. We can reconstruct both original averages by thinking of groups of four.
+
+- Among attendees, three scores of 88 and one of 72 average to 84.
+- Among nonattendees, one score of 88 and three of 72 average to 76.
+
+We used the row averages to do the arithmetic. Individual scores can vary within every cell.
+
+The eight-point gap is real. We can account for it entirely through the different proportions of students in the two rows. We did not need to put a score advantage for tutoring into either row to produce the gap.
+
+### A common cause
+
+Prior preparation is a plausible **common cause** in this account. It influences both the likelihood of attending tutoring and performance on the final assessment. The resulting difficulty in separating the effect of tutoring from differences in preparation is an example of **confounding**.
+
+A useful explanation has to do two jobs. If you propose that a student's commute matters, explain how the commute affects access to tutoring. Then explain how it might affect the score even without tutoring. Perhaps students with long commutes have trouble staying for the sessions and also lose study time to travel. That account could help explain higher scores among attendees.
+
+What if the program gives priority to students who struggled on the first assessment? Now students who would otherwise be likely to score lower could be more likely to attend. An effective program might help them considerably while leaving their average below the average of the students who stayed away.
+
+::: core-box
+For a proposed common cause, finish both thoughts.
+
+“Before the program began, this difference could have affected who participated because …”
+
+“Even without the program, it could have affected the outcome because …”
+
+Check whether the two parts together could produce the direction of the reported difference.
+:::
+
+### Does the second table settle the effect?
+
+A student looks at the two equalities and concludes that tutoring helped nobody. Think about what we would have to know to reach that conclusion.
+
+Within the stronger group, students expecting difficulty with the final project might have sought extra help. Perhaps they would have averaged 82 on their own and reached 88 with tutoring. Their classmates who did well independently also averaged 88. We would see the same first row.
+
+The second table answers a useful question. There is no observed difference in group averages within either preparation category. It leaves open whether the students in each row would have had similar outcomes without tutoring. Two broad categories can still contain students with quite different needs.
+
+::: practice-box
+### Practice 3 · A new closing time
+
+A bookstore extended its closing time from six to eight in September. Average daily sales were higher in September than in August. Classes resumed in September, and the bookstore sells required textbooks.
+
+Give an explanation for the increase that would work even if staying open later added no sales. Would finding receipts dated after six establish that the full increase came from the new hours?
+
+<details>
+
+<summary>Hint</summary>
+
+What might a customer who bought a textbook at seven have done if the doors closed at six?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Returning students needed books for their classes. Demand could have risen even with the old hours. Some people who bought books after six might have come in earlier if that were their only option.
+
+The receipts establish that customers used the extra hours. They cannot distinguish a new purchase from one moved to a later time. Daily sales under the old schedule during the same September rush are the missing comparison.
+
+</details>
+:::
+
+::: practice-box
+### Practice 4 · Who joins the rehearsal?
+
+Students who attend an optional rehearsal make fewer mistakes at a concert. A classmate proposes that access to an instrument at home could help explain the pattern.
+
+Supply the two parts of that explanation. Then change one part so that access to an instrument would tend to hide a benefit of rehearsal.
+
+<details>
+
+<summary>Hint</summary>
+
+Consider a rehearsal that requires students to bring an instrument. Now consider one where the school lends instruments to students who cannot practice at home.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Students who have an instrument at home could find it easier to bring one to rehearsal. They can also practice more at home and might make fewer mistakes even without the rehearsal. Both influences would favor the attendees in the observed comparison.
+
+If students without instruments at home are especially likely to attend because the school lends instruments there, the attendees may begin at a disadvantage. Their lack of home practice could conceal some or all of a benefit from rehearsal.
+
+</details>
+:::
+
+## 8.4 Which way does the explanation run?
+
+A software team observes that projects with more engineers assigned to them tend to finish later relative to their deadlines. A manager proposes a new rule.
+
+> To keep a project on schedule, limit the number of engineers who can work on it.
+
+There is a possible explanation behind this recommendation. A larger team may need more meetings, spend longer coordinating changes and lose time resolving conflicting edits.
+
+Now read the staffing records. Several teams missed an early milestone. Management responded by transferring extra engineers to those projects.
+
+The manager has a second explanation to consider. Trouble with the schedule led to extra staffing. This is an example of **reverse causation** when the outcome we mean is falling behind schedule. A project can begin to fall behind, receive help and still finish late. The help may even have reduced the final delay.
+
+### Put dates on the events
+
+A final missed deadline in June cannot reach back and cause a staffing decision in March. It matters whether we mean an early sign of delay or the final date of completion.
+
+| Date | Project record |
+|:-----------------------------------|:-----------------------------------|
+| February 20 | The first prototype is three weeks behind schedule. |
+| March 1 | Two engineers transfer to the project in response to the delay. |
+| June 12 | The project finishes twelve days late. |
+
+The March transfers could have influenced the June finish. They could not have caused the February delay. The record gives direct evidence about the reason for adding staff. It still leaves open how late the project would have been in June without the transfers.
+
+A third account is possible. At the outset, managers recognize a technically difficult project and assign it a large team. Technical difficulty also makes delays likely. Here the original difficulty affects both staffing and the eventual delay. There need never have been a missed milestone before the staffing decision.
+
+::: note-box
+The same project can have several of these features. A difficult project can receive a larger team at the start, fall behind anyway and receive more help later. A useful next question asks which decision and which outcome we want to explain.
+:::
+
+::: practice-box
+### Practice 5 · More checks, more errors
+
+A newspaper finds that articles receiving more rounds of editing tend to have more errors recorded in the editorial log. A writer says, “Editing introduces errors.”
+
+For each account, explain what produces the association.
+
+1.  An editor finds several errors on the first pass and orders another review because of them.
+2.  Articles containing many technical terms are assigned extra reviews in advance. Those terms are also easy to misspell.
+3.  A second reviewer finds mistakes already present in the original draft that the first reviewer missed.
+
+Which account concerns the way the outcome was measured? What records would help test the writer's original claim?
+
+<details>
+
+<summary>Hint</summary>
+
+Distinguish making an error from discovering one. Which version of the article would contain the first appearance of a new mistake?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+In the first account, finding errors triggers more editing. That reverses the proposed direction for those early errors. In the second, technical difficulty contributes to both the planned reviews and the errors. It is a common cause.
+
+The third account concerns detection. More reviews give staff more opportunities to log existing errors. The count of errors found can rise while the count left in the article falls.
+
+Compare saved drafts before and after specific edits. Have a reviewer use the same criteria to identify which errors first appeared after an edit, which were corrected and which survived. New errors can occur even when the total number remaining falls.
+
+</details>
+:::
+
+::: practice-box
+### Practice 6 · A useful date
+
+Students who make more visits to the writing center tend to submit weaker first drafts. You learn that the instructor stored every first draft before the writing center opened for the term. The study counts only visits made that term.
+
+Which proposed explanation can you rule out? Which two possibilities would you still investigate?
+
+<details>
+
+<summary>Hint</summary>
+
+The file you are scoring cannot be edited after submission. Consider what might prompt a student to make an appointment.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Those later visits could not have made the stored first drafts weaker. Feedback on a weak draft may have prompted a visit. Alternatively, students with less writing experience may have struggled with the draft and already planned to seek help once the center opened.
+
+Appointment requests, feedback dates and students' earlier plans could help distinguish the accounts. To study whether the visits helped with revisions, we would need an outcome measured after the visits.
+
+</details>
+:::
+
+## 8.5 Building a better comparison
+
+A second college wants to evaluate a similar tutoring program. The coordinator asks 200 students who are willing to follow either schedule to take part. There is room for 100 in tutoring. The remaining 100 will continue with the usual course resources.
+
+The coordinator considers two ways of distributing the places.
+
+- Give them to the first 100 students to sign up.
+- Mix the 200 names thoroughly, draw 100 for tutoring and give the other 100 the usual resources alone.
+
+Both plans fill every seat. Both give the coordinator a **comparison group**, a group whose outcomes will help estimate what would have happened under the alternative. Why might the second plan be more informative?
+
+### What the draw changes
+
+Under the first plan, students who check announcements frequently might fill most of the places. They might also be especially good at keeping up with their assignments. Handing the first 100 names to a tutor would let that habit influence who received the program.
+
+Under the second plan, the coordinator uses **random assignment**. A chance procedure determines which condition each participant receives. Once the 200 names are in the box, a student who signed up on the first day has the same chance of getting a place as one who signed up on the last day.
+
+This reasoning extends to characteristics the coordinator never thought to record. Perhaps a few students have taken an unusually helpful course elsewhere. A fair draw has no way of favoring those students for tutoring just because of their earlier course.
+
+The draw still introduces variation of a familiar kind. If only four students took that earlier course, a fair draw could put all four into tutoring. Random assignment makes it difficult for a characteristic to steer people systematically into one condition. It cannot promise a perfect match in the groups we actually get.
+
+### Worked example · The same eight points
+
+The coordinator uses the draw. Both groups keep the same ordinary course resources. The tutoring group also attends one guided session each week for six weeks. Everyone follows the assigned schedule. Students work independently outside the sessions and do not share tutoring materials with the comparison group.
+
+All 200 students complete the same assessment under the same conditions. The graders use a common rubric and cannot see group assignments. The result is consistent across several course sections, with higher averages for tutoring in each. Take the overall difference as clear relative to the small differences ordinarily seen in repeated fair splits of comparable students.
+
+| Assignment                    | Students assessed | Average score out of 100 |
+|:------------------------------|------------------:|-------------------------:|
+| Usual resources plus tutoring |               100 |                       84 |
+| Usual resources alone         |               100 |                       76 |
+
+The averages are the same ones we saw in Section 8.3. This time we have a much better reason to use 76 as an estimate of how the tutoring group would have performed with ordinary resources alone.
+
+> The study provides good evidence that adding the six sessions improved average assessment performance among the participating students. The estimated average benefit was eight points compared with usual resources alone.
+
+Read the conclusion slowly. **Adding** matters because both groups retained ordinary resources. **Average** matters because some people might have benefited a lot, others very little and some might have done worse. **Participating students** matters because everyone in the study was willing to follow either schedule.
+
+Could the extra time spent practicing have produced much of the benefit? Certainly. That time was part of the program the college added. If the college wants to isolate what a tutor contributes beyond the same amount of independent practice, it needs a different comparison group.
+
+### Which alternative belongs in the study?
+
+| Decision facing the college | Useful comparison |
+|:-----------------------------------|:-----------------------------------|
+| Should we add this program to ordinary support? | Ordinary support alone |
+| Should we pay a tutor or schedule equally long independent practice? | The same practice time with comparable exercises and no tutor |
+| Should we replace individual tutoring with group tutoring? | The existing individual tutoring arrangement |
+
+A **control group** provides a reference condition in an experiment. Sometimes its members continue receiving a service that already works quite well. Be precise about what the groups receive before interpreting a difference between them.
+
+::: practice-box
+### Practice 7 · A writing workshop
+
+A department randomly assigns volunteers to ordinary writing support or ordinary support plus two evening workshops. Everyone follows the assignment and completes the same final task. The workshop group does clearly better under a common grading procedure.
+
+A colleague says, “The comparison is unfair. The workshop students spent two extra evenings writing.”
+
+For which question is that criticism important? For which question is the design already useful?
+
+<details>
+
+<summary>Hint</summary>
+
+One decision is whether to add the workshops. Another is whether the instructor should stay for a practice period that will happen anyway.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The experiment is useful for deciding whether adding the full workshop program helps participants compared with ordinary support. Extra writing time is part of what the department would provide.
+
+To estimate the additional contribution of an instructor over equal practice time, give the comparison group the same two evenings, writing tasks and ordinary resources, with the added instruction withheld. The original study changed both time and instruction together.
+
+</details>
+:::
+
+### What happens after the draw?
+
+Imagine the tutoring coordinator comes back with a correction. All 100 students in tutoring completed the assessment, but only 60 in the comparison group did. The average of 76 describes those 60.
+
+The original assignment remains random. The choice or ability to complete the assessment could depend on performance. If the 40 missing students were doing particularly well and left early for internships, the recorded 76 might underestimate the comparison group's average. If the missing students were struggling, the same figure might overestimate it.
+
+The next step is familiar from Module 07. Find out which outcomes are missing, why they are missing and whether they can be recovered under comparable conditions.
+
+::: practice-box
+### Practice 8 · The missing work
+
+A short course assigns 50 trainees by lot to each of two lesson formats. Everyone in Format A takes the final task and 38 pass. In Format B, 40 take it and 32 pass. The other ten completed the task elsewhere, and their results have yet to arrive.
+
+A report declares B the winner because 80% exceeds 76%. Can the missing records change which group had the higher pass share among all trainees assigned? How many additional passes would put B strictly ahead?
+
+<details>
+
+<summary>Hint</summary>
+
+Use the original group sizes. Try making all ten missing results failures and then making all ten passes.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+A has 38 passes in 50. B has between 32 and 42 passes in 50. The missing records can put B below A, level with A or above A. Six more passes give a tie at 38. Seven put B ahead at 39.
+
+The reported 80% describes the 40 results received for B. Recovering the ten records would settle the observed ranking. Assessing how much evidence that difference gives for the superiority of one format is a further question.
+
+</details>
+:::
+
+## 8.6 Two different jobs for a lottery
+
+Suppose you read that “students were chosen at random.” Before you accept the next sentence, find out what the lottery decided.
+
+**Random sampling** helps determine who enters a study. When researchers draw from a complete list and obtain the information from everyone selected, it gives them a basis for estimating results for the population on that list.
+
+**Random assignment** helps determine which condition participants receive. When the groups then receive the intended conditions and have comparable outcomes recorded, it gives researchers a basis for attributing differences to the intervention.
+
+Both can happen in one study. Either can happen without the other.
+
+### Worked comparison · Same question, different lotteries
+
+A college is considering a weekly problem-solving session. Read the two descriptions before looking at the comparison below.
+
+**Study A.** Researchers draw 300 students by simple random sampling from all students enrolled in the course. Everyone supplies attendance records and a final score. Students chose for themselves whether to attend. Attendees scored higher on average.
+
+**Study B.** Researchers recruit 300 students who volunteer for an experiment. They assign half by lot to attend the sessions and half to continue with ordinary resources alone. Everyone follows the assignment and takes the same final assessment. The session group shows a clear, substantial advantage under common scoring conditions. Assume the groups do not influence one another's work.
+
+Which study would you use to estimate the share of all enrolled students who chose to attend? Which would you use to evaluate whether attending helped the students in the study?
+
+| Question | Study A | Study B |
+|:-----------------------|:-----------------------|:-----------------------|
+| Who got into the study? | A random sample of enrolled students | Volunteers |
+| Who determined attendance? | Each student | A lottery |
+| What can we learn especially well? | How common attendance was and how it related to scores in the course | Whether adding sessions helped these volunteers on average |
+| What remains open? | How attendees would have done without the sessions | Whether the effect would carry over to students who would decline the experiment |
+
+In B, half attended because the researchers decided how many places to assign. It would be a mistake to report that 50% of students wanted the sessions. Even an unusually good experiment can provide a poor answer to a question it was never designed to address.
+
+### Would it work elsewhere?
+
+A dean proposes requiring the sessions at every campus. Some students at another campus commute an hour each way. Their sessions would meet in the evening, after the last bus. To accommodate the requirement, the department would have to offer recordings or move the sessions online.
+
+Our question has changed in at least two ways. We are considering students with different constraints, and the department might deliver a different program. We have reasons to investigate whether the benefit carries over. The earlier experiment remains evidence about what happened under the conditions it studied.
+
+One useful next study would recruit at the commuter campus and compare the proposed online sessions with the usual resources available there. If the question concerns a requirement, also consider how to learn about students unlikely to volunteer. An experiment restricted to enthusiastic volunteers could leave that issue open again.
+
+::: reference-box
+**Read a study twice.**
+
+On the first pass, ask what justifies comparing the outcomes. Look for the assignment rule, the alternative condition, other changes, missing outcomes and differences in measurement.
+
+On the second pass, ask where the conclusion is supposed to apply. Compare the people, setting, version of the intervention and outcome in the study with those in the proposed use.
+:::
+
+::: practice-box
+### Practice 9 · The newsletter headline
+
+A company randomly samples 400 employees from its complete payroll and obtains all their records. Employees who chose a keyboard shortcut course finished a data-entry task faster. A newsletter says, “Random study proves the course saves employees time.”
+
+Write a replacement headline. What change would make the study more informative about the effect of the course itself?
+
+<details>
+
+<summary>Hint</summary>
+
+What did the employer put into the lottery? Did winning the lottery require anyone to take the course?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+“Employees who chose shortcut training finished faster in a random sample of 400.” The sample helps describe the workforce. Employees who already work extensively with keyboards might both seek training and finish faster.
+
+To evaluate the course, assign participants by lot to training now or ordinary practice with training offered later. Give both groups the same task before the later training begins, and record results for everyone under comparable conditions.
+
+</details>
+:::
+
+::: practice-box
+### Practice 10 · Two claims about instructions
+
+A furniture maker recruits experienced assemblers who volunteer to test a new instruction sheet. A lottery assigns each assembler either the old sheet or the new one. Everyone uses their assigned sheet to assemble the same model with identical tools. Independent observers apply the same error checklist to every finished item. The new-sheet group makes substantially fewer errors, a pattern repeated across several independent trials with fresh volunteers.
+
+Write the strongest conclusion you can defend. Would you use the same sentence on packaging intended for first-time customers? Explain one reason the result might differ for them.
+
+<details>
+
+<summary>Hint</summary>
+
+An expert may recognize a part from its outline. How might a beginner use the part labels?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The trials provide strong evidence that using the new sheet reduced assembly errors on average for the experienced volunteers under the tested conditions. Random assignment, common tasks, complete measurement and repeated results all contribute.
+
+A first-time customer may depend on labels that an expert can do without. A shorter sheet that helps experts find key steps quickly could omit details beginners need. Test the sheets with first-time users before making a claim specific to them.
+
+</details>
+:::
+
+## 8.7 Integrated practice
+
+For these last two cases, write a response you would be willing to send to the person requesting it. Make a judgment about the evidence before opening the solution.
+
+::: practice-box
+### Practice 11 · The night shift
+
+A distribution center tests a new picking cart. A picking cart carries the items a worker collects to fill an order. The supervisor wants to reduce the time between receiving an order and delivering all its items to the packing station.
+
+During the first week, workers choose their carts. Workers who choose the new model take an average of nine minutes per order. Those using the old model take twelve. The supervisor notices that workers tend to choose the new, smaller cart when an order contains only a few items.
+
+During the second week, a lottery assigns each night-shift worker to one of the two carts. All follow the assignment. The supervisor gives the workers with new carts a revised route through the warehouse. Everyone else follows the familiar route. Orders come from the same mix by independent random allocation, and all are completed. Staff time every order using the same start and end events. Across several nights, the group with new carts and revised routes consistently finishes substantially faster.
+
+The supervisor writes, “Both weeks show that buying the carts alone will save three minutes per order on every shift.”
+
+What would you keep, what would you change and what comparison would you run next?
+
+<details>
+
+<summary>Hint</summary>
+
+Imagine paying for the carts and then losing the revised route instructions. Which arrangement in the second week matches what you would be buying?
+
+</details>
+
+<details>
+
+<summary>Solution and sample response</summary>
+
+“In week one, orders handled with the new cart averaged three minutes less. Workers often chose it for smaller orders, which could have been quicker with either cart. In week two we obtained good evidence for using the new cart and revised route together on the night shift. We still need to know how much time the cart saves on its own.”
+
+The week-one difference supplies the three minutes. No numerical size was supplied for the second week's advantage. Even if the second difference had also been three minutes, the route could account for some or all of it.
+
+If the intended purchase leaves routes unchanged, assign comparable workers by lot to old or new carts on the familiar route. Continue allocating orders independently and timing complete orders. Include the shifts on which the carts would be used. Daytime traffic in the aisles could affect how useful a smaller cart is.
+
+</details>
+:::
+
+::: practice-box
+### Practice 12 · A note to the director
+
+On the original two Mondays, the advising office recorded the following results.
+
+| Record                             | Earlier Monday | Pilot Monday |
+|:-----------------------------------|:---------------|:-------------|
+| Check-in                           | Staff desk     | Kiosk        |
+| Advisers during the busiest period | 3              | 4            |
+| Visits                             | 60             | 60           |
+| Mean wait to see an adviser        | 10 minutes     | 8 minutes    |
+
+On pilot Monday, 24 of the 30 visitors drawn at random considered the wait reasonable. The earlier Monday had no survey.
+
+The company agrees to extend the loan. The director proposes flipping a coin for each visitor to decide whether to use the desk or the kiosk. An adviser objects.
+
+> We all work from one queue. If the kiosk puts six people in line while the clerk is helping one person, it could change the wait for that person too. When you buy the kiosk, you intend to switch the whole office over.
+
+The office instead runs a trial over twenty pairs of comparable weekdays. Within each pair, a fair coin determines which day uses the kiosk. The other day uses the desk. The office fixes appointments and staffing before the draw, uses the same number of advisers within each pair and keeps the schedule private until people arrive. The office follows the assignments. Each day's queue clears before closing, and neither procedure affects the following day.
+
+Staff record every visit from the start of check-in to the start of the meeting using the same clock and definitions. Each day has 60 visits. The kiosk day has a lower average wait in 18 of the 20 pairs. Across the trial, visits on kiosk days average eight minutes and visits on desk days average ten. The office collects no new survey responses.
+
+The director sends a note.
+
+> I have space for one short paragraph in the purchase request. What can I say now about the two hours, the visitors' opinions and what the kiosk did for us?
+
+Write the paragraph before opening the solution.
+
+<details>
+
+<summary>Solution and sample paragraph</summary>
+
+“During our trial, visitors waited an average of eight minutes on kiosk days and ten minutes on desk days. The randomized comparison provides good evidence that switching the office to the kiosk shortened average waits under the conditions we tested. That difference amounts to about two hours of combined waiting time per sixty visits. On the original pilot Monday, 24 of 30 surveyed visitors considered their wait reasonable. We have yet to establish whether the kiosk changed that opinion.”
+
+The first two Mondays alone could not separate the kiosk from the extra staffing. The later trial gives us a much stronger basis for estimating what a change in procedure does. Within each pair the office kept staffing fixed, and a coin determined which day received the kiosk. The direction repeated across most pairs.
+
+The adviser's objection matters. In a shared queue, one person's check-in can affect another person's position. Assigning whole days lets the office compare operating entirely under one procedure with operating entirely under the other. There were twenty randomized pairs. Treating every visitor as if they had their own independent coin flip would misdescribe the experiment.
+
+The trial supports an estimate of two minutes per visit on average. Multiplying by sixty yields 120 minutes of combined waiting time. It does not establish exactly what would have happened on the original pilot Monday, guarantee two minutes to each person or show that the office saved two hours of paid staff time.
+
+To study opinions, ask the same question under both assigned conditions and pay attention to who responds. Visitors can value speaking to a clerk even when it takes longer.
+
+</details>
+:::
+
+## 8.8 Summary and mastery checklist
+
+We ended with the same two averages we started with. What changed was our reason for using the ten-minute figure to estimate what would have happened without the kiosk.
+
+The first ten came from a day when the office had fewer advisers. The second came from days deliberately set aside for comparison, with staffing settled in advance and a lottery deciding the procedure. The second comparison earns a stronger conclusion.
+
+Try the following tasks without opening a solution.
+
+- Turn a claim that something “worked” into a comparison with a specified alternative and outcome.
+- Identify an outcome we observed and describe the counterfactual we would like to know.
+- Give a plausible common cause and explain how it could affect both parts of an association.
+- Use dates to distinguish an early warning that prompted action from a later outcome the action could have affected.
+- Explain what the comparison group received and what changed along with the intervention.
+- Identify the job performed by each lottery in a study.
+- State what the evidence supports for participants and what would require further investigation elsewhere.
+
+**Before Blackboard practice**, a service technician tells the director that a warning light appeared on the kiosk twice. The technician says, “Whenever the printer runs out of paper, that light comes on. So we know the printer ran out of paper twice.”
+
+Which inference from Module 03 should you check? If the warning can also appear for other reasons, what would help you judge how seriously to take it as evidence of an empty paper tray?
+
+<details>
+
+<summary>Check your answer</summary>
+
+The statement gives a rule from an empty tray to a warning. The technician uses the converse. If a jam can also trigger the warning, a warning alone leaves the state of the tray unresolved.
+
+To judge the warning as evidence, look for maintenance records that include both the light and a separate check of the tray. Find out how common empty trays are and how often the light appears when paper is still present. Two warnings might even belong to the same unresolved jam.
+
+</details>
+
+Complete the Module 08 practice in Blackboard. For one item you found difficult, write down the alternative condition and identify the record being used to stand in for it. If the item concerns generalization, name one feature that could change when the program moves to the proposed setting.
+
+For Midterm 2, try working backward through the purchase request. Who recorded the times? What events started and stopped the clock? Whose views entered the survey? What determined which days used the kiosk? Each question checks a different part of the argument.
+
+In Module 09 we will return to the warning light. Even when an observation falls short of proving an explanation, it can give us a reason to take that explanation more seriously. How much more seriously should we take it?
+
+## 8.9 Optional reading · From observing to intervening
+
+::: reference-box
+**For future study.** The required chapter ends with the mastery checklist and preparation for Midterm 2. The books and questions below are optional. You will not be assessed on these readings.
+:::
+
+### Three questions to take with you
+
+Keep the advising office in mind as you read. Try to hear the difference between these requests.
+
+1.  **Observation.** When this office has used a kiosk, how long have visitors waited?
+2.  **Intervention.** If we switch this office to a kiosk next month, how will average waits compare with continuing to use the desk?
+3.  **Counterfactual.** A visitor waited eight minutes on pilot Monday. How long would that particular visitor have waited that day if the office had used the desk?
+
+The first request sends you to the records. The second makes you ask how the office came to use each procedure and what else will change next month. The third asks about an individual alternative history. Even a well-run trial that helps with the second question can leave considerable uncertainty about the third.
+
+### Start with the questions
+
+**Judea Pearl and Dana Mackenzie.** [*The Book of Why: The New Science of Cause and Effect*](https://www.hachettebookgroup.com/titles/judea-pearl/the-book-of-why/9780465097616/). Basic Books, 2018.
+
+This is where I would start if the three questions above interest you. Look for the authors' discussion of the ladder of causation. As you read, try moving one of our examples between its levels.
+
+Take the project manager who wants to limit team size. What can a staffing report tell the manager about which projects are likely to finish late? What else would you need to know before advising the manager to send two engineers home? A large team could be useful for predicting a delay precisely because managers send help when trouble begins.
+
+### Revisit the tutoring table with a model
+
+**Richard McElreath.** [*Statistical Rethinking: A Bayesian Course with Examples in R and Stan*](https://www.routledge.com/statistical-rethinking-a-bayesian-course-with-examples-in-r-and-stan/mcelreath/p/book/9780367139919). Second edition, CRC Press, 2020.
+
+In Module 07 we used a small box of names to think about how a model produces observations. Once you are comfortable with introductory probability and the regression material in Chapter 4, look at Chapters 5 and 6. Keep a copy of the tutoring table from Section 8.3 nearby.
+
+Why did we separate students by preparation measured **before** tutoring? Suppose we had instead separated them by hours spent practicing **during** the six weeks. Would the two comparisons answer the same question?
+
+<details>
+
+<summary>One reason to distinguish the two</summary>
+
+Earlier preparation could influence both attendance and the eventual score. Tutoring might itself lead students to practice longer. Comparing students who practiced for exactly the same amount of time could hide part of what the program accomplished. Deciding which differences to hold fixed requires an account of how the program might work.
+
+</details>
+
+### A more mathematical treatment
+
+**Judea Pearl.** [*Causality: Models, Reasoning, and Inference*](https://www.cambridge.org/core/books/causality/B0046844FAE10CBF274D4ACBDAEB5F5B). Second edition, Cambridge University Press, 2009.
+
+Save a sustained reading for after you have studied probability, conditional independence and mathematical modeling. For an initial look at the motivation, try the epilogue, “The Art and Science of Cause and Effect.”
+
+In Module 07 we asked how easily different accounts of a population could produce the same observations. Here we have a further difficulty. Two accounts can agree on the observations and disagree about what will happen when someone acts. Try writing down two such accounts for the tutoring program. In one, prior preparation accounts for the entire observed gap. In the other, tutoring helps students who would otherwise have struggled. What would you want a new study to do differently so that the two accounts would lead you to expect different results?

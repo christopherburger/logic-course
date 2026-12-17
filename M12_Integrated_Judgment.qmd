@@ -1,0 +1,599 @@
+---
+title: "Integrated judgment"
+subtitle: "Module 12 · Reasoning and evidence"
+lang: en
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+---
+
+## 12.1 A request from the library
+
+The library director forwards you a message from the student council.
+
+> During the pilot, every seat in the late study room was taken on all six evenings. Students clearly need a place to study late throughout the semester. Please make the extra hours permanent.
+
+The director adds a note.
+
+> I checked all six attendance sheets. The council has the figures right. Our policy allows me to extend the pilot for four weeks after four full evenings. Permanent hours require a separate cost review, and we haven't done that yet. The four-week extension is already funded. What should I tell the council?
+
+Write the reply you would send. Take a few minutes and use your own words. Leave your reply where you can see it.
+
+### How to use this chapter
+
+You have three people to advise. The first runs a library, the second is shopping for a bicycle bag and the third supervises a packing line. Each will send you additional information after you have offered your initial judgment.
+
+Keep your first response to each person. When another record arrives, edit the response as you would edit a message just before sending it. Cross out a sentence if you can no longer defend it. Keep a sentence if it still holds. If a new fact lets you say something stronger, say it.
+
+The writing is for your own use. You do not need to submit it. A few precise sentences will usually do.
+
+::: core-box
+**Which parts of a recommendation survive when the evidence changes?**
+
+By the end of the chapter, you should be able to explain why you kept one sentence, changed another and left a question open. You should also be able to make a recommendation that someone could act on.
+:::
+
+All three cases are fictional. Treat the records as accurate accounts of what each source observed or did. Judge for yourself how far the conclusions drawn from them can go. The first case includes questions to help you review your work. In the last, you will decide what matters without those prompts.
+
+## 12.2 Case 1 · Six full evenings
+
+Here is what the director found in the attendance file.
+
+The room has 60 seats. It normally closes at 8 p.m. On six evenings the library kept it open until 11 p.m. At 9 p.m. each evening, an employee walked through the room and counted occupied seats. Each sheet records 60. Under the written policy, an evening counts as full if every seat is occupied at that scheduled count.
+
+The library did not record arrivals or departures. People who found the room full could leave without speaking to an employee.
+
+Return to your initial reply. Imagine that the director underlines the word *permanent* and asks why you did or did not agree to it.
+
+::: practice-box
+### Your first reply
+
+1.  What is the strongest statement you can make about the use of the room on those six evenings?
+2.  Would the sheets look different if exactly 60 students wanted seats each evening and nobody was turned away? What if another twenty students tried to find seats just after each count and left?
+3.  What would have to be true about the six evenings for you to use them to predict demand throughout the semester?
+4.  What can the director do today?
+
+<details>
+
+<summary>Worked analysis and a possible reply</summary>
+
+All 60 seats were occupied at each of the six scheduled counts. That gives us 360 occupied seats summed across the counts. The same 60 people could have attended every evening. We cannot turn the sum into a count of different students.
+
+Each visit by the employee tells us what happened at 9 p.m. The room could have filled at 8:55 and emptied at 9:10. It could also have been full for three hours. Both accounts fit.
+
+Now consider the students who left. The employee would still write 60 whether nobody else wanted a seat or twenty more people were looking for one. A count at capacity stops distinguishing those possibilities. An attendant recording unsuccessful attempts to find seats could supply information the seat counts cannot.
+
+The council's argument depends on the six evenings being a reasonable guide to other weeks. The director's authority to extend the pilot depends on the number of full evenings. Those are two different requirements.
+
+> Thank you for documenting the use of the room. All 60 seats were occupied at our scheduled count on each pilot evening. I recommend using the funded four-week extension to see how use varies across the semester and to record when students cannot find seats. We still need a cost review before we can approve permanent hours.
+
+The policy permits an extension. It leaves the director room to decline. My reason for recommending it is that the pilot showed substantial use at the counts and a funded extension can answer questions that matter to the permanent schedule.
+
+</details>
+:::
+
+### The calendar arrives
+
+The six pilot evenings fell during final examinations. On those evenings the university also closed two other study rooms for use as testing spaces. Both rooms are available for study during ordinary teaching weeks.
+
+A council member says, “The attendance sheets haven't changed. We shouldn't withdraw a recommendation just because someone looked at the calendar.”
+
+::: practice-box
+### What would you keep?
+
+Read the council member's statement as sympathetically as you can. Which part of your reply has the strongest reason to stay exactly as written? Which part would you now make more specific?
+
+<details>
+
+<summary>Compare your revision</summary>
+
+The six counts remain accurate. They still meet the four-evening policy. Neither the rule nor the attendance sheets restricts qualifying evenings to ordinary weeks.
+
+There is now a specific reason to be cautious about predicting ordinary demand. Students were preparing for finals and had fewer study spaces available. Either circumstance could affect how many people came to this room. We cannot tell how much each mattered from these records.
+
+I would keep the recommendation to extend the pilot and specify that the next four weeks should include ordinary teaching weeks with both other rooms open. That is a change in how to carry out the recommendation.
+
+The calendar also gives us a reason to retain the original sheets. If the library later considers opening late specifically during finals, those six evenings may be the most relevant observations it has.
+
+</details>
+:::
+
+### Four weeks later
+
+The director approved the extension. It ran on Tuesdays and Thursdays for four ordinary teaching weeks. Both other rooms were available. The library used the same 60 seats and the same 9 p.m. count.
+
+An employee also stayed at the entrance from 8 to 11. Anyone who wanted a seat when none was available could give the employee a student number. Staff checked the number and counted each unsuccessful student once per evening. Some people might have left without giving a number.
+
+In the table, *occupied* gives the number of seats in use at 9 p.m. and *turned away* counts the students recorded without a seat over the entire evening.
+
+| Week | Tue · occupied | Tue · turned away | Thu · occupied | Thu · turned away |
+|:-----|---------------:|------------------:|---------------:|------------------:|
+| 1    |             60 |                 4 |             32 |                 0 |
+| 2    |             58 |                 0 |             36 |                 0 |
+| 3    |             60 |                 7 |             30 |                 0 |
+| 4    |             60 |                 3 |             34 |                 0 |
+
+Two messages arrive.
+
+> **Council representative.** We have now found fourteen different students who couldn't get a seat, and we know no one ever had trouble on Thursdays.
+
+> **Assistant director.** Three of eight evenings were full. We didn't reach four. Does that mean we were wrong to approve the extension?
+
+Write a reply to each person before opening the analysis. Then propose a schedule for another four ordinary weeks if the director wants to concentrate on evenings with recorded unmet demand.
+
+<details>
+
+<summary>Worked analysis of the extension</summary>
+
+The count was full on three Tuesdays and no Thursdays. The entrance records add something we lacked during the original pilot. Some people really did try to find seats and fail.
+
+The three positive counts add to fourteen. On any one evening each person was counted once. Across evenings, the same person could appear again. At least seven different people were recorded because seven were recorded on the third Tuesday. As many as fourteen different people could account for the records. If all the people recorded on the first and last Tuesdays also appeared on the third, seven would suffice.
+
+The zero entries on Thursdays establish that nobody was recorded as unable to find a seat. The lower occupancy counts make that quite plausible. Someone could still have arrived during a brief rush outside the count time and left without giving a number. The word *ever* goes too far.
+
+The original extension was authorized using the original pilot. The later figures cannot change which records the director had or which rule applied at the time. We have also been given no rule that automatically authorizes a second extension.
+
+If another trial were available and the stated aim were to serve the observed unmet demand, I would prioritize Tuesdays. The eight evenings give us a reason to investigate a difference by day of the week. They do not establish that Tuesdays will always be busier or that the day itself caused the difference.
+
+</details>
+
+### The director's budget
+
+The library board now authorizes one additional four-week trial. Permanent expansion still requires the separate cost review. The director must select one of the schedules below. Costs are guaranteed totals for the four weeks.
+
+| Schedule                      |  Total cost |
+|:------------------------------|------------:|
+| Tuesday evenings only         | 320 dollars |
+| Thursday evenings only        | 240 dollars |
+| Tuesday and Thursday evenings | 500 dollars |
+
+The board initially makes 500 dollars available. Its instruction is to cover as many of the two evenings each week as the budget allows. If only one evening can be covered, give priority to the one with more recorded instances of students failing to find a seat during the extension.
+
+Write the booking instruction.
+
+<details>
+
+<summary>One last message from the board</summary>
+
+Before the booking is made, the board corrects the amount available to 350 dollars. The schedules, prices and selection rule are unchanged. No other funds are available.
+
+</details>
+
+::: practice-box
+### Send the director a final note
+
+Include a finding about attendance, a booking instruction and the status of permanent expansion. Be precise about what the corrected budget changed.
+
+<details>
+
+<summary>Solution and sample note</summary>
+
+At 500 dollars both evenings fit exactly. The instruction to cover as many evenings as possible settles the initial choice. The stronger Tuesday figures do not justify dropping Thursday under that instruction.
+
+At 350 dollars the combined schedule is out. Both individual schedules still fit. The priority rule selects Tuesday even though Thursday is cheaper.
+
+> During the four ordinary weeks, staff recorded fourteen unsuccessful attempts to obtain a seat across three Tuesdays and none on Thursdays, counting each student at most once per night. With the corrected budget, book Tuesdays for 320 dollars. The board has authorized another trial, and permanent expansion still awaits the cost review.
+
+The lower budget provides no evidence that students need the library less. Conversely, the evidence of Tuesday demand gives the director no authority to exceed the budget.
+
+</details>
+:::
+
+Before leaving the file, look at your first reply. Did you give more attention to whether the room filled or to what the director could authorize? A useful answer needed both. At different points in the investigation, one changed while the other stayed fixed.
+
+## 12.3 Case 2 · The ride home
+
+Sam rides a bicycle to work. A folder of drawings goes in a bag on the rear rack. On a wet day, Sam cares most about keeping the drawings dry during the 40-minute ride home.
+
+Sam sends you a product listing.
+
+> **Ridge bag · 78 dollars.** Kept contents dry in 95% of rain trials. Recommended by three cycling newsletters.
+
+A competing bag, the **Brook**, costs 64 dollars. Both bags fit the rack and hold the folder. Both prices include delivery.
+
+> **Sam.** I can spend up to 80 dollars. If the Ridge gives me a 95% chance of getting home with dry drawings, I'll get it. Would you spend the extra fourteen dollars?
+
+Write your reply before opening a record. Include the first thing you would ask the seller for.
+
+::: practice-box
+### The seller answers
+
+<details>
+
+<summary>Record 1 · The test report</summary>
+
+The manufacturer chose one new Ridge bag and tested it twenty times. For each trial, a technician put a dry paper strip inside, closed the bag and sprayed it for ten minutes. The bag was dried fully between trials. The strip stayed dry in nineteen trials.
+
+All three newsletters quote this report. One editor checked the manufacturer's arithmetic against the original twenty entries. None of the newsletters tested a bag.
+
+</details>
+
+Revise your reply. Sam suggests that four ten-minute trials should be enough to tell us what happens on a 40-minute ride. Decide whether you would accept that substitution.
+
+<details>
+
+<summary>Worked response</summary>
+
+> The 95% describes nineteen dry strips in twenty ten-minute trials of one bag. The three newsletters lead back to that experiment. I would want a comparison of both models over a continuous 40-minute exposure with the folder in place before spending extra on that evidence.
+
+The editor performed a useful check on the count. That check cannot give us experience with a second bag, a different load or a longer trip.
+
+Imagine that water slowly collects along the zipper and begins to enter after fifteen minutes of steady rain. Drying the bag every ten minutes could repeatedly interrupt that process. A bag that performs well in the short trials could perform poorly over a continuous ride. This is a possible explanation of how the tests could differ. We have no evidence yet that this particular zipper behaves that way.
+
+</details>
+:::
+
+### A comparison from the cycling club
+
+A local club sends a report on both models. Before opening it, Sam writes down a rule for choosing.
+
+> I'll use the club's 40-minute test. A bag qualifies if at least 18 of 20 different bags kept the entire folder dry. Among qualifying models within my budget, I'll buy the cheaper one. If neither qualifies, I'll keep looking.
+
+<details>
+
+<summary>Record 2 · Club report</summary>
+
+The club drew twenty different bags of each model at random from a large shipment at the store where Sam will shop. It tested each bag once on the same rack with the same type of folder, using the same continuous 40-minute spray. Staff assigned the testing order by lot. Every selected bag appears in the report.
+
+| Model | Bags tested | Folders completely dry | Folders with a damp corner | Folders wet throughout |
+|:--------------|--------------:|--------------:|--------------:|--------------:|
+| Ridge | 20 | 19 | 1 | 0 |
+| Brook | 20 | 17 | 3 | 0 |
+
+The categories are separate. A damp corner counts as a failure under Sam's rule.
+
+</details>
+
+Write the message you would send Sam now. Include one claim you would be willing to make about the Ridge and one you would decline to make.
+
+<details>
+
+<summary>Compare your recommendation</summary>
+
+> I would buy the Ridge under your rule. Nineteen of the twenty tested Ridge bags kept the entire folder dry for forty minutes. The Brook had seventeen successes and fell one short of your cutoff. I would treat the Ridge result as useful evidence for similar bags under similar conditions. I cannot promise a 95% success rate on your rides.
+
+The two prices matter only after checking eligibility. The cheaper bag does not qualify on this report. The club also answered several questions the manufacturer left open. It tested different bags, used a continuous exposure and examined a loaded folder.
+
+The two reports happen to give the same percentage for Ridge. Pooling them as 38 successes in 40 trials would obscure the differences in duration, outcome and number of bags tested. Sam's rule calls specifically for the club's result.
+
+</details>
+
+::: practice-box
+### A correction before checkout
+
+<details>
+
+<summary>Record 3 · The club's correction</summary>
+
+The club finds that one Brook folder recorded as having a damp corner belonged to a different project. The original photographs and bag numbers establish that the Brook folder for that trial was completely dry. The club corrects that one entry. No other classification changes.
+
+</details>
+
+Sam sends another message.
+
+> So the Brook is better after all?
+
+Reply in no more than three sentences. Then explain privately why a single corrected entry could have such a large effect on your advice.
+
+<details>
+
+<summary>Solution and sample reply</summary>
+
+> I would now buy the Brook for 64 dollars. Its corrected result is 18 of 20, so both models qualify and the Brook saves fourteen dollars. The Ridge still had one more completely dry folder in this test.
+
+The correction moves the Brook across a boundary in Sam's rule. It changes neither the Ridge result nor the price of either model. The observed ranking stays the same while the recommended purchase changes.
+
+If Sam instead wanted the most completely dry folders in the club test among bags within budget, that rule would still select the Ridge. If Sam wanted to know which model would perform better over years of daily use, we would want information about wear, different weather and a wider range of bags. The current test gives us evidence without settling that larger question.
+
+</details>
+:::
+
+### Before you close the message
+
+A friend says, “The extra fourteen dollars is obviously worth paying. Replacing a set of drawings costs more than that.”
+
+What does the friend have a point about? What would you still need to know?
+
+<details>
+
+<summary>One way to respond</summary>
+
+The friend has identified a consequence that Sam might want to consider when choosing a rule. The price of replacing drawings tells us why a wet folder matters. It does not tell us whether paying fourteen dollars more would prevent a loss on Sam's rides.
+
+I would ask whether Sam wants to keep the original rule, how closely the club's test resembles the ride and whether another way of protecting the folder is available. A waterproof inner sleeve might fit the remaining sixteen dollars after buying the Brook. Its effectiveness and price would need checking before recommending that combination.
+
+</details>
+
+## 12.4 Case 3 · The packing line
+
+It is Friday morning. Morgan supervises a workshop that ships sets of parts to customers. Each order has a packing list. An order is incorrect at handoff if the contents of the sealed box differ from the packing list when the packing team hands it to the shipping team. One incorrect box counts as one incorrect order, regardless of how many parts are wrong.
+
+The workshop is considering a new screen that displays a photograph of each part beside its name. The current screen shows only the names. Morgan sends you the following message.
+
+> The crews who tried the photo screen had half as many customer complaints. The supplier says we can cut packing mistakes in half by putting the new screens on both shifts. I have to give purchasing an answer by four. What should I tell them?
+
+Attached is a report from the first month. Crews chose which screen to use. Experienced crews had first choice, and most chose photographs. The shipping office counted orders with at least one packing complaint received within thirty days of delivery. The thirty days have passed for every order.
+
+| Screen                | Orders shipped | Orders with a packing complaint |
+|:----------------------|---------------:|--------------------------------:|
+| Names only            |            800 |                              24 |
+| Names and photographs |            400 |                              12 |
+
+The supplier's brochure, a trade newsletter and a note from the regional sales manager all quote this report.
+
+Write your answer now. Use the words you would actually send to Morgan. Save your draft.
+
+### The rest of the file
+
+Open the records in order. After each one, revise the message before you read further. The worked response comes after the final record.
+
+::: practice-box
+### 10:15 a.m.
+
+<details>
+
+<summary>Open the message from quality control</summary>
+
+We already ran a separate trial on the day shift. On each of ten mornings, a lottery assigned each participating packer to one of the two screens for that morning. Half used each screen. Orders were allocated independently by lot from the same day's work. Each packer handled the same number of orders per morning.
+
+Everyone used the assigned screen. The only planned difference was the photograph. Packers worked separately. An inspector who could not see the screen assignment opened every box at handoff and compared it with the packing list using the same procedure. The inspection team corrected any mistakes before shipment.
+
+| Screen                | Orders examined | Incorrect at handoff |
+|:----------------------|----------------:|---------------------:|
+| Names only            |           1,000 |                   40 |
+| Names and photographs |           1,000 |                   20 |
+
+The photograph group had fewer incorrect orders on nine of the ten mornings. The groups tied on one morning. Treat the difference as clear relative to ordinary variation under the lottery. The night shift did not participate.
+
+</details>
+
+Write your revision before opening the next message.
+:::
+
+::: practice-box
+### 12:20 p.m.
+
+<details>
+
+<summary>Open the instructions from purchasing</summary>
+
+Orders for next month must follow these rules.
+
+1.  A shift qualifies for a paid installation if a randomized trial on that shift, with direct inspection of every order at handoff, shows at least one fewer incorrect order per 100 with photographs.
+2.  A shift without a qualifying result keeps its current screens. It may run a no-charge trial using loan equipment.
+3.  For each qualifying shift, select the paid offer with the smallest maximum total bill for next month, provided that bill cannot exceed 500 dollars. If neither offer qualifies, retain the current screens.
+4.  We will know next month's staffing level on Monday. The supplier needs the order today. Either staffing level remains possible.
+
+The offers cover the same equipment and service. Each amount in the table is the entire charge for one shift for the month, in dollars.
+
+| Offer | Regular staffing | Expanded staffing |
+|:------|-----------------:|------------------:|
+| A     |              280 |               480 |
+| B     |              390 |               390 |
+
+</details>
+
+Write the instruction you would give purchasing as of 12:20.
+:::
+
+::: practice-box
+### 3:35 p.m.
+
+<details>
+
+<summary>Open the correction from quality control</summary>
+
+A check of the original inspection sheets found ten orders in the photograph group that had been entered as correct in the summary even though the inspector marked them incorrect at handoff. Each is a different order. All ten entries have been verified and corrected. The group totals and names-only results remain unchanged.
+
+The earlier statement about nine mornings and a tie came from the uncorrected summary. We do not yet have the corrected daily breakdown or a new assessment of the size of the difference relative to ordinary variation. Purchasing uses the corrected overall counts for the written rule.
+
+</details>
+
+Revise your message.
+:::
+
+::: practice-box
+### 3:50 p.m.
+
+<details>
+
+<summary>Open the final message from the supplier</summary>
+
+Offer A remains available at the quoted charges. Offer B requires a one-time installation charge of 100 dollars per shift in addition to the quoted amount. It is due next month and counts toward the purchasing limit. The earlier quotation omitted this fee. Both corrected offers are binding until 4 p.m.
+
+For 15 dollars, the staffing office can certify next month's staffing level at 4:30 today. The fee is separate and would be charged to the workshop. Orders cannot be changed after four.
+
+</details>
+
+Send your final recommendation to Morgan in four sentences or fewer. Put the action in the first sentence. You have all the records you will receive.
+:::
+
+## 12.5 A review of the packing line
+
+Write your final message before opening any of the responses below. Your wording can differ considerably from mine. Compare the claims you are willing to defend and the instructions each message would give to purchasing.
+
+<details>
+
+<summary>Friday morning · The first report</summary>
+
+A possible first reply is
+
+> I would hold the order for now. Twelve of 400 photo-screen orders and 24 of 800 names-only orders drew complaints. Both rates are three per hundred. I would like to see a direct check of the boxes and learn how the crews were assigned before crediting the screens with a reduction in packing mistakes.
+
+The complaint counts really do differ by half. So do the numbers of shipped orders. The rate comparison removes the apparent advantage in complaints per order.
+
+It would be a mistake to replace the supplier's claim with “The screens make no difference.” A customer might never complain about an error. A complaint could also arise because the wrong part was listed on the order in the first place. The requested outcome is the condition of the box at handoff.
+
+Crew experience could affect both the choice of screen and the chance of packing an order correctly. Even a lower complaint rate would have left that concern open. Three accounts of the same report still give us one comparison.
+
+</details>
+
+<details>
+
+<summary>10:15 a.m. · The separate trial</summary>
+
+> The day-shift trial gives us good evidence that the photographs reduced packing mistakes under the tested conditions. Inspectors found four incorrect orders per hundred with names alone and two with photographs. I would consider the day shift for installation and arrange a separate check on the night shift.
+
+At this stage, the observed reduction is two incorrect orders per hundred, half the original rate. The numerical claim in the supplier's message happens to match this separate comparison for one shift. The reason we can take it more seriously comes from how these new records were produced.
+
+The lottery kept the more experienced packers from simply claiming all the photo screens by choice. The order allocation gave both groups work from the same source. Inspection covered every box before mistakes were corrected. The inspector used the same standard without knowing the assignment.
+
+We were also told how the observed difference compared with ordinary variation. Those details together support a judgment about an average benefit for the day-shift work studied. We have no comparable night-shift trial.
+
+Do not combine the complaint totals with the inspection counts. They describe different orders, outcomes and points in the process. In the trial, the inspectors actually intervened before customers could receive the incorrect boxes.
+
+</details>
+
+<details>
+
+<summary>12:20 p.m. · The original quotations</summary>
+
+The day shift clears the one-per-hundred requirement by a full additional order per hundred. The night shift lacks the required trial. Purchasing has supplied a rule that tells us what to do with that difference.
+
+Offer A costs at most 480 dollars and Offer B costs at most 390. Both meet the limit. As of 12:20, order B for the day shift. Keep the night shift's current screens and consider the available loan equipment.
+
+It is true that A would save 110 dollars under regular staffing. The written rule asks for the smallest maximum bill. No one needs to predict staffing in order to follow it.
+
+</details>
+
+<details>
+
+<summary>3:35 p.m. · The corrected inspections</summary>
+
+The photograph group now has 30 incorrect orders out of 1,000. The comparison is four per hundred against three per hundred. The observed decline is one percentage point, or one quarter of the names-only rate.
+
+Withdraw the claim that photographs cut the observed rate in half. Also withdraw the earlier statement about consistency across mornings until the corrected daily records are available. The original account of how screen assignments were made still stands.
+
+The corrected result gives us some evidence in favor of the photo screens. We can no longer cite the original assessment of the larger difference as if quality control had repeated it for the corrected result. There is insufficient information to say whether the smaller difference still stands out as clearly against ordinary variation.
+
+Purchasing asked for *at least* one fewer incorrect order per hundred on the overall figures. The revised result meets that boundary exactly. The day shift remains eligible, and B is still the selected offer as of 3:35.
+
+</details>
+
+<details>
+
+<summary>3:50 p.m. · Final recommendation</summary>
+
+> Order A for the day shift, keep the current night-shift screens and decline the paid staffing check. The corrected day trial meets the cutoff exactly, with three incorrect orders per hundred using photographs versus four with names alone. A caps the bill at 480 dollars, compared with 490 for B after installation, and the staffing answer comes too late to change the order. I recommend a loan trial before making a claim about the night shift.
+
+Here is the corrected cost comparison.
+
+| Offer | Regular staffing | Expanded staffing | Maximum |
+|:------|-----------------:|------------------:|--------:|
+| A     |              280 |               480 |     480 |
+| B     |              490 |               490 |     490 |
+
+With the fee, A costs less in both states. Even a free answer before four could not give B a price advantage under either staffing level. The report offered at 4:30 has an additional limitation. The order will already be final.
+
+The night shift's lack of a qualifying trial is a reason to keep its current screens under this policy. It is consistent with the possibility that photographs would help just as much there. That is a question the proposed trial could address.
+
+</details>
+
+<details>
+
+<summary>Look back at your edits</summary>
+
+Two messages arrived within fifteen minutes of each other. The first changed the estimated size of the improvement. The second changed the order.
+
+| When | What changed? | What could stay? |
+|:-----------------------|:-----------------------|:-----------------------|
+| 3:35 | The observed reduction fell from two per hundred to one. The claim about nine mornings needs checking. | The day shift still qualifies. At the prices then available, B still wins. |
+| 3:50 | The installation fee changes the cheaper guarantee from B to A. | The inspection results and the day shift's eligibility stay the same. |
+
+If you switched suppliers at 3:35, find the sentence in the correction that you thought changed their prices or the selection rule. If you kept B at 3:50, check whether you added the installation charge to both staffing columns.
+
+</details>
+
+## 12.6 Back to the first email
+
+At the beginning of Module 01, the department chair received this message.
+
+> We should open a second evening section. All 40 seats in the first section filled in three hours.
+
+If you kept your original reply, read it now. If you did not, take a minute to answer the original message before continuing.
+
+Later in that chapter, you learned that eighteen additional students had joined the waiting list. Each was a different student and none held a seat in the evening course. The afternoon section had been canceled the week before.
+
+Here is a new ending to that case.
+
+The department has a room and an instructor for a Tuesday evening section. The chair may open it if at least fifteen additional eligible students confirm in writing that they can attend on Tuesdays. The chair has decided to open every section that meets those conditions.
+
+Of the eighteen students on the waiting list, fourteen have confirmed that they can attend on Tuesdays. Two cannot attend. The other two have yet to answer. All eighteen are eligible. There are no other confirmations.
+
+Write two sentences to the chair. Then open the last message.
+
+<details>
+
+<summary>One more reply</summary>
+
+One of the two students who had not answered writes, “I can attend on Tuesdays. Please offer me a place if the section opens.”
+
+The chair asks, “Can I open it? Can I tell the dean that fifteen students are guaranteed to enroll?”
+
+</details>
+
+Revise your two sentences before opening the comparison.
+
+<details>
+
+<summary>A possible final reply</summary>
+
+> Open the Tuesday section. We have a room, an instructor and fifteen written confirmations of availability, which meets your rule, although actual enrollment is still uncertain.
+
+Before the last reply, only fourteen had confirmed. Even if you expected another reply, you could not count it as received. It would have been reasonable to follow up with the two remaining students and keep the room available. One more confirmation changed the authorization. There was no need to wait for the sixteenth possible confirmation.
+
+The student confirmed availability and asked for a place. Students may change plans before enrollment. We can establish that the condition for opening the section has been met without guaranteeing the final roster.
+
+</details>
+
+The original email gave you a good reason to investigate. By the end, you could tell the chair what to do, explain which observation made the difference and identify a promise the chair should avoid making.
+
+## 12.7 Preparing for the comprehensive final
+
+On the final you will encounter unfamiliar situations. The questions will ask you to select and evaluate conclusions, explanations and actions. The cases will supply the background you need. A question about a workplace or a product can be answered from its records even if you have never worked in that setting or bought that product.
+
+For a first review, close the worked responses and choose one case from this chapter. Write a short recommendation from memory. Reopen the records and mark every sentence in your response that depends on a particular number, source, comparison or rule. See whether you can locate it.
+
+Use the questions below to find places where you need more practice. You do not need to run through the entire list for every problem.
+
+| If you are unsure about… | Ask yourself… | Revisit |
+|:-----------------------|:-----------------------|:-----------------------|
+| The argument | What am I being asked to accept? Which reasons are offered? | 01–02 |
+| What follows | Can I keep every premise true and make the conclusion false? What extra assumption would close the gap? | 03–04 |
+| The evidence | Who observed the event? What exactly was counted, and out of what group? | 05–06 |
+| The reach of a finding | Who had a chance to appear? What determined which condition they received? | 07–08 |
+| A change of mind | Which explanation would make this result surprising? What did a new check actually add? | 09–10 |
+| A recommendation | What is allowed, what are we trying to achieve and what would each option cost in each case? | 11–12 |
+
+Complete the Module 12 practice in Blackboard. There are six cases with four questions each. After your first attempt, choose a case in which you missed a question or hesitated between two answers. Write one change to the record that would make the other answer defensible. Check whether that change would affect any of the other three answers.
+
+### A final check on your judgment
+
+You should be able to do each of the following with a case you have never seen.
+
+- Give a fair account of the argument even when you disagree with the recommendation.
+- State the strongest conclusion the evidence supports, including a positive conclusion when the records settle it.
+- Explain an unresolved question by describing two possibilities that still fit.
+- Choose a check that would help distinguish those possibilities.
+- Apply a stated rule without silently substituting your own preference.
+- Revise a claim or an action and explain why another part of your answer survives.
+
+::: core-box
+**What am I entitled to conclude, and what should I do if I still have to decide?**
+
+Sometimes the most useful sentence in your reply will be “We have insufficient information to answer that question.” Give the reader the next sentence too. Tell them what would settle it, what they can already conclude or what they can responsibly do in the meantime.
+:::
+
+## 12.8 Optional reading · Where to go from here
+
+The reading suggestions in earlier chapters offer several ways to continue. Choose a question you found interesting and take one of your own examples with you. None of these readings is required for the final.
+
+**Why did a count of fourteen leave the number of students uncertain?** Return to the library entrance records. Try constructing one list of names that gives seven different students and another that gives fourteen. Then revisit Richard McElreath's [*Statistical Rethinking*](https://www.routledge.com/statistical-rethinking-a-bayesian-course-with-examples-in-r-and-stan/mcelreath/p/book/9780367139919), Chapter 2, with the question of how different underlying events can produce the same record.
+
+**What could a packing supervisor learn from a different experiment?** Imagine changing the screen for an entire shift at once, or letting packers choose again. Before reading Judea Pearl and Dana Mackenzie's [*The Book of Why*](https://www.hachettebookgroup.com/titles/judea-pearl/the-book-of-why/9780465097616/), write the question you would want each design to answer.
+
+**How should Sam choose a cutoff?** This chapter gave you Sam's rule. In an actual purchase, Sam would have to decide which consequences mattered and how much uncertainty to accept. Try writing down two reasonable objectives that lead to different purchases. The planning exercise in Module 11 alongside Hammond, Keeney and Raiffa's [*Smart Choices*](https://books.google.com/books/about/Smart_Choices.html?id=OlpkCQAAQBAJ) are a place to start.
+
+**What can logic tell us when more than one account survives?** After an introductory probability course, return to E. T. Jaynes's [*Probability Theory: The Logic of Science*](https://assets.cambridge.org/97805215/92710/frontmatter/9780521592710_frontmatter.pdf). Begin with the distinction between deduction and plausible reasoning in §1.1. Keep the chair's two final questions in view. Checking whether fifteen confirmations meet a written rule and judging how many students will actually enroll are different tasks, even when you have exactly the same messages in front of you.

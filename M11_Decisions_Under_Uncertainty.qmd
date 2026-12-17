@@ -1,0 +1,764 @@
+---
+title: "Decisions under uncertainty"
+subtitle: "Module 11 · Reasoning and evidence"
+lang: en
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+---
+
+## 11.1 The room is yours until noon
+
+At 11:40 a.m. the director of the advising office places two messages on your desk.
+
+> **Reservations.** We can move tomorrow's information session to the auditorium for an additional 80 dollars. We need your answer by noon today. If we hear nothing, you keep your original room.
+
+> **Registration.** We will have a guaranteed attendance count for you at 2 p.m. today.
+
+You have been expecting the second message since the end of Module 10. The count will arrive two hours after the office has committed to a room.
+
+The original room seats 60. The auditorium seats 120. There will be at most 100 people, and changing rooms will have no effect on who attends. If more than 60 people come and you keep the original room, the building manager will open a staffed overflow room for a flat charge of 300 dollars. The overflow room can accommodate everyone who needs it. With 60 or fewer, keeping the original room costs nothing extra.
+
+The director asks two questions.
+
+1.  Will more than 60 people come?
+2.  Should we spend the 80 dollars?
+
+Write a reply to each. If you think you need more information, say what you would ask for. Is the same information missing in both cases?
+
+### One more instruction
+
+At 11:43 the director adds a sentence.
+
+> We have several other events to pay for. Of the arrangements available to us, choose the one with the smallest possible ceiling on our additional costs. We need to know how much money to set aside today.
+
+Read your two replies again. Which one can you now finish?
+
+If you keep the original room, you might spend nothing. To be sure you can cover the bill, however, you have to set aside 300 dollars. If you move, setting aside 80 dollars covers either attendance level.
+
+You can now give the director a definite recommendation.
+
+> I do not know whether more than 60 people will attend. Move to the auditorium. That limits the additional bill to 80 dollars. Keeping the original room would require us to reserve 300 dollars to cover a possible overflow charge.
+
+The director gave us no new evidence about attendance. She told us how to compare the alternatives.
+
+::: core-box
+**When can we choose an action while a factual question remains open?**
+
+Write down what you know about the situation and what you are trying to achieve. A decision can be justified when the available choices, their consequences and a stated rule give you enough to compare them.
+:::
+
+By the end of this chapter, you should be able to
+
+- separate claims about the world from objectives, preferences and constraints,
+- compare what different actions would produce under the same circumstances,
+- recognize when an option does at least as well as another in every case under consideration,
+- apply a rule that minimizes the largest possible cost and recognize a tie,
+- judge whether an additional check could change a choice in time to matter, and
+- defend a recommendation without claiming to know which outcome will occur.
+
+All cases are fictional. Treat the costs and rules supplied in each problem as exact. Dollar figures describe additional costs unless stated otherwise. Complete your own comparison before opening the next record or solution.
+
+## 11.2 What is missing from the recommendation?
+
+A campus organization is ordering shirts. One printer charges 180 dollars and will deliver on Friday. A second charges 220 dollars and will deliver on Wednesday. Both have guaranteed the dates. The shirts are identical.
+
+A member says, “We should take the Friday delivery. It saves forty dollars.”
+
+Which part of that statement can you check by subtraction? Which part would make you ask when the organization needs the shirts?
+
+### Facts, objectives and constraints
+
+A **factual claim** describes something that can be true or false. The claim that Friday delivery costs forty dollars less follows from the two quotations. The claim that the shirts will arrive in time depends on the date they are needed.
+
+An **objective** describes what we are trying to achieve. The organization might want to keep expenses down, have shirts ready for a photograph or give members time to exchange sizes.
+
+A **constraint** limits what we are allowed or able to choose. If a grant allows at most 200 dollars for shirts and no other funds are available, the Wednesday order is out of reach even if everyone likes it better.
+
+A **preference** tells us how someone ranks alternatives or consequences. The members might prefer Wednesday delivery if the prices were equal. That leaves open whether they would pay forty dollars for it.
+
+These distinctions help identify where a disagreement lies. Two members can agree completely about the prices and delivery dates while disagreeing about the importance of the photograph.
+
+### Worked example · Three instructions
+
+Keep both quotations fixed. Assume each instruction below comes from a different organization.
+
+| Instruction | What follows? |
+|:-----------------------------------|:-----------------------------------|
+| The shirts must arrive by Thursday. Spend as little as possible while meeting that deadline. | Choose Wednesday. Friday misses the deadline. |
+| The shirts must arrive by Saturday. Spend as little as possible while meeting that deadline. | Choose Friday. Both qualify, and Friday costs less. |
+| The shirts must arrive by Thursday. We can spend at most 200 dollars. | Neither quotation meets both requirements. |
+
+In the third case, picking Wednesday would quietly discard the spending limit. Picking Friday would quietly discard the deadline. A useful reply would be “Neither quotation meets both requirements. I will ask whether a smaller order can arrive by Thursday within the budget.”
+
+This is a different use of an idea from Module 04. Before accepting a choice between two proposals, check whether the problem actually requires choosing one of them.
+
+::: note-box
+A statement about a preference can itself be a factual claim. “The director told us to limit the largest possible bill” can be checked against her message. Whether that is a good objective for the office is a separate question.
+:::
+
+::: practice-box
+### Practice 1 · A shorter walk
+
+A club can reserve a free meeting room twelve minutes from the residence hall or pay 30 dollars for an equally suitable room two minutes away. Both rooms are available at the requested time. The chair says, “The closer room saves ten minutes each way, so we should pay for it.”
+
+What does the evidence establish? Give a further instruction that would justify paying and another that would justify using the free room. Keep the facts about the rooms unchanged.
+
+<details>
+
+<summary>Hint</summary>
+
+One instruction could set a maximum walking time. Another could set a spending priority once a room is within an acceptable distance.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The difference in walking time is ten minutes each way. The statement leaves out how the club values that saving relative to 30 dollars.
+
+“Choose the least expensive room within a five-minute walk” selects the closer room. “Choose the least expensive room within a fifteen-minute walk” selects the free room. Both recommendations can use exactly the same measurements.
+
+</details>
+:::
+
+::: practice-box
+### Practice 2 · An attractive quotation
+
+A department needs 40 identical kits delivered by August 20. It can spend at most 500 dollars including shipping. A supplier offers 40 kits for 480 dollars plus 35 dollars shipping, arriving August 18. Another offers the same quantity for 490 dollars delivered August 22.
+
+A colleague recommends the second supplier because its total is lower. Evaluate the calculation and the recommendation separately.
+
+<details>
+
+<summary>Hint</summary>
+
+Write down a total and a delivery date for each supplier. Check both requirements before ranking the prices.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The first total is 515 dollars. The second is 490 dollars, so the comparison of totals is correct. The first offer exceeds the limit by 15 dollars. The second arrives two days late. Neither is acceptable under the stated requirements.
+
+A useful next question is whether the second supplier can deliver by August 20 for at most ten dollars more. We have no assurance yet that it can.
+
+</details>
+:::
+
+## 11.3 Putting the consequences side by side
+
+Return to the advising office. You can choose which room to reserve. You cannot choose how many people arrive. When the director asks for a recommendation, it helps to keep these two roles separate.
+
+An **action** is a choice available to the decision maker. A **state** describes a possible situation relevant to the choice. A **consequence** is what results from taking a particular action in a particular state.
+
+We could make a column for every possible attendance count from zero to 100. Look at the charges. Would anything in our cost calculation change if we knew that attendance would be 42 instead of 43? What about 60 instead of 61?
+
+For this question, two columns capture all the differences in the bill.
+
+| Action before noon     | 60 or fewer attend | 61 to 100 attend |
+|:-----------------------|-------------------:|-----------------:|
+| Keep the original room |          0 dollars |      300 dollars |
+| Move to the auditorium |         80 dollars |       80 dollars |
+
+This is a **consequence table**. One way to check it is to read each cell as a complete sentence. “If we move and 72 people come, the additional cost is 80 dollars.” The overflow charge applies only if we stay in the original room.
+
+### Read down a column
+
+Suppose a reliable count tells you that 55 will attend. Read down the first column. Keeping the room saves 80 dollars.
+
+Now suppose the count is 75. Read down the second column. Moving saves 220 dollars.
+
+You have learned something useful even though you still lack the count. You know precisely where your recommendation would change if you were choosing the less expensive room with attendance known.
+
+### Read across a row
+
+Read across the first row. What bills could result if you stay? Read across the second row. What bills could result if you move?
+
+Reading across a row helps you evaluate a commitment you must make before learning which column applies. The director's instruction about setting money aside asks you to do just that.
+
+### Compare like with like
+
+A student argues, “Staying costs nothing and moving costs eighty dollars. Why would anyone pay to move?” Another replies, “Staying costs three hundred dollars. Why would anyone stay?”
+
+Both students can point to a correct entry in the table. Each has silently selected a different attendance level. Ask them to finish the sentence “If attendance is \_\_\_\_\_\_, then \_\_\_\_\_\_ costs less.”
+
+::: core-box
+Compare actions in the same column before comparing their possible outcomes across columns. If the best action changes from column to column, keep track of the fact that would tell you which column applies.
+:::
+
+### Which differences belong in the table?
+
+Suppose the director adds that the office wants every attendee in the same room. Our table records costs alone. If everyone must be together, the overflow arrangement fails that requirement at high attendance even if another department pays the entire overflow charge.
+
+If the director simply prefers one room, ask how that preference should affect the comparison. Would the director spend 80 dollars to guarantee everyone sits together? Would she spend 800? We cannot recover those answers from the attendance list.
+
+::: practice-box
+### Practice 3 · The borrowed van
+
+A team can borrow a van for a trip. It has enough seats for eight passengers. If nine or ten passengers travel, the team must also hire a car for 90 dollars. Alternatively, the team can reserve a larger van now for 55 dollars, regardless of attendance. Either way, the team pays the same 20-dollar parking charge for the trip, even if it brings two vehicles.
+
+Between six and ten passengers will travel. The hired car can carry both additional passengers. Build a table of total costs, including parking. At what passenger count does the cheaper choice change? Would omitting parking from both rows change that choice?
+
+<details>
+
+<summary>Hint</summary>
+
+Start with exactly eight passengers. Add one passenger. Check which charge changes and which applies to everyone.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+| Arrangement | 6 to 8 passengers | 9 or 10 passengers |
+|:---|---:|---:|
+| Borrow the van and hire a car if needed | 20 dollars | 110 dollars |
+| Reserve the larger van | 75 dollars | 75 dollars |
+
+The cheaper arrangement changes at nine. Removing the same 20 dollars from every cell preserves the ordering in each column. Keep parking in the totals if the question is how much money the team needs.
+
+</details>
+:::
+
+::: practice-box
+### Practice 4 · One column too few
+
+A print shop charges 25 dollars for orders of up to 50 posters, 40 dollars for 51 through 100 and 75 dollars for 101 through 150. A campus printer charges a flat 50 dollars for any order of up to 150. At least one poster will be ordered.
+
+An organizer proposes two columns, “50 or fewer” and “more than 50.” The final order cannot exceed 150. What information would those columns hide? Build a table that answers both which printer costs less and how much each would charge.
+
+<details>
+
+<summary>Hint</summary>
+
+Try an order of 80 posters and an order of 120. Where would each go in the proposed table?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+| Printer        |    1 to 50 |  51 to 100 | 101 to 150 |
+|:---------------|-----------:|-----------:|-----------:|
+| Print shop     | 25 dollars | 40 dollars | 75 dollars |
+| Campus printer | 50 dollars | 50 dollars | 50 dollars |
+
+The proposed second column combines an order of 80, for which the shop costs less, with an order of 120, for which the campus printer costs less. If you needed only the name of the cheaper printer, you could combine the first two columns of the corrected table. That would lose the exact shop price.
+
+</details>
+:::
+
+## 11.4 When the uncertainty makes no difference
+
+A student organization needs a sound system for an outdoor event. If it rains, the event moves indoors. Three companies offer suitable systems. The equipment, support and cancellation terms are equivalent. Each quote includes every charge that applies in the indicated setting. The organization wants to pay as little as possible.
+
+| Company |    Outdoors |     Indoors |
+|:--------|------------:|------------:|
+| Pine    |  90 dollars | 120 dollars |
+| Lake    | 110 dollars | 150 dollars |
+| Ridge   | 100 dollars | 120 dollars |
+
+Suppose you could get a perfect weather forecast. Is there any result that would make Lake the least expensive choice? Is there any result that would make Ridge cheaper than Pine?
+
+### Dominance
+
+Pine costs twenty dollars less than Lake outdoors and thirty dollars less indoors. We can set Lake aside without learning anything about the weather.
+
+Pine and Ridge require a little more care. Pine costs ten dollars less outdoors and exactly the same indoors. If the event moves inside, Ridge ties for the lowest price. Still, choosing Pine now can never cost more than Ridge and could save ten dollars.
+
+We will say one action **dominates** another for the stated objective if it does at least as well in every state under consideration and strictly better in at least one. When one action does strictly better in every state, we will call that **strict dominance**.
+
+Under this convention Pine dominates Ridge and strictly dominates Lake. If two quotes are identical in every column, neither dominates the other. There is no strict advantage anywhere.
+
+### What did the forecast contribute?
+
+The forecast could help the organization decide how much money to bring, whether to arrange a tent for the registration table or where to direct guests. It cannot give a price advantage to a competitor over Pine under the original quotes.
+
+Now change Ridge's indoor price to 85 dollars. If the event is outside, Pine still wins. Indoors, Ridge now wins. A new price has made the forecast relevant to the supplier choice without improving the forecast itself.
+
+::: note-box
+Check what you held equal. If Ridge includes a technician and Pine requires a volunteer to run the equipment, price alone may leave out something the organization values. The original conclusion rested on equivalent service and an objective stated in dollars.
+:::
+
+::: practice-box
+### Practice 5 · A delivery contract
+
+Three services offer the same delivery guarantee. The charge depends on the final weight of a shipment.
+
+| Service |      Light |     Medium |      Heavy |
+|:--------|-----------:|-----------:|-----------:|
+| A       | 12 dollars | 20 dollars | 34 dollars |
+| B       | 14 dollars | 22 dollars | 36 dollars |
+| C       | 16 dollars | 20 dollars | 29 dollars |
+
+Which option can you remove on cost grounds before learning the weight? Does that settle which service to choose? What if you later learn that the shipment cannot be heavy?
+
+<details>
+
+<summary>Hint</summary>
+
+Compare A with B one column at a time. Then do the same for A and C. Cross out the heavy column for the last question.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+A strictly dominates B. It costs two dollars less at every weight. A wins over C for light shipments, they tie for medium shipments and C wins for heavy shipments. Removing B leaves a real choice.
+
+If heavy shipments are ruled out, A dominates C. A is cheaper for light shipments and ties for medium. You can choose A without asking which of those two weights applies.
+
+</details>
+:::
+
+::: practice-box
+### Practice 6 · A tie in every column
+
+A club compares two caterers. Both charge 180 dollars for a small group and 260 for a large group. The club's only stated objective is to minimize the bill. A member argues that the first caterer dominates the second because it never costs more.
+
+What is missing from the argument? Would a guaranteed count of diners give either caterer a price advantage?
+
+<details>
+
+<summary>Solution</summary>
+
+The first caterer never costs more, but it also never costs less. Our definition requires an advantage in at least one state. Neither dominates. A count settles the size of the bill while leaving the two prices equal.
+
+The club could use a further preference, such as menu variety, to resolve the tie. We would need information about that preference and the menus before using it.
+
+</details>
+:::
+
+## 11.5 Choosing before you know
+
+The original room costs less at low attendance. The auditorium costs less at high attendance. Neither dominates. If we must commit today, we need a way to compare a possible bill of zero or 300 dollars with a fixed bill of 80 dollars.
+
+The director has supplied a **decision rule**, an instruction for selecting among the available actions using their consequences. Her rule is to choose the action with the smallest maximum cost. We will call this the **worst-case cost rule**. You may also encounter the name *minimax cost*.
+
+### Worked example · What must we reserve?
+
+Take one action at a time. Find its largest cost over the states still possible. Once you have an upper bound for each action, choose the smallest of those bounds.
+
+| Action | 60 or fewer | 61 to 100 | Largest cost |
+|:-------|------------:|----------:|-------------:|
+| Stay   |           0 |       300 |          300 |
+| Move   |          80 |        80 |           80 |
+
+All entries are in dollars. To check your work, imagine setting aside the amount in the final column. Could any attendance level in the table leave you short? Could you set aside any less for that action and still guarantee enough?
+
+With the original room, setting aside 299 dollars would leave you a dollar short if 61 people came. With the auditorium, 80 covers every case. The director can release 220 dollars of the money she would otherwise need to hold in reserve.
+
+That last figure deserves care. **Reducing the required reserve by 220 dollars does not guarantee an actual saving of 220 dollars.** If 45 attend, moving will have cost 80 dollars more than staying would have cost.
+
+### What did we assume about attendance?
+
+Nothing in the calculation requires high attendance to be likely. It needs high attendance to remain possible under the conditions the director told us to consider.
+
+Suppose someone shows you that only one of the previous twenty sessions exceeded 60. That would be useful evidence for a forecast if those sessions were comparable. It would leave the largest possible bill unchanged under the director's instruction, provided more than 60 can still come.
+
+Now suppose the event is restricted to a verified list of 58 eligible people. Nobody else can attend. We can remove the high-attendance column. The largest remaining cost of staying is zero. The recommendation changes even though we still lack an exact count.
+
+The difference between “unlikely” and “ruled out” matters a great deal for this rule.
+
+### Do two columns mean equal chances?
+
+A staff member suggests averaging the two entries for staying and comparing the resulting 150 dollars with 80. Here that happens to select the same room. But the headings of our table give us no reason to treat the two attendance ranges as equally likely.
+
+Try splitting the low column into 1 to 30 and 31 to 60, with a separate column for zero. The original room now has three zero entries and one entry of 300. Averaging the four entries gives 75 dollars. We have changed the apparent winner merely by adding column boundaries. No new attendance evidence arrived.
+
+The worst-case rule gives the same answer before and after that change. Its purpose is to limit the largest bill. Other objectives can call for other rules. We will use the rule specified in each case.
+
+::: practice-box
+### Practice 7 · The festival booth
+
+A society must choose one booth before learning whether a festival will run for one day or two. The charges below are totals in dollars, including setup.
+
+| Booth     | One day | Two days |
+|:----------|--------:|---------:|
+| Courtyard |      30 |      160 |
+| Arcade    |      90 |      100 |
+| Hall      |     110 |      110 |
+
+The treasurer wants the smallest guaranteed upper bound on the bill. Which booth should you choose? Which booth can be removed by dominance? If the festival runs for one day, what would it have cost to use the cheapest booth for that day count?
+
+<details>
+
+<summary>Hint</summary>
+
+The first question compares the largest entry in each row. The last question uses just one column.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The largest bills are 160 for the courtyard, 100 for the arcade and 110 for the hall. Choose the arcade. It strictly dominates the hall because it costs less for either duration.
+
+If the festival runs for one day, the courtyard would have cost only 30 dollars. The arcade costs 90 in that state. Knowing the outcome later can identify a cheaper choice for that outcome without showing an error in the earlier application of the rule.
+
+</details>
+:::
+
+::: practice-box
+### Practice 8 · What if the rule ties?
+
+A printing service offers two plans. Under a short run, Plan A costs 25 dollars and Plan B costs 55. Under a medium run, A costs 70 and B costs 45. Under a long run, either costs 90. All three lengths are possible.
+
+Apply the smallest-maximum-cost rule. A supervisor recommends Plan A because it has the lowest single price in the table. Does that follow from the rule? What changes if a signed order rules out the long run?
+
+<details>
+
+<summary>Hint</summary>
+
+Look for the largest bill each plan can produce. If they tie, check whether one plan is at least as good in every column.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Both plans have a maximum of 90. A costs less on short runs and B costs less on medium runs. Neither dominates. The stated rule admits both. Preferring the lowest single price introduces another criterion.
+
+Without the long run, the largest remaining bill for A is 70 and for B it is 55. Choose B under the stated rule. We still do not know whether the run will be short or medium.
+
+</details>
+:::
+
+::: practice-box
+### Practice 9 · An unexpectedly inexpensive day
+
+A field trip organizer must choose between paying 40 dollars in advance for equipment delivery and paying on arrival. Payment on arrival will be 10 dollars if a student can transport the equipment and 100 dollars otherwise. The organizer follows a written rule to minimize the highest possible delivery cost and pays 40.
+
+The next morning a student offers to transport the equipment. A parent says, “We could have saved 30 dollars. That proves the organizer made the wrong choice.”
+
+Evaluate the two sentences separately. What additional fact about the time of the original decision would make you reconsider the organizer's application of the rule?
+
+<details>
+
+<summary>Solution</summary>
+
+With student transport, payment on arrival would have been 10 dollars. The 30-dollar difference is correct.
+
+If both possibilities were open when payment was due, the maximum bills were 40 and 100. The organizer applied the rule correctly. A later offer tells us which outcome occurred.
+
+If the organizer already had a binding guarantee of student transport before committing, the 100-dollar case should have been removed. Then payment on arrival would have guaranteed the lower cost. The timing and reliability of the guarantee matter.
+
+</details>
+:::
+
+## 11.6 Would you pay to find out?
+
+It is 11:48 a.m. The office has yet to submit the room reservation. The registration service offers a new arrangement. For ten dollars, payable regardless of the answer, it can provide the guaranteed count at 11:55. The director can submit a room choice immediately afterward. Both rooms will remain available until noon at the original prices.
+
+The assistant says, “We should buy the count. Once we know attendance, we can always pick the cheaper room.”
+
+The director replies, “That sounds right. Can I set aside less than eighty dollars if I do that?”
+
+Write your own answer to the director. Remember to include the fee even if the count tells you to keep the free room.
+
+### Compare complete plans
+
+The assistant's proposal contains an initial choice and a later choice. We pay for the count now. If attendance is low, we stay. If it is high, we move. Put the entire plan in a single row so that you can compare it with the alternatives available now.
+
+| Plan                              | 60 or fewer | 61 to 100 | Largest cost |
+|:----------------------------------|------------:|----------:|-------------:|
+| Stay without checking             |           0 |       300 |          300 |
+| Move without checking             |          80 |        80 |           80 |
+| Pay 10, then use the cheaper room |          10 |        90 |           90 |
+
+All entries are in dollars. At low attendance the assistant's plan costs ten dollars, which saves seventy relative to moving immediately. At high attendance it costs ninety, which is ten more than moving immediately.
+
+The assistant is correct that the office can select the cheaper room once the count arrives. But even the cheaper room costs eighty when attendance is high. The additional fee raises the largest possible bill to ninety. Under the director's rule, move now without purchasing the count.
+
+### What if the count is free?
+
+Change only the price of the early count.
+
+| Plan | 60 or fewer | 61 to 100 | Largest cost |
+|:---|---:|---:|---:|
+| Move without checking | 80 | 80 | 80 |
+| Check for free, then use the cheaper room | 0 | 80 | 80 |
+
+The two maxima tie. The free check saves eighty in the low state and costs nothing extra in the high state. With both rooms still available and no other cost of waiting, the free plan dominates moving immediately.
+
+If asked which plans achieve the smallest maximum bill, name both. If asked which one also offers a saving without making any outcome worse, choose the free check. It is worth knowing precisely what each comparison establishes.
+
+### What if the count comes at 2 p.m.?
+
+Return to the original offer. The count is free and accurate. The booking becomes final at noon. By 2 p.m. there is no option to change rooms.
+
+A plan that says “stay if low, move if high” needs the result before noon. Putting that plan in the table with a 2 p.m. delivery time would include an option the director cannot carry out.
+
+The same count could be useful for a catering order due at three. When evaluating a check, name the decision it is meant to inform.
+
+### How precise does the answer have to be?
+
+A staff member offers to find out whether attendance exceeds 60, without telling us the exact figure. If this answer is guaranteed and timely, what have we lost for the room decision?
+
+The office would take the same action for 61 as for 100, and the same action for 18 as for 60. The simpler report provides every distinction the room decision needs. Catering might require a more precise count.
+
+::: reference-box
+**Before paying for information**
+
+1.  What can I do now, and what would I choose under the stated rule?
+2.  What results can the check deliver? Which possibilities would remain after each result?
+3.  Would I choose differently after different results?
+4.  Will those options still be available when the result arrives?
+5.  What does the complete plan cost in each state, including the check itself?
+6.  Under the same rule, how does that plan compare with the best one available without checking?
+
+If a check can be wrong, include what happens when it is wrong. The room example used a guaranteed count.
+:::
+
+::: practice-box
+### Practice 10 · A forecast that can earn its fee
+
+A photographer needs one background for a single shoot. A blue background works in Studio B and a green background works in Studio G. The studio assignment is uncertain. Renting either background costs 35 dollars. If the photographer brings the wrong one, an emergency exchange adds 100 dollars. Renting both in advance costs 60 dollars total and avoids the exchange.
+
+The scheduler can guarantee the studio assignment before the rental deadline for a separate fee of 10 dollars. The photographer wants the smallest maximum cost.
+
+Which plan should the photographer choose without the early report? With the report available, is it worth buying? Why does the same ten-dollar fee produce a different recommendation here than at the advising office?
+
+<details>
+
+<summary>Hint</summary>
+
+In the high-attendance case, even the cheaper room cost 80 dollars. In either studio, how much would the photographer pay for the right background if the assignment were known?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+| Plan                                        | Studio B | Studio G | Largest cost |
+|:--------------------------------------------|---------:|---------:|-------------:|
+| Rent blue                                   |       35 |      135 |          135 |
+| Rent green                                  |      135 |       35 |          135 |
+| Rent both                                   |       60 |       60 |           60 |
+| Pay for the report, then rent the right one |       45 |       45 |           45 |
+
+Without the report, renting both gives the smallest maximum cost of 60 dollars. Buying the report and renting the correct background costs 45 in either studio. The report improves the guarantee by 15 dollars.
+
+In each studio there is a 35-dollar choice if we know the assignment. The report lets us make that choice in both states. At the advising office there was no way to get below eighty dollars when attendance was high, even with perfect information.
+
+</details>
+
+<details>
+
+<summary>Change one fact</summary>
+
+Suppose the photographer must pay the fee in advance and the guaranteed assignment arrives five minutes after the rental order becomes final. No other arrangements can be changed using the report. What changes?
+
+</details>
+
+<details>
+
+<summary>Revised answer</summary>
+
+The photographer cannot condition the rental on the assignment. The best maximum cost without the report is still 60. Paying for a late answer and renting both would cost 70. Decline the late report for this decision.
+
+</details>
+:::
+
+## 11.7 Integrated practice
+
+For each case, write a short recommendation before opening the next record. Keep two headings on your page, “What I can establish” and “What I recommend.” When you revise, identify which heading needs a change.
+
+::: practice-box
+### Practice 11 · The equipment desk
+
+A department must book equipment for an afternoon class. Either 20 or 30 students will need a kit. Each student must have one kit for the entire class. A supplier guarantees that it can deliver any extra kits needed before class begins, even on short notice.
+
+The coordinator has three offers. Prices include delivery.
+
+- Reserve 20 kits for 100 dollars. If 30 students need kits, the extra ten cost another 90 dollars altogether.
+- Reserve 30 kits for 150 dollars.
+- Reserve 20 kits for 110 dollars. If 30 students need kits, the extra ten cost another 100 dollars altogether.
+
+The department wants the smallest maximum bill. Identify any offer you can remove before applying that rule. Write your initial recommendation and state whether you know how many students will need kits.
+
+<details>
+
+<summary>Record 1 · A message from the instructor</summary>
+
+“Only twenty students have replied to my email so far. All twenty need kits. The other ten have until tomorrow to reply. The equipment reservation is due today.”
+
+</details>
+
+Does the message change your recommendation? What conclusion would require knowing the answers of the other ten?
+
+<details>
+
+<summary>Record 2 · An offer from the registrar</summary>
+
+The registrar can check the final enrollment status of the ten remaining students before the deadline. All enrolled students need kits and nobody else can attend. The check will settle whether the class needs 20 or 30 kits. It costs 12 dollars in addition to the chosen rental. All original offers remain available until after the check.
+
+</details>
+
+Should the department buy the check under its rule? A colleague says the check will pay for itself because it sometimes avoids a 50-dollar expense. Evaluate that argument.
+
+<details>
+
+<summary>Solution and sample recommendation</summary>
+
+| Plan                                   | 20 students | 30 students | Largest bill |
+|:---------------------------------------|------------:|------------:|-------------:|
+| First offer                            |         100 |         190 |          190 |
+| Second offer                           |         150 |         150 |          150 |
+| Third offer                            |         110 |         210 |          210 |
+| Pay 12, then choose the cheaper rental |         112 |         162 |          162 |
+
+The first offer strictly dominates the third. Before the additional records, the second offer has the smallest maximum bill. We cannot establish the final number of students.
+
+The replies verify a need for at least twenty kits. We still need to know whether the other ten will attend to conclude that twenty are enough. Both starting possibilities remain open.
+
+The colleague correctly identifies a 50-dollar difference in rental charges when only twenty kits are needed. After the fee the saving is 38 dollars. When thirty are needed, the cheaper rental already costs 150, and the fee brings the total to 162.
+
+“I recommend reserving thirty kits for 150 dollars and declining the paid check. We have twenty confirmed requests and could need thirty. The reservation covers either class size and keeps the maximum bill twelve dollars below the plan that includes the check.”
+
+</details>
+:::
+
+::: practice-box
+### Practice 12 · The last five minutes
+
+It is 11:55 a.m. The advising director still has the original choices. Staying costs nothing extra for 60 or fewer attendees and 300 dollars for more than 60. Moving costs 80 dollars either way. The maximum possible attendance is 100. The director wants the smallest maximum additional bill. She has declined the paid count.
+
+A student assistant sends the director a screen capture showing 54 names and writes, “We fit. I recommend staying.”
+
+Before reading the next message, write down what you need to know about the list.
+
+<details>
+
+<summary>Record 1 · Where the names came from</summary>
+
+The list contains every person who accepted an invitation through the campus app. Those 54 people are certain to attend. People invited by email can also attend. The app list omits anyone who accepted only by email. Nobody has yet counted that group.
+
+</details>
+
+Write the director's reply. Include the smallest number of additional attendees that would make the original room too small.
+
+<details>
+
+<summary>Record 2 · A free estimate</summary>
+
+An assistant offers a free prediction of low or high attendance before noon. On past occasions it was usually right. The assistant confirms that a low prediction is still possible when more than 60 will attend, and a high prediction is possible when 60 or fewer will attend.
+
+The assistant proposes staying after a low prediction and moving after a high prediction.
+
+</details>
+
+What is the largest bill under that plan? Is the office required to follow the prediction just because it is free? What distinction from Module 09 matters here?
+
+<details>
+
+<summary>Record 3 · The final message</summary>
+
+At 11:58 the registrar confirms that only six people outside the app list are eligible to attend. No other participants or guests are allowed. The six may attend or stay home. The director has time to submit either booking.
+
+</details>
+
+Write a final two-sentence recommendation. Identify the fact that changed the choice and the question that remains unanswered.
+
+<details>
+
+<summary>Solution and sample response</summary>
+
+We first need to know whom the list covers and whether it gives a lower bound, an upper bound or an exact count. The app list establishes at least 54 attendees. Seven additional people would bring the total to 61. Without a limit on additional attendance, both cost columns remain possible. Move under the original rule.
+
+A forecast gives evidence about attendance. To evaluate the proposed plan we also need to consider what happens when it is wrong.
+
+| Actual attendance | Low prediction, stay | High prediction, move |
+|:------------------|---------------------:|----------------------:|
+| 60 or fewer       |                    0 |                    80 |
+| More than 60      |                  300 |                    80 |
+
+If the assistant predicts low and attendance is high, the bill is 300 dollars. The maximum for that plan is therefore 300. The director can hear the forecast and still move regardless of it, limiting the bill to 80. A signal may be useful for estimating what will happen while leaving an expensive possibility open.
+
+After the registrar's message, even if all six eligible people come, the total is 60. The high-attendance state is ruled out. A suitable reply is
+
+> Keep the original room at no additional cost. The 54 confirmed attendees and at most six others will fit, although we still do not know the exact attendance.
+
+A count at 2 p.m. may still help with refreshments. For the room choice, we have learned enough.
+
+</details>
+:::
+
+## 11.8 Summary and mastery checklist
+
+At 11:43 the office could justify moving without knowing attendance. At 11:58 it could justify staying without knowing attendance. The spending rule stayed the same. The registrar established an upper bound that changed which costs were possible.
+
+Try the following tasks without opening a solution.
+
+- Separate what someone expects to happen from what they want to achieve.
+- Identify a constraint that could eliminate an otherwise attractive option.
+- Build a consequence table with enough columns to preserve the differences that matter.
+- Identify dominance and explain the role of a strict advantage in at least one column.
+- Apply the smallest-maximum-cost rule and recognize when it leaves a tie.
+- Explain why the cheapest choice in hindsight may differ from a justified choice at the deadline.
+- Compare acting now with checking first. Include the fee, the time of the answer and any mistakes the check could make.
+- Write a recommendation that leaves an unresolved factual question explicit.
+
+**Before Blackboard practice**, a library director asks you to review a proposal. The library stayed open late on six pilot evenings. Every available seat was occupied on all six evenings at the scheduled count. A student group recommends extending the hours permanently.
+
+The library has a written rule. Four full pilot evenings authorize a four-week extension. Permanent expansion requires a separate cost review. That review has yet to take place.
+
+What action is authorized? What would you want to know before predicting whether the extra hours would be heavily used throughout the year?
+
+<details>
+
+<summary>Check your answer</summary>
+
+The six full evenings meet the rule for a four-week extension. The separate review required for permanent expansion is still missing. Authorization gives the director permission to extend the pilot. It does not say that the director must do so.
+
+Ask when the pilot occurred, how often staff counted and whether ordinary weeks would have similar demand. A full room at a scheduled count establishes use at that time. It cannot by itself tell us how many additional students wanted a seat.
+
+</details>
+
+Complete the Module 11 practice in Blackboard. For one item you found difficult, write the rule that controlled the choice and the particular cost, deadline or constraint that mattered. If you could not choose, identify the missing instruction or the tie.
+
+In Module 12 you will return to the library proposal. New records will arrive while you are considering it. Keep your factual conclusion and recommendation separate so that you can revise either one without having to start over.
+
+## 11.9 Optional reading · From evidence to action
+
+::: reference-box
+**For future study.** The required chapter ends with the mastery checklist and Blackboard practice. The books below are optional. The examination uses the decision rules developed in this chapter.
+:::
+
+### Start with the decision you are actually facing
+
+**John S. Hammond, Ralph L. Keeney and Howard Raiffa.** [*Smart Choices: A Practical Guide to Making Better Decisions*](https://books.google.com/books/about/Smart_Choices.html?id=OlpkCQAAQBAJ). Harvard Business Review Press, 2015.
+
+This is a good starting point if you want to work on a decision of your own. As you read about objectives and alternatives, revisit the director's original choice between staying and moving. What other arrangements could the office investigate if it had a week to plan?
+
+Try proposing an additional session, a different starting time or a way to reserve the auditorium temporarily. For each proposal, name a fact you would need before treating it as an available option. An idea worth investigating can be a poor addition to a list of things you have five minutes to do.
+
+### Compare rules for choosing
+
+**Martin Peterson.** [*An Introduction to Decision Theory*](https://www.cambridge.org/highereducation/books/an-introduction-to-decision-theory/93E043CC210347D7F3FE39665FD26C9F). Second edition, Cambridge University Press, 2017.
+
+Look for the discussion of decisions under ignorance. In the room problem, we could describe the consequences of each choice without assigning chances to attendance levels. Ask why a director responsible for covering every bill might adopt the rule we used.
+
+Now imagine someone responsible for hundreds of similar events with a single shared budget. That person might care more about spending over the full year than about the largest bill for one session. What records about earlier events would become worth collecting? What would make those events comparable?
+
+### Return to probability and the consequences of error
+
+**E. T. Jaynes.** [*Probability Theory: The Logic of Science*](https://assets.cambridge.org/97805215/92710/frontmatter/9780521592710_frontmatter.pdf). Edited by G. Larry Bretthorst, Cambridge University Press, 2003. The link opens the publisher's front matter and contents.
+
+For a later reading after formal probability, look at §§13.10–13.11. Bring back the scanner from Module 09. In one batch, nine defective parts and 99 acceptable parts were flagged.
+
+Two factories can agree about every entry in that table and disagree about what to do with flagged parts. In one factory, inspecting a part takes a few seconds. In another, a complete inspection destroys the part. What consequences would you need to compare before recommending the same policy to both?
+
+That question connects the last three chapters. The scanner gives us evidence. A further check might change our judgment. Whether we should perform the check also depends on what it costs and what we could do differently afterward.

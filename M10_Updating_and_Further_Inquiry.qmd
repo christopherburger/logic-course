@@ -1,0 +1,782 @@
+---
+title: "Updating and further inquiry"
+subtitle: "Module 10 · Reasoning and evidence"
+lang: en
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+---
+
+## 10.1 Forty fewer requests
+
+The advising office has fifteen minutes before its weekly meeting. The director wants to explain a drop in appointment requests. Last week the dashboard showed 200 requests. This week it shows 160.
+
+> **Director.** “Registration is almost over. I think fewer students need help.”
+>
+> **Office assistant.** “We changed the appointment form last weekend. I think some requests are getting lost.”
+
+You recognize the problem from the end of Module 09. A second analyst has already opened the database behind the dashboard, written a separate counting procedure and obtained the same two totals.
+
+You have time to request one more record before the meeting. Write down what you would ask for. Underneath it, write two possible answers you might receive and what you would tell the director in each case.
+
+If the two answers would leave your report unchanged, ask whether a different record would help more.
+
+### A question about the next observation
+
+In Module 09 most of the evidence was waiting for you. You saw a light, a flag or a blank entry and had to decide how much it told you. Here you have some control over what you will see next.
+
+Suppose you ask the afternoon receptionist whether the dashboard looks unusually quiet. She agrees that it does. Would you expect her to say anything different if the office assistant were right about lost requests? What if the director were right about fewer submissions?
+
+Now suppose she says, “I keep a separate list of the receipt numbers issued to students when they submit the form. Would you like to see it?”
+
+Before accepting, ask her one question about how that list is made. What answer would make the list especially useful?
+
+::: core-box
+**What observation would help distinguish the explanations still in play?**
+
+Describe what you would expect to see under each explanation. Look for a check on which those expectations differ. When the result arrives, revise the claims it bears on and keep track of what remains open.
+:::
+
+By the end of this chapter, you should be able to
+
+- turn competing explanations into predictions about an observable record,
+- distinguish a check on an agreed fact from a check that helps resolve a disagreement,
+- identify what a second report adds when two reports share a source,
+- explain why a result strengthens one explanation, weakens it or leaves your comparison largely unchanged, and
+- revise a conclusion when a new record challenges an assumption behind an earlier judgment.
+
+The cases are fictional. Unless told otherwise, take the stated records as accurate descriptions of what was recorded. Whether the records capture the event of interest is often part of the question.
+
+For each practice problem, commit to a short answer before opening the next record. Leave your first answer on the page. You will need it to explain what changed.
+
+## 10.2 What would you expect to find?
+
+The director and the assistant agree about the two dashboard counts. They disagree about what happened before the requests reached the dashboard.
+
+Start by giving each explanation a precise form. The office accepts requests through a single online form. A student can make more than one request. Each completed submission receives a unique receipt number before the office sends the request to the dashboard. Count requests by receipt number, including two requests from the same student if they have different numbers.
+
+For the moment, assume last week's 200 submissions all reached the dashboard. Consider two accounts of the current week.
+
+- **Fewer submissions.** Students completed 160 submissions. All 160 reached the dashboard.
+- **Missing records.** Students completed 200 submissions. Forty failed to reach the dashboard.
+
+These are deliberately simple accounts. We will give up some of those simplifying assumptions as we go.
+
+### Worked example · Make the prediction before opening the file
+
+The receptionist explains that her list comes directly from the receipt service. The service stores a copy of each number as it issues it. The list survives even if the later transfer to the dashboard fails.
+
+Cover the last two columns of the table. For each check, supply the result you would expect under each account. Assume the two systems use the same closing time and that all transfers for the week have finished.
+
+| Check for this week | Fewer submissions | Missing records |
+|:---|:---|:---|
+| Count distinct receipts in the dashboard database | 160 | 160 |
+| Count distinct receipts at the receipt service | 160 | 200 |
+| Find issued receipts absent from the dashboard | 0 | 40 |
+
+The first row gives us a way to check the arithmetic behind the display. We might discover that the dashboard hides records because someone left a filter turned on. Once the two analysts agree on the underlying count, however, neither of our two accounts has much trouble explaining their agreement.
+
+The second row is different. If the list is complete and covers the right dates, the two accounts predict different answers. The third row goes further. It can give staff the numbers of the particular requests they need to find.
+
+A **prediction** in this chapter is what an explanation leads you to expect to observe. The event can already have happened. We are predicting what will be in a file we have yet to open.
+
+### What exactly did the director claim?
+
+The director began with “fewer students need help.” Our first account says “students completed fewer submissions.” Why did we change the wording?
+
+Think about a student who needs to see an adviser, opens the new form, cannot find the right appointment category and gives up. That student needed help. The office never issued a receipt.
+
+Even a perfect count of receipts measures completed requests. A decline could reflect less need, more difficulty using the form or fewer repeated submissions by students who previously asked twice. Some of those possibilities suggest quite different responses from the office.
+
+::: note-box
+It is often useful to settle a narrower question first. “Did fewer requests reach the receipt service?” is a question we can answer with the available records. Keep the original question about student need visible so you remember how much work remains.
+:::
+
+::: practice-box
+### Practice 1 · The return slot
+
+A library's morning report lists 30 books returned overnight. It usually lists about 50. One librarian thinks only 30 books went through the return slot. Another thinks 50 went through and the scanner missed 20.
+
+At closing, staff emptied the return bin. Every book put through the slot lands in that bin. Nothing has entered the bin by any other route, and nobody has removed anything since closing. The morning report comes from the scanner.
+
+Predict the result of a hand count in the bin under each explanation. Predict what a second printout of the scanner report would show under each. Which check would you make first?
+
+<details>
+
+<summary>Hint</summary>
+
+Follow a book that goes through the slot without being scanned. Where is the book now? Where would its title appear?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+A hand count gives 30 under the first explanation and 50 under the second. A new printout of the same scanner file gives 30 under either account. Count the books before anyone empties the bin.
+
+The assurance that the bin was empty at closing matters. Without it, a count of 50 might include twenty books returned earlier.
+
+</details>
+
+<details>
+
+<summary>Additional record</summary>
+
+There are 42 books in the bin. Each of the 30 scanned titles corresponds to a different book in the bin. What would you change in the two original accounts?
+
+</details>
+
+<details>
+
+<summary>Revised answer</summary>
+
+Neither exact account survives. Forty-two books came through, twelve of which are missing from the scan record. Returns were also below the usual figure of about 50. That usual figure is an approximate comparison, so avoid reporting an exact shortfall of eight against a known earlier night.
+
+</details>
+:::
+
+::: practice-box
+### Practice 2 · The order board
+
+A sandwich shop displays orders after the cashier enters them. On Tuesday, the board shows 70 orders. The manager thinks the cashier entered only 70. A cook thinks the cashier entered 90 and the board lost twenty.
+
+You can ask for a file called “Cashier transactions.” Write a question you would ask about the file before relying on it.
+
+<details>
+
+<summary>Record description</summary>
+
+The file contains one row for each order acknowledged by the display board. The cashier's name comes from the staff schedule. Orders that never reach the board cannot appear in this file.
+
+</details>
+
+Predict the file count under each account, assuming the board acknowledges each displayed order once and only acknowledges displayed orders. What other record would you seek?
+
+<details>
+
+<summary>Solution</summary>
+
+Ask what event creates a row. The title suggests a record of cashier activity, but the board must first acknowledge the order. Both accounts therefore predict 70 rows.
+
+A receipt roll that records every completed entry before transmission would be useful. Check that it counts orders once each, since an order split between two payment cards might otherwise appear twice.
+
+</details>
+:::
+
+## 10.3 A check can answer the wrong question
+
+A school theater expects a large audience for its spring production. At 7 p.m., the ticket system shows 240 seats reserved. The director had expected about 300.
+
+The ticket manager offers two explanations. Interest in the production may be lower than expected. Alternatively, an entire block of seats might have been held back by mistake.
+
+Assume the theater has 400 seats. A student goes to the theater website and tries to reserve seats in the front row. None are available. The student returns with good news for the ticket manager.
+
+> “You were right about seats being unavailable. I couldn't get one in the front row.”
+
+Would that result surprise you if customers had chosen those 240 seats themselves and all seats had originally been available? Where would you expect popular seats to be?
+
+### Confirming a prediction
+
+The result **fits** the held-seat account if the front row is in the block held back. It also fits a performance for which the available front seats sold first. A prediction can come true without doing much to help us choose between explanations.
+
+An observation is **discriminating** for two explanations when it is easier to account for under one than under the other. How helpful it is depends on the particular alternatives.
+
+Ask the ticket manager to show the status history for a front-row seat. A record that a customer bought it at noon explains why you could not buy it at seven. A record that management placed it on hold before sales opened gives you quite a different explanation. To evaluate the claim about an entire block, inspect the status histories across that block.
+
+### Change the disagreement
+
+Suppose the director now says, “I can see that the seats are unavailable on my staff account, but I think customers can still buy them.”
+
+The student's check becomes useful. It gives direct evidence about what a customer encountered. We changed the competing explanations without changing the observation.
+
+::: core-box
+Finish the question “Useful for deciding between \_\_\_\_\_\_ and \_\_\_\_\_\_?”
+
+A check that settles one disagreement can leave another untouched.
+:::
+
+### Worked example · Rank three checks
+
+A small publisher prints a weekly puzzle sheet. The mailing list contains 500 addresses. This week the publisher receives 80 returned copies. The production manager suspects the address labels were printed incorrectly. The mailing clerk suspects that the labels were printed correctly from a list containing outdated addresses.
+
+Assume the publisher saved the exact list sent to the printer. All 80 returned copies still have readable labels. Rank the following checks for deciding between these two explanations.
+
+1.  Ask another employee to count the returned copies.
+2.  Compare the printed addresses on all 80 returns with their corresponding entries in the saved file.
+3.  For five of the returned copies, ask the intended recipients whether the addresses in the saved file are current.
+
+Write the ranking before reading on. For the first two checks in your ranking, say what a useful result would look like.
+
+**I would start with the second check.** The two accounts disagree directly about whether the printed text matches the file. It also covers all 80 returns. If every printed address matches its entry, the specific suggestion that the printer changed the address text loses support.
+
+**I would use the third check next.** Finding that all five recipients moved would support the outdated-list account for those cases. Even if all five addresses are current, the other 75 are still unexamined. Which five people were easiest to reach might matter.
+
+**I would put the first check last for this question.** The two accounts agree there are returns. If the concern were whether the company had been billed for the correct number of returns, I might move that check to the front.
+
+Matching text leaves some possibilities open. A properly printed label can be placed on the wrong envelope. A readable address can fail to meet a postal requirement. Distinguishing the first two explanations gives us a place to look next.
+
+::: practice-box
+### Practice 3 · The missing lunches
+
+A kitchen prepared 120 boxed lunches. The event organizer received 100. One explanation is that the driver left twenty in the kitchen. Another is that the driver loaded all 120 but delivered twenty to the wrong event.
+
+Assume exactly one of these accounts is correct, the van was empty beforehand and the only loading took place at the kitchen door. Rank these checks for distinguishing the two accounts.
+
+- **A.** Count the lunches at the intended event again.
+- **B.** Review a continuous recording that clearly shows every box loaded at the kitchen door.
+- **C.** Ask a volunteer at the other event whether they remember seeing any of the kitchen's distinctive boxes. The volunteer arrived halfway through lunch.
+
+<details>
+
+<summary>Hint</summary>
+
+Which check looks at a point where the accounts disagree? If the volunteer saw nothing, how good was the opportunity to see the delivery?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+B ranks first. The accounts predict 100 versus 120 boxes loaded. C could help if the volunteer recognized the boxes, though a late arrival gives the volunteer a poor opportunity to rule out an earlier delivery. A ranks last because both accounts predict 100 boxes at the intended event.
+
+If the recording has a gap during loading, reconsider the ranking. The value of the recording depends on what it could show.
+
+</details>
+:::
+
+::: practice-box
+### Practice 4 · Second opinion
+
+Two analysts agree that electricity use in a workshop doubled last month. Both used the same meter readings. One suspects an error in converting the readings to monthly totals. The other suspects that the meter itself was counting twice as fast as it should.
+
+For each concern, describe a check that addresses it. Could a single independent recalculation settle both?
+
+<details>
+
+<summary>Hint</summary>
+
+Suppose the meter adds two units for every unit used. What numbers would a careful analyst receive?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Rebuild the monthly totals from the raw readings, checking dates, units and the conversion rule. Agreement with a correctly reconstructed total weighs against a calculation error.
+
+Compare the meter with a separate calibrated measurement of the same consumption. If possible, use records made during the disputed month. A test today may miss a temporary fault that has since cleared.
+
+A recalculation can be exact even when the input readings are wrong. The two checks address different points in the production of the report.
+
+</details>
+:::
+
+## 10.4 What did the new evidence change?
+
+An **update** is a revision of a judgment in light of information. Sometimes the best revision is to withdraw a claim. Sometimes it is to strengthen one. Occasionally the important thing to say is that a new report leaves a particular judgment where it was.
+
+Return to the advising office. You have asked for the record created as each receipt number was issued. The receptionist confirms that it is complete, independent of the later transfer and available for both weeks.
+
+Before opening it, write your answer to each question.
+
+1.  What result would make you more inclined to suspect a transfer problem?
+2.  What result would make you less inclined to suspect a transfer problem?
+3.  What could neither result tell you about students who gave up before completing the form?
+
+### Worked contrast · Two possible replies
+
+Treat the following as alternative versions of the same investigation. After reading the first, return to the starting facts before reading the second.
+
+<details>
+
+<summary>Reply A · The intake count stayed level</summary>
+
+The receipt service lists 200 completed requests in each week. Last week all 200 reached the dashboard. This week the dashboard contains 160 of the issued numbers and no others. The reporting period and transfer deadline have both passed.
+
+Write your two-sentence report before opening the analysis below.
+
+</details>
+
+<details>
+
+<summary>Analysis of Reply A</summary>
+
+“Completed submissions stayed at 200. Forty of this week's issued receipts have no matching dashboard entry, so the dashboard decline reflects a gap after submission.”
+
+The matched numbers establish the discrepancy. We can now look for the forty records. We have yet to identify what happened to them. The transfer service could have dropped them, a later process could have deleted them or a rule could have excluded them from the database being counted.
+
+The new form deserves investigation because of its timing. The discrepancy alone does not establish that the form caused it.
+
+</details>
+
+<details>
+
+<summary>Reply B · The intake count fell too</summary>
+
+The receipt service lists 200 completed requests last week and 160 this week. Every issued number in each week has exactly one match on the dashboard. There are no other dashboard entries.
+
+Write the report again. Which part of the director's original interpretation would you accept?
+
+</details>
+
+<details>
+
+<summary>Analysis of Reply B</summary>
+
+“The office received forty fewer completed requests this week. Every completed request reached the dashboard.”
+
+The assistant's proposed loss after submission is ruled out for these requests. The director was right about a decline if the intended claim concerned completed requests. The director's claim about how many students need help goes further.
+
+The form could have discouraged students before a receipt was issued. Repeated requests could have become less common. We need a new comparison to consider those possibilities.
+
+</details>
+
+### Keep the revision local
+
+Under either reply, the two analysts counted the database correctly. A new reason to doubt the completeness of a database need never become a reason to doubt an analyst's arithmetic.
+
+You can keep track of the revision in a small table. Read down one column at a time.
+
+| Claim | After Reply A | After Reply B |
+|:-----------------------|:-----------------------|:-----------------------|
+| The dashboard count fell by forty. | Established | Established |
+| Completed submissions fell by forty. | Contradicted | Established |
+| Some completed requests are absent from this week's dashboard. | Established | Contradicted |
+| Fewer students needed assistance. | Insufficient information | Insufficient information |
+| The new form caused the change. | Insufficient information | Insufficient information |
+
+Notice that some rows use the three judgments from the first part of the course. In other cases, we may be able to say only that an explanation has gained or lost support. A short comparison can make that distinction clear.
+
+Suppose a technician tells you that a check of ten randomly chosen receipts found a missing dashboard entry. One verified omission is enough to defeat the claim that every receipt is present. Finding ten matches instead would give us some reassurance, yet the unchecked receipts could still include omissions.
+
+::: practice-box
+### Practice 5 · One hundred labels
+
+A warehouse manager says that every carton leaving the building yesterday had a tracking label. The warehouse shipped 100 cartons. A clerk draws ten of the 100 shipment numbers at random. For each, a clear photograph shows the entire carton at the exit. All ten have labels.
+
+State what the clerk can establish. Does the check give any reason to revise your view of a coworker's suggestion that half the cartons left without labels?
+
+<details>
+
+<summary>Additional record</summary>
+
+A separate photograph clearly shows one of the other ninety cartons leaving without a label. The shipment number and date are verified. Revise your answer.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The first check establishes that the ten examined cartons had labels. Finding ten labeled cartons in a fair draw would be much easier if nearly all were labeled than if half lacked labels. The result weighs against the coworker's suggestion while leaving it possible.
+
+The extra photograph contradicts the manager's universal claim. The ten original findings still stand. We now know of at least one omission. A single omission gives us little basis for choosing between, say, two missing labels and five. It certainly does not establish fifty.
+
+</details>
+:::
+
+::: practice-box
+### Practice 6 · A report arrives twice
+
+A park office receives a ranger's message that a footbridge was blocked at 8 a.m. A radio announcer reads the message aloud at 10. A walker says, “Now we know it was still blocked two hours later.”
+
+Name a question the radio broadcast helps answer and a question it leaves open. Then decide what you would change if a second ranger inspected the bridge at 10:05 and found it clear.
+
+<details>
+
+<summary>Hint</summary>
+
+Write the time of each observation beside the time of each report. What happened at 10 a.m.?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The broadcast establishes that the message was being shared publicly at 10. It supplies no second inspection. A bridge cleared at 9 and one still blocked at 10 would produce the same broadcast.
+
+The new inspection establishes that the bridge was clear at 10:05. That is compatible with the earlier blockage. It leaves open the precise time the obstruction was removed and whether the bridge was clear at 10 sharp.
+
+</details>
+:::
+
+## 10.5 How much did a second check add?
+
+A student has been trying to find the room housing the scholarship office in an unfamiliar building. Three people tell her that the room is on the third floor. Before she starts up the stairs, she notices that all three are looking at the same directory beside the elevator.
+
+A custodian coming down the stairs says, “I unlocked the scholarship office on the second floor this morning.”
+
+Should the student treat this as a vote of three to one?
+
+### Follow the possible error
+
+The office the student needs may have relocated last week while the directory stayed in place. If that happened, all three people could be careful readers and still send the student to the wrong floor. Once you know what the directory says, hearing it read accurately a third time is easy to explain whether the directory is current or outdated.
+
+The custodian's report has a different possible weakness. The building has two wings, and the custodian may have confused the scholarship office with student accounts. Ask the custodian to point to the office name and room number on the work order. A current work order showing the exact room and wing would strengthen the case for the second floor.
+
+This is the source question from Module 05 with an additional step. After tracing two reports to a shared source, ask whether the second report could have exposed the particular error you are worried about.
+
+- If you might have misread a smudged digit, a second reader can help.
+- If the directory gives last year's room assignment, a second careful reading of that same entry will faithfully reproduce the problem.
+
+### A new observation with little value
+
+A separate source can also give you little help. A fourth person tells you from personal experience that the building has three floors. This information was obtained independently. Both proposed locations are still easy to explain.
+
+::: note-box
+“Did this come from a new observation?” and “Would this observation be easier to obtain under one account?” are separate questions. Ask both before changing your judgment.
+:::
+
+::: practice-box
+### Practice 7 · Four messages about a canceled trip
+
+A coach receives a notice saying tomorrow's trip is canceled. The coach suspects the notice may refer to a different team traveling on the same day.
+
+Rank these follow-ups for resolving that concern. Explain where a tie seems reasonable.
+
+1.  Two parents forward screenshots of the same notice with the team name cropped out.
+2.  The transportation office opens the active cancellation record and reads the team identifier and trip number.
+3.  A student independently confirms that both teams were scheduled to travel tomorrow.
+4.  The driver reads the team identifier from a printed copy of the original notice. The full notice identifies a team but gives no trip number.
+
+<details>
+
+<summary>Hint</summary>
+
+The coach already knows the date. Which check could expose a mistake in the notice itself? Which could expose a mistake in reading it?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+I would put 2 first. The active record lets the coach compare both identifiers against the planned trip. Check 4 comes next. It can resolve what the original notice said, although a mistake in the notice would survive.
+
+Checks 1 and 3 can reasonably tie at the bottom for this question. The screenshots omit the needed detail. The student confirms the schedule, something we would expect whichever team had its trip canceled.
+
+If the question were whether both teams had originally planned to travel, the student's information would move up the list.
+
+</details>
+:::
+
+### The check that never had a chance
+
+A shop believes its delivery truck took a shortcut through a private yard. A neighbor offers a recording from a camera pointed at the gate. You find no truck in the footage.
+
+Before treating the absence as evidence against the shortcut, ask what the recording would show if the truck had gone through. Was that the only entrance? Did the camera cover the right hour? Could the truck come through between photographs?
+
+An absence is a result too. Its value depends on the predictions you could reasonably make about the observation process.
+
+::: practice-box
+### Practice 8 · The missing bell
+
+A stage manager believes the bell signaling the end of rehearsal failed to ring. A musician thinks it rang while the orchestra was playing too loudly to hear it. A phone recording made in the audience contains no audible bell.
+
+How would you interpret that silence? Name a check that would address whether the bell actually sounded.
+
+<details>
+
+<summary>Additional record</summary>
+
+A microphone mounted beside the bell records continuously. It clearly captured the bell during a test just before rehearsal and another just after. During the disputed minute it recorded the orchestra faintly in the distance and no bell.
+
+</details>
+
+What should change? What remains unresolved?
+
+<details>
+
+<summary>Solution</summary>
+
+The audience recording could be quiet with respect to the bell under either account. Loud music could mask the bell for the phone as well as for the musician.
+
+A nearby microphone that picked up the tests and recorded throughout had a better opportunity to hear the bell. Its silence weighs against a normal ring being masked only at audience level. A weak ring or a temporary microphone problem remains possible.
+
+We have stronger evidence about the sound than about the reason for its absence. A missed cue, a failed switch and a jammed mechanism could all leave a quiet recording.
+
+</details>
+:::
+
+## 10.6 What would make you reconsider?
+
+A campus café has started selling fewer sandwiches. The owner believes customers dislike the new bread. She asks staff to collect comments from customers who returned sandwiches. Several complaints mention the bread.
+
+This is worth knowing. It establishes a problem for some customers. Now consider what the owner might have learned if she had also checked the cash register's record of when the sandwiches sold out.
+
+The kitchen recently cut its morning production from 100 sandwiches to 70. The café now sells all 70 before noon most days. Previously it usually sold 85 by closing time.
+
+The owner has a reason to take the complaints seriously and a separate reason to question her explanation for the lower sales. Even if every customer loved the new bread, the café could sell at most 70 sandwiches from that morning's supply.
+
+### Confirmation bias in the choice of a question
+
+One way **confirmation bias** can appear is through the checks we choose. We may devote considerable effort to finding observations that fit our preferred explanation while passing over observations that would expose its weaknesses.
+
+The owner could collect more examples of people who disliked the bread. That would be useful for deciding what to change about a recipe. But the explanation she wants to evaluate concerns a drop in sales. For that question, the production limit is essential.
+
+Try the following exercise when you already have a favorite explanation.
+
+1.  Write down a plausible alternative in words its supporter would accept.
+2.  Name an observation that would make you take that alternative more seriously.
+3.  Say what you would change in your explanation if you found it.
+4.  Check that your proposed source could actually supply that observation.
+
+It is perfectly reasonable to look for a result you expect to find. A mechanic who thinks a chain is broken can open the cover and look for a break. The same inspection can reveal an intact chain. What matters is whether the check gives you a genuine opportunity to learn that you were mistaken.
+
+::: practice-box
+### Practice 9 · The newsletter
+
+A club treasurer thinks fewer people renewed because the renewal fee went up. The secretary thinks some members never received renewal instructions. The treasurer proposes asking five former members known to have complained about the price whether they found the fee too high.
+
+Write a better first question or propose a better record. Explain what finding would make you take each account more seriously.
+
+<details>
+
+<summary>Hint</summary>
+
+Think about the members who never complained. What record would be available even for someone who never saw the fee?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+Compare the full renewal roster with the address and delivery records for the instructions. If many nonrenewing members were omitted from the mailing or had undelivered notices, the secretary's explanation gains support. Verified receipt across nearly all nonrenewing members would weaken that account.
+
+Successful delivery alone gives little direct evidence that the fee caused the change. Ask a broader selection of nonrenewing members what happened, allowing them to give reasons other than price. A person may have received the notice, objected to the price and also moved away.
+
+The five complaints document dissatisfaction. Selecting people for a question because you already know how they are likely to answer it gives you a poor check on how widely their explanation applies.
+
+</details>
+:::
+
+### What if both accounts fail?
+
+A useful check can give an answer neither side predicted. Suppose the receipt register shows 220 requests this week and the dashboard shows 160. The director expected 160 submissions. The assistant expected 200. Do we have to choose whichever estimate came closer?
+
+If both records cover the same submissions, every dashboard number appears in the register and all counts are of distinct numbers, sixty requests are missing from the dashboard. Completed submissions actually increased by twenty. A rise in submissions and a loss of records can happen together.
+
+There is another possibility when the figures disagree. Perhaps the records count different events. Check definitions before using a difference between totals to count missing cases.
+
+::: practice-box
+### Practice 10 · Equal totals
+
+A museum sold 100 timed tickets for Saturday. A gate report lists 100 admissions. The manager concludes that every ticket was used exactly once. An employee thinks a ticket may have been scanned twice while another went unused.
+
+Give a small example showing how the totals could agree with the employee. What check would distinguish the accounts?
+
+<details>
+
+<summary>Additional record</summary>
+
+The gate file contains 100 different valid Saturday ticket numbers, each recorded once. Every gate record represents one admission. Only the 100 issued Saturday tickets were valid.
+
+</details>
+
+What would you now tell the manager? Would you also conclude that 100 different people visited?
+
+<details>
+
+<summary>Solution</summary>
+
+With just three tickets, numbers 1, 2 and 3, the scans could be 1, 1 and 3. The count agrees even though ticket 2 is missing. The same substitution could occur in a file of 100.
+
+Compare identifiers and count appearances of each. The additional record settles the ticket question. All 100 valid numbers appear once each, so every ticket was used exactly once.
+
+The number of different visitors remains open. One person could have left and returned using another valid ticket. To settle the visitor count, we would need a way to distinguish people across admissions.
+
+</details>
+:::
+
+## 10.7 Integrated practice
+
+For each case, write a short note after every stage. Carry a sentence forward unchanged when it still holds. If you replace a sentence, identify the observation that led you to replace it.
+
+::: practice-box
+### Practice 11 · The quiet practice rooms
+
+A music school has ten practice rooms. Last month the reservation system recorded 300 one-hour bookings. This month it recorded 180. The dean concludes that students are practicing less. A technician says students may simply be walking into empty rooms without making reservations.
+
+The school has one hour to investigate before a meeting. Which of the following would you examine first, and what result would you expect under each account?
+
+- A monthly invoice that charges the school for each booking in the reservation database.
+- A separate set of observations made by attendants who recorded the activity in each room at regular intervals.
+- A second download of the two booking totals.
+
+Assume the observation sheets cover the same hours on comparable days in both months. For this comparison, consider practice in these ten rooms only.
+
+<details>
+
+<summary>Record 1 · The attendants' sheets</summary>
+
+At 600 scheduled room checks last month, attendants saw someone practicing 240 times. At 600 comparable checks this month, they saw someone practicing 246 times. Staff used the same definition of active practice. Each check lasted a few seconds.
+
+</details>
+
+Write a sentence about how this affects the two accounts. Can you say that the school gained six hours of practice?
+
+<details>
+
+<summary>Record 2 · A change in the instructions</summary>
+
+At the start of this month the school put a notice on each door. Students could use any unoccupied room without booking it unless a reservation began during their intended practice time. A comparison of this month's observations with the reservation file finds 96 of the 246 active checks occurred during unreserved periods.
+
+</details>
+
+What has the second record established? What information would you still want before attributing the entire booking decline to the new instructions?
+
+<details>
+
+<summary>Solution and sample revision</summary>
+
+The attendants recorded activity independently of booking. Less practice spread across the same monitored hours would ordinarily lead us to expect fewer active checks. A shift toward walking in could leave active checks roughly steady while bookings fell. Both the invoice and the second download could reflect the same decline under either explanation.
+
+“Bookings fell from 300 to 180. The frequency of active practice at the scheduled checks changed little, which gives us reason to question a large decline in room use.”
+
+The six extra observations are snapshots. A long session could appear at several checks. We cannot convert those six observations directly into six hours or six students.
+
+“We now know that practice occurred without a reservation on 96 of this month's active checks. The new instructions explicitly allow that behavior.”
+
+Compare last month's active checks with last month's reservations to find out how common unreserved use was then. Check whether the observation schedule misses important times. Even if unreserved practice increased, changes in class schedules or access to other facilities could also have affected reservations. Attributing the full decline to the notice requires a stronger comparison.
+
+</details>
+:::
+
+::: practice-box
+### Practice 12 · The advising office meets
+
+The office has finished its investigation. The following records describe the actual case. Set aside the hypothetical replies in Section 10.4.
+
+The director wants a short report for the staff meeting. Begin with the original dashboard counts of 200 last week and 160 this week. Open one record at a time. After each one, write the report you would give if the meeting began immediately.
+
+<details>
+
+<summary>Record 1 · The receipt register</summary>
+
+The independent receipt service issued 200 distinct numbers last week and 180 this week. Both counts cover the same weekly intervals as the dashboard. Each completed request receives exactly one number. Each dashboard entry has space for one receipt number. The transfer deadline has passed.
+
+</details>
+
+Which of the two original accounts still works as written? Can the difference of twenty this week tell you exactly which requests are absent?
+
+<details>
+
+<summary>Record 2 · A comparison by number</summary>
+
+Last week, every number matched exactly once. This week, all 160 dashboard entries have different numbers, each corresponding to a request in this week's receipt register. The comparison lists the twenty issued numbers that are absent. The transfer deadline has passed.
+
+</details>
+
+Account for the forty-request decline. Which figures would you give the staff member responsible for finding students whose requests may need attention?
+
+<details>
+
+<summary>Record 3 · A message from the software team</summary>
+
+All twenty missing requests were submitted using the mobile form. The software team suspects that the new mobile form caused the loss. A colleague remarks, “Twenty out of twenty. That is as strong as it gets.”
+
+</details>
+
+What denominator would you ask for? Describe two circumstances in which the same twenty out of twenty would have very different implications.
+
+<details>
+
+<summary>Record 4 · The submission routes</summary>
+
+The office learns that the desktop form was unavailable throughout the week. All 180 completed requests used the mobile form. The register records completed requests only. No record of people who started the form and left before submitting it was kept.
+
+</details>
+
+Write your final report. Include the strongest findings you can defend and one specific check worth making next.
+
+<details>
+
+<summary>Solution and sample report</summary>
+
+**After Record 1.** Neither original account works as written. The number of completed requests fell by twenty. With only 160 dashboard entries, at least twenty of the 180 issued numbers must be absent because each entry can contain at most one number. The totals alone cannot identify them. Repeated or unrelated entries could make the omission count larger.
+
+**After Record 2.** The identifier comparison settles the count. Twenty fewer submissions account for part of the dashboard decline. Twenty completed submissions missing from the dashboard account for the rest. Give the staff member the list of unmatched receipt numbers. Check whether those requests have already been handled through another route before assuming that twenty different students are still waiting.
+
+**After Record 3.** The observation concerns the submission route among missing records. Ask how many of all completed requests used each route. If only twenty of 180 used mobile and those exact twenty disappeared, the pattern would give us a strong reason to investigate something particular to mobile requests. If all 180 used mobile, any group of twenty missing requests would be entirely mobile.
+
+**After Record 4.** All submissions used mobile. The common route gives us no help separating a fault particular to mobile from a fault that would have affected either route. A mobile fault remains possible.
+
+One report for the meeting is
+
+> The dashboard count fell by forty. The office received twenty fewer completed requests, and twenty requests with issued receipts are missing from this week's dashboard. We have identified those twenty numbers. Every submission used the mobile form, so that fact alone cannot locate the fault. We still do not know whether fewer students needed help.
+
+One useful next check is to trace the twenty numbers through the transfer service and compare them with successfully delivered requests from the same periods. A receipt logged as sent but missing at the receiving end points us toward a different part of the process from a receipt never placed in the outgoing queue. Check the completeness of those logs before drawing a conclusion from an absent entry.
+
+</details>
+:::
+
+## 10.8 Summary and mastery checklist
+
+The advising office began with two explanations, each of which could account for a dashboard decline of forty. The investigation found a decrease in submissions and a recording gap. The discovery that every missing request came from the mobile form sounded promising until we learned how every other request was submitted.
+
+Try the following tasks without opening a solution.
+
+- State two competing explanations precisely enough to predict what a particular record would contain.
+- Give an observation that fits both and a different observation that would help distinguish them.
+- Explain how a second analysis could catch one error while leaving another untouched.
+- Describe a result that would make you less confident in your preferred explanation.
+- Identify a claim you can strengthen, a claim you must withdraw and a claim the new record leaves alone.
+- Explain why equal counts may require a comparison of identifiers.
+- Recognize when the evidence calls for a combination of explanations or an account you had not considered.
+
+**Before Blackboard practice**, the advising office has another problem. It is hosting an information session tomorrow. The reserved room may be too small. A larger room is available, but the office must accept it by noon. The registration service can give the director a guaranteed attendance count at 2 p.m.
+
+Would that count settle the attendance question? Would it help the director choose a room by noon? Suppose the count could arrive at 11 a.m. instead. What else would you want to know before paying for it?
+
+<details>
+
+<summary>Check your answer</summary>
+
+The guaranteed count would settle attendance. A count arriving at 2 p.m. comes too late to change the noon booking, though it might still help with other arrangements. An earlier count could matter if the office would choose different rooms at different attendance levels.
+
+Ask about the capacities, the cost of moving, what happens if the original room overflows and how the director wants to compare those consequences. Also ask what the earlier count costs.
+
+</details>
+
+Complete the Module 10 practice in Blackboard. For one question you missed, write down what your chosen check would show under each explanation. If the predictions agree, identify a narrower question the check could still help you answer.
+
+In Module 11 we will give the director actual costs and a rule for choosing between the rooms. The director may be able to make a defensible choice while the attendance question is still open.
+
+## 10.9 Optional reading · Choosing a useful test
+
+::: reference-box
+**For future study.** The required work ends with the mastery checklist and Blackboard practice. The readings and questions below are optional. They are outside the examination scope.
+:::
+
+### Put alternatives on paper
+
+**John R. Platt.** [“Strong Inference.”](https://doi.org/10.1126/science.146.3642.347) *Science*, 1964.
+
+Read the opening discussion with the two original accounts of the advising office in mind. Try designing a check whose possible outcomes would each give you a reason to give up at least one account.
+
+Then revisit the result of 180 receipts. Why did both accounts have to change? What assumption did they share about how many changes could occur at once?
+
+### When is looking for a match a good strategy?
+
+**Joshua Klayman and Young-Won Ha.** [“Confirmation, Disconfirmation, and Information in Hypothesis Testing.”](https://psy.ucsd.edu/~mckenzie/KlaymanHaPsychReview1987.pdf) *Psychological Review*, 1987.
+
+Start with the authors' discussion of a positive test strategy. This is a useful next reading if you wondered why the mechanic looking for a broken chain and the owner looking for complaints about bread received different advice.
+
+For each example, describe the result the investigator expects. How readily could the investigator get that result even if the preferred explanation were wrong? What would a different result tell the investigator?
+
+### More than two explanations
+
+**E. T. Jaynes.** [*Probability Theory: The Logic of Science*](https://assets.cambridge.org/97805215/92710/frontmatter/9780521592710_frontmatter.pdf). Edited by G. Larry Bretthorst, Cambridge University Press, 2003. The link opens the publisher's front matter and contents.
+
+In Module 09 we suggested the beginning of Chapter 4. When you have the probability background for a more mathematical treatment, continue through §§4.3–4.4. Keep a list of the possibilities you are comparing.
+
+“Some requests were lost” and “fewer requests were submitted” can both be true. If you want to describe the possible combinations explicitly, try filling in a table with two questions. Did submissions fall? Were any submitted requests missing? Each question has two answers. Where does the final office report belong? Which possibilities did the original disagreement leave out?
+
+The arithmetic of a formal model begins after someone decides what the alternatives mean. Much of the work you did in this chapter went into getting those alternatives right.

@@ -1,0 +1,796 @@
+---
+title: "Diagnostic evidence"
+subtitle: "Module 09 · Reasoning and evidence"
+lang: en
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+---
+
+## 9.1 The light came on twice
+
+The advising office has two entries in its printer log.
+
+| Time      | Entry         |
+|:----------|:--------------|
+| 9:12 a.m. | Paper warning |
+| 9:14 a.m. | Paper warning |
+
+A technician tells you, “Whenever the printer runs out of paper, that light comes on.” The office manager starts a maintenance report.
+
+> We ran out of paper twice this morning.
+
+Decide what you would enter in the report. Then consider a question that the manager needs answered right away. Someone is standing beside the printer now, looking at the light. **Would you be surprised to open the tray and find paper in it?**
+
+Write down what you would want to know before answering. Keep your answer nearby. We will return to the two entries when the office finds the rest of the log.
+
+### Two technicians, two replies
+
+Assume for now that the technician's rule holds without exception. An empty tray always produces a warning. You learn that a sheet caught in the feeder can also turn on the light while paper remains in the tray.
+
+One technician says, “Then we can't be certain it's empty.” A second says, “Then the light tells us nothing about whether it's empty.”
+
+Do you agree with both?
+
+Imagine you maintain two printers. Both warn every time the tray is empty. On one machine the light almost never comes on while paper remains. On the other, a loose connection keeps the light on continuously, even immediately after a refill.
+
+You walk up to each machine and find the light on. On which machine did you learn something useful by looking?
+
+The first technician has identified a point of logic. Paper could still be present. The second has made a much stronger claim about the value of the observation. To judge that claim we need to compare how readily the light would appear in the two situations.
+
+::: core-box
+**How surprising would this observation be under each explanation?**
+
+An observation can favor one explanation even when several explanations remain possible. To judge how much it tells you, ask what you would have expected to see if each explanation were true.
+:::
+
+By the end of this chapter, you should be able to
+
+- distinguish how often a condition produces a signal from how often the condition is present when the signal appears,
+- reconstruct both groups from counts and identify the denominator each question requires,
+- explain how the starting frequency of a condition affects the interpretation of a warning,
+- distinguish an informative signal from one that occurs equally often under competing explanations, and
+- decide what a missing signal tells you after checking whether there was a real opportunity to detect and record it.
+
+The cases are fictional. Treat the supplied counts as exact records of the cases described. When you use a past record to judge a new case, say why you think the comparison applies. You will need counts and ordinary fractions. You do not need a probability formula.
+
+## 9.2 Which group are we starting with?
+
+A theater has a small desk for collecting tickets bought in advance. A clerk puts a blue mark on an envelope when a customer needs to show a student ID. The clerk also uses a blue mark for several other checks.
+
+At closing time, the manager reviews the day's envelopes.
+
+- Twelve customers needed to show a student ID. All twelve envelopes had a blue mark.
+- Thirty envelopes had a blue mark. The other eighteen marks were for different checks.
+
+A trainee reports, “All the student ID checks had blue marks.” The clerk agrees. The trainee continues, “So if I pick up a marked envelope, I can be sure the customer needs a student ID.”
+
+Where did the trainee change groups?
+
+### Start with a stack of records
+
+Imagine placing all the envelopes on a table. First set aside the ones requiring a student ID. You have twelve envelopes. Count the blue marks in that stack. You get twelve.
+
+Return them to the table. Now set aside the envelopes with a blue mark. You have thirty envelopes. Count the student ID checks in that stack. You get twelve again.
+
+| Question | Stack you keep | Count within that stack | Answer |
+|:-----------------|:-----------------|:-----------------|:-----------------|
+| How often did an ID check have a blue mark? | 12 ID checks | 12 marked | 12 of 12 |
+| How often did a blue mark indicate an ID check? | 30 marked envelopes | 12 ID checks | 12 of 30 |
+
+We counted the same twelve envelopes twice. Each of those envelopes met both descriptions. What changed was the group we compared them with.
+
+A **conditional frequency** describes how often something occurs within a group specified by a condition. In “among the marked envelopes,” the word *among* tells you which records to keep. In “given that an ID check was required,” the words *given that* do the same work.
+
+In Module 03, we asked whether the converse of a rule followed from the rule itself. The records here show what can happen when we turn a numerical claim around. One direction gives 100%. The other gives 40%.
+
+::: core-box
+Before doing any arithmetic, complete the sentence “Out of all the \_\_\_\_\_\_, how many also \_\_\_\_\_\_?”
+
+The first blank names the denominator. The second tells you what to count inside it.
+:::
+
+::: practice-box
+### Practice 1 · A mark on a map
+
+A trail map uses a triangle for locations with drinking water or a sheltered bench. There are 15 water stops. All 15 have triangles. There are 25 triangles in total.
+
+A walker points to a triangle and asks how often a location marked this way has drinking water. Write down the fraction before looking at the choices.
+
+<details>
+
+<summary>Compare your answer</summary>
+
+- **A.** 15 out of 15
+- **B.** 15 out of 25
+- **C.** 10 out of 25
+- **D.** We need the number of unmarked locations.
+
+</details>
+
+<details>
+
+<summary>Hint</summary>
+
+Cover everything on the map except the triangles. How many locations remain in view?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+B. The walker is starting with a marked location. Fifteen of the 25 marked locations have water. The fraction 15 out of 15 answers how often water stops are marked. The remaining ten triangles tell us how often a marked location lacks water.
+
+We would need information about unmarked locations to answer some other questions, such as the share of all locations that have water.
+
+</details>
+:::
+
+::: practice-box
+### Practice 2 · A careful reversal
+
+A warehouse records 40 dented cartons. Inspectors set aside 30 of them. Of the 50 cartons set aside altogether, 30 were dented.
+
+Write one accurate sentence using 75% and another using 60%. Explain why a supervisor could reasonably want both numbers.
+
+<details>
+
+<summary>Hint</summary>
+
+One supervisor is responsible for finding dents. Another has to plan the work of the team that opens the cartons set aside.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+“Inspectors set aside 75% of the dented cartons.” They found 30 of 40. A supervisor concerned about missed dents can also see that ten dented cartons got through.
+
+“Of the cartons set aside, 60% were dented.” Thirty of the 50 set aside had dents. A team opening those cartons should expect some other reason for setting aside the remaining twenty, or it should investigate whether the inspection made errors.
+
+</details>
+:::
+
+## 9.3 Where do the warnings come from?
+
+A factory uses a scanner to flag parts for a second inspection. A sales representative tells you that the scanner catches nine out of every ten defective parts. A supervisor concludes that about nine out of ten parts in the flagged bin will be defective.
+
+Before continuing, name two facts about the production line that could change your judgment of the supervisor's conclusion.
+
+### Worked example · A batch of 1,000 parts
+
+A technician takes a batch of 1,000 parts and runs every part through the scanner once. A separate inspection establishes the actual condition of every part, including those that passed through without a flag. Assume that this second inspection is accurate.
+
+The technician gives you three facts.
+
+1.  Ten parts are defective.
+2.  The scanner flags nine of those ten.
+3.  The scanner also flags 99 acceptable parts.
+
+Use those facts to build two piles. Put everything the scanner flagged in one pile. Put everything else in the other. How many defective parts are in each pile? How many acceptable parts?
+
+Here is one way to keep track.
+
+| Actual condition |    Flag | No flag |     Total |
+|:-----------------|--------:|--------:|----------:|
+| Defective        |       9 |       1 |        10 |
+| Acceptable       |      99 |     891 |       990 |
+| **Total**        | **108** | **892** | **1,000** |
+
+Read the first row from left to right. There were ten defects, and the scanner caught nine. The sales representative's figure fits this batch.
+
+Now read down the first column of counts. Nine defective parts and 99 acceptable parts went into the flagged pile. That is 108 parts. Only nine of them are defective.
+
+> Of every twelve parts in the flagged pile, one is defective on average.
+
+The supervisor's estimate would have been much too high. The two people used the same nine parts in the numerator and very different groups in the denominator.
+
+### Four outcomes worth recognizing
+
+In this example, *positive* means the scanner issued a flag. *Negative* means it did not. Whether a result is correct depends on what the separate inspection found.
+
+| Scanner result | Part is defective | Part is acceptable |
+|:---------------|:------------------|:-------------------|
+| Flag           | True positive, 9  | False positive, 99 |
+| No flag        | False negative, 1 | True negative, 891 |
+
+A **false positive** is a signal when the condition is absent. A **false negative** is a missing signal when the condition is present. An inspector can care about both errors for different reasons. A false positive adds work to the review pile. A false negative lets a defective part pass.
+
+The terms can be useful, but a label by itself rarely tells you what you need to know. Suppose a manager says, “We have a 10% false positive rate.” A colleague points to the flagged bin and says, “I make it almost 92%.”
+
+Look again at the 99 acceptable parts that were flagged.
+
+- Out of the **990 acceptable parts**, 99 received a flag. That is 10%. This is the usual meaning of *false positive rate*.
+- Out of the **108 flagged parts**, 99 were acceptable. That is about 92%. This is the share of flags that were false alarms.
+
+The manager is asking how the scanner treats acceptable parts. The colleague is asking what the review team will find in its bin.
+
+::: note-box
+A technician who inspects only the flagged bin can tell you how many of its contents are defective. To learn how many defects the scanner missed, someone has to look outside that bin. This is the sampling question from Module 07 in a new setting.
+:::
+
+### Is the flag useful?
+
+Imagine reaching into the original batch without seeing the scanner result. Ten of 1,000 parts are defective, or one in a hundred. Now imagine being told that the part you are holding came from the flagged pile. The frequency there is one in twelve.
+
+The flag gives you a reason to take a defect more seriously. Even so, if you had to guess the condition of one part chosen at random from the flagged pile, *acceptable* would still be the better guess if your sole aim were to guess correctly as often as possible.
+
+Keep those two conclusions together. **The evidence moved us toward a defect. It did not make a defect the most common condition in the flagged pile.**
+
+::: practice-box
+### Practice 3 · A sorter at the post office
+
+A sorter diverts envelopes that may have incomplete addresses. A clerk independently checks every envelope in a bundle.
+
+| Address    | Diverted | Sent through |   Total |
+|:-----------|---------:|-------------:|--------:|
+| Incomplete |       16 |            4 |      20 |
+| Complete   |       24 |          156 |     180 |
+| **Total**  |   **40** |      **160** | **200** |
+
+Write the fraction that answers each question. Keep the original counts visible.
+
+1.  How often did the sorter divert an envelope with an incomplete address?
+2.  Among the diverted envelopes, how often was the address incomplete?
+3.  Among the complete addresses, how often did the sorter divert the envelope?
+4.  A clerk selects an envelope from the ones sent through. What share of that pile has an incomplete address?
+
+<details>
+
+<summary>Hint</summary>
+
+Write down the four totals first. For the final question, imagine removing the diverted pile from the room.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+1.  Of 20 incomplete addresses, 16 were diverted.
+2.  Of 40 diverted envelopes, 16 had incomplete addresses.
+3.  Of 180 complete addresses, 24 were diverted.
+4.  Of 160 envelopes sent through, four had incomplete addresses.
+
+The same four missed cases would give four out of twenty if the question were “What share of incomplete addresses did the sorter miss?” The clerk asked about the contents of the outgoing pile.
+
+</details>
+:::
+
+::: practice-box
+### Practice 4 · An impressive announcement
+
+A scanning service announces that it found 18 of the 20 torn pages in a collection of 500 pages. You want to know whether most of the pages it flagged were torn. Assume every page was checked independently for tears.
+
+Give two possible reports that agree with the announcement and give opposite answers to your question. What single additional count would settle it?
+
+<details>
+
+<summary>Hint</summary>
+
+Keep the eighteen flagged torn pages. Try placing two intact pages alongside them, then try forty.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+With two intact pages flagged, 18 of 20 flagged pages are torn. With forty intact pages flagged, 18 of 58 are torn. Both reports leave two torn pages unflagged and fit the collection size.
+
+Ask for the total number of flagged pages, or equivalently the number of intact pages flagged. A total of 36 would put the eighteen torn pages at exactly half. We need fewer than 36 flags for a strict majority to be torn.
+
+</details>
+:::
+
+## 9.4 The same scanner on a different line
+
+The factory moves the scanner to a second production line. This line makes experimental parts. A much larger share of them fail the independent inspection.
+
+The technician tells you that the scanner behaves the same way within each type of part on both lines. It flags nine out of ten defective parts and one out of ten acceptable parts.
+
+Does that mean the two review teams should expect the same mix in their flagged bins? Predict which team will find the larger *share* of defects before reading the figures.
+
+### Worked comparison · Two batches
+
+The **base rate** is the frequency of the condition in the relevant group before we narrow our attention to cases with the signal. On the first line, ten of 1,000 parts were defective. On the second line, 200 of 1,000 are defective.
+
+We will use **natural frequencies**, counts of cases that belong to the same original group. Start each line with 1,000 parts and follow the parts all the way into the bin.
+
+| What to count             |   First line |    Second line |
+|:--------------------------|-------------:|---------------:|
+| Defective parts           |           10 |            200 |
+| Acceptable parts          |          990 |            800 |
+| Defective parts flagged   |            9 |            180 |
+| Acceptable parts flagged  |           99 |             80 |
+| **All flags**             |      **108** |        **260** |
+| **Defective among flags** | **9 of 108** | **180 of 260** |
+
+On the first line, the relatively uncommon error of flagging an acceptable part has 990 opportunities to occur. On the second line, it has 800. Meanwhile, the scanner has twenty times as many defective parts to find on the second line.
+
+A defect accounts for about 8% of the flags on the first line and about 69% on the second. The scanner can perform identically on defective parts and identically on acceptable parts while the answer to “What is in the flagged bin?” changes dramatically.
+
+### Which group should supply the starting frequency?
+
+A technician carries a flagged part into your office. You know which line produced it. A supervisor proposes combining the two bins to get a larger sample.
+
+If you want to describe the entire day's review workload, combining them makes sense. There are 368 flagged parts and 189 of them are defective. If you know the part came from the first line, the second line's defects change the pooled percentage without telling you anything new about which first-line parts failed.
+
+Now suppose someone says only, “I chose this part at random from the combined bin.” The pooled counts are exactly what you need.
+
+::: core-box
+The relevant starting group depends on what you already know about the case. Keep the group fixed as you count the different ways the observation could arise.
+:::
+
+::: practice-box
+### Practice 5 · The battery tester
+
+A tester flags four out of five depleted batteries and one out of ten charged batteries. Two shops test 100 batteries each. The counts below describe the batteries before testing. Assume the stated testing rates hold exactly in each shop.
+
+| Shop | Depleted | Charged |
+|:-----|---------:|--------:|
+| East |       10 |      90 |
+| West |       50 |      50 |
+
+For each shop, count flags from depleted batteries, flags from charged batteries and the total number of flags. Which shop finds that most of its flagged batteries are depleted? Did its tester do a better job of finding depleted batteries?
+
+<details>
+
+<summary>Hint</summary>
+
+At East, there are two groups of five depleted batteries and nine groups of ten charged batteries. Count flags from each side before adding.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+East gets eight flags from depleted batteries and nine from charged ones. Eight of seventeen flags correspond to depleted batteries, slightly less than half.
+
+West gets forty flags from depleted batteries and five from charged ones. Forty of 45 flagged batteries are depleted. Only West has a majority.
+
+Both testers catch four of every five depleted batteries. West started with many more depleted batteries and fewer opportunities for a false alarm.
+
+</details>
+:::
+
+::: practice-box
+### Practice 6 · What does “better” mean?
+
+A supervisor sees the two factory reports. Nine of 108 flagged parts were defective on the first line. On the second, 180 of 260 were defective. The supervisor says, “We should use the second line's scanner settings on the first line.”
+
+Identify the assumption behind that recommendation. What comparison would you ask for if the factory actually had two settings available?
+
+<details>
+
+<summary>Hint</summary>
+
+The two lines already used the same scanner with the same detection and false positive rates. Think about what changed between the batches.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The recommendation assumes a difference in scanner performance accounts for the more productive review bin. The records show how a change in the incoming mix alone can produce that result.
+
+Try both settings on the same independently classified parts, assuming testing leaves each part unchanged. Compare how many defects each setting catches and how many acceptable parts it flags. Keep both counts because improving one can come at a cost to the other.
+
+</details>
+:::
+
+## 9.5 What would we expect under each explanation?
+
+We can now return to the question about surprise. Imagine that someone covers the labels on the two bins and gives you the inspection record for one part. It says “Flag.”
+
+Consider two explanations.
+
+- The part is defective and the scanner detected the defect.
+- The part is acceptable and the scanner produced a false alarm.
+
+Under which actual condition would a flag be easier to obtain? On both factory lines, nine out of ten defective parts get a flag. Only one out of ten acceptable parts does. That comparison gives the direction of the evidence. The incoming mix helps us judge where we end up.
+
+A signal is **diagnostic** for a question when observing it helps distinguish the possibilities we are considering. We can often learn something about the direction of the evidence with very little arithmetic.
+
+### A flag that looks impressive
+
+A second device prints a small dot on some parts. It puts a dot on 90% of defective parts. The technician is enthusiastic. Then you learn that it puts a dot on 90% of acceptable parts too.
+
+Apply those rates to the first batch of 1,000.
+
+| Actual condition |     Dot |  No dot |     Total |
+|:-----------------|--------:|--------:|----------:|
+| Defective        |       9 |       1 |        10 |
+| Acceptable       |     891 |      99 |       990 |
+| **Total**        | **900** | **100** | **1,000** |
+
+Nine of the 900 dotted parts are defective. That is one in a hundred. One of the 100 undotted parts is defective. Again, one in a hundred. You started with one defective part per hundred before looking at the dot.
+
+The dot is common when a part is defective. That fact alone sounds promising. But you would have expected the dot just as readily if the part were acceptable. In this batch, knowing whether a part has a dot gives you no help in judging whether it is defective.
+
+### A signal can point the other way
+
+Suppose a machine stamps a circle when it completes a polishing cycle. It stamps a circle on eight out of ten acceptable parts but only two out of ten defective ones. A partly finished part often fails to reach the stamping station.
+
+If you see a circle, which explanation gains support? The circle is easier to obtain on an acceptable part. It counts against a defect even though some defective parts carry it too.
+
+Now suppose you need the fraction of stamped parts that are defective. We are missing something. How many parts of each kind reached this process in the first place?
+
+::: practice-box
+### Practice 7 · Three clues
+
+A sorting room receives packages from just two depots, North and South. The clerk records how often three features appear in shipments from each depot.
+
+| Feature          | Among North packages | Among South packages |
+|:-----------------|---------------------:|---------------------:|
+| Green tape       |              8 in 10 |              8 in 10 |
+| Handwritten code |              3 in 10 |              1 in 10 |
+| Round seal       |              4 in 10 |              9 in 10 |
+
+Consider each feature separately. Which favors North, which favors South and which leaves the comparison unchanged? If you see a handwritten code, can you conclude that most packages with that feature come from North?
+
+<details>
+
+<summary>Hint</summary>
+
+Try a day with ten North packages and 100 South packages. Then reverse the shipment sizes. Keep the feature rates fixed.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The handwritten code favors North. The round seal favors South. Green tape occurs equally often under either origin.
+
+With ten North packages and 100 South packages, there are three handwritten codes from North and ten from South. With 100 North packages and ten South packages, there are thirty from North and one from South. The code favors North in both comparisons, but the majority of coded packages changes origin. Ask how many packages arrived from each depot.
+
+</details>
+:::
+
+::: practice-box
+### Practice 8 · A frequent clue and a rare one
+
+A recording studio has two microphones, A and B. A technician wants to identify which microphone made an unlabeled recording. A low hum occurs in 95 of every 100 recordings made with A and 95 of every 100 made with B. A click at the start occurs in only five of every 100 recordings made with A and never in recordings made with B.
+
+Assume these are exact rules for the collection and every recording used exactly one of these microphones. Which observation would settle the source if you heard it? What could you conclude if there were no click?
+
+<details>
+
+<summary>Hint</summary>
+
+Check whether either microphone is ruled out by a click. Then test the converse.
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+A click settles the question in favor of A under the stated rules. It is unusual even with A, but B cannot produce it. The common hum is equally frequent with either source.
+
+No click is compatible with both. It occurs in 95 of 100 recordings from A and all recordings from B, so silence at the start favors B slightly. We would need the amounts recorded with each microphone to say which one accounts for most recordings without a click.
+
+The word *never* matters. If the technician had simply heard no clicks in a small sample from B, we would have a weaker reason to rule B out.
+
+</details>
+:::
+
+## 9.6 What can silence tell us?
+
+A supervisor picks up a part in the outgoing bin. There is no flag on its record. Consider three reports about how that happened.
+
+1.  The scanner ran normally and returned “No flag.”
+2.  The scanner was switched off for maintenance. All parts went straight through.
+3.  The scanner ran, but the connection that transfers results into the record failed.
+
+The visible record may look the same in all three cases. Write a sentence about the part under each report before reading on.
+
+### Worked example · The scanner ran normally
+
+Return to the original 1,000 parts. There was one defective part among the 892 that passed without a flag. Before seeing the result, we had ten defects among 1,000. A recorded negative result under normal operation gives us a reason to reduce our concern.
+
+We can also get the direction without looking at the bin totals. A defective part escapes a flag only one time in ten. An acceptable part escapes nine times in ten. An unflagged result is much easier to obtain with an acceptable part.
+
+We have not ruled out a defect. In this batch we can even point to the one part that would defeat a guarantee.
+
+### The scanner was off
+
+Suppose the maintenance shutdown was scheduled in advance and unrelated to part quality. The line continued producing the usual mix of parts. During shutdown every part has a blank record, whether defective or acceptable.
+
+How surprising is a blank if the part is defective? How surprising if it is acceptable? In either case the blank is exactly what we expect. The inspection record gives us no reason to move away from the incoming defect frequency.
+
+The one-in-892 figure belongs to parts that passed a working scanner. Applying it during a shutdown would give a machine credit for a check it never made.
+
+### The result failed to reach the file
+
+A communication failure is different again. This time there may be a genuine result in the scanner's local memory. A blank central record by itself cannot tell us whether that result was a flag or a pass.
+
+Ask what caused the missing entry. If a scheduled network outage blocked every result, the blank reveals little about the part. If entries fail only when a warning includes a large photograph, a missing entry might actually make a defect more plausible. We need to understand the recording process before treating a blank as reassuring.
+
+::: reference-box
+**Before using an absence as evidence**
+
+| Check | Question to ask |
+|:-----------------------------------|:-----------------------------------|
+| Opportunity | Was the right place or case examined at the relevant time? |
+| Detection | If the condition had been present, how readily would the check have found it? |
+| Recording | Would a finding have reached the record I am reading? |
+| Alternative | How often would the same silence occur if the condition were absent? |
+
+A quiet record is informative to the extent that the competing explanations give us different reasons to expect that quiet.
+:::
+
+### When an empty record settles the question
+
+A workshop has one entrance. For a particular hour we know that every opening of that door created an entry in a permanent register and that the register we have is complete. There are no entries for that hour.
+
+Under those assumptions, the door did not open during that hour. This is the reasoning from Module 03. An opening would have produced an entry. There was no entry.
+
+Can we also conclude that the workshop was empty? Someone could have been inside before the hour began. A guaranteed check for one event can still leave a different question unresolved.
+
+::: practice-box
+### Practice 9 · The incident log
+
+A conveyor's log is empty from noon to 4 p.m. A supervisor concludes that the conveyor never stopped during that interval. Judge the conclusion separately under each account. Assume the conveyor was running at noon.
+
+- **A.** Every stop automatically creates an entry. Monitoring and storage were verified for the entire interval. The file is complete.
+- **B.** The same guarantees apply until 2 p.m. Monitoring was disconnected for the remaining two hours.
+- **C.** Operators make a note only if they notice a stop. They work in another building for most of the afternoon.
+
+<details>
+
+<summary>Hint</summary>
+
+Try placing a one-minute stop at 1 p.m. and then at 3 p.m. Under each account, would the file have to look different?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+A establishes the conclusion under the stated guarantees. A stop anywhere in the interval would have left an entry.
+
+B rules out a stop during the monitored portion. A 3 p.m. stop and an uninterrupted afternoon both fit the file. The full claim remains unresolved.
+
+C leaves open even a stop during the first two hours. An operator may miss it. We would want to know when someone was watching and how easily a stop of the relevant duration could be noticed. A separate record of belt motion could address the gap.
+
+</details>
+:::
+
+::: practice-box
+### Practice 10 · A search of the lost property room
+
+A student left a distinctive red instrument case somewhere on campus. A clerk says, “I didn't see it in lost property.”
+
+First suppose the clerk glanced through the doorway at several crowded shelves. Then suppose the clerk opened every storage locker and checked every shelf, with good lighting and an accurate photograph. The clerk still saw no matching case.
+
+How should the second search change your judgment? What wider claim remains unsupported? Give one fact that would make even the careful search unhelpful for judging whether the case was there **yesterday**.
+
+<details>
+
+<summary>Hint</summary>
+
+If the case were in the room right now, how easy would it be to miss under each search? What could have changed overnight?
+
+</details>
+
+<details>
+
+<summary>Solution</summary>
+
+The careful search gives a stronger reason to doubt that the case is currently in the room. The clerk had a much better opportunity to see it if present. The account still allows a mistake.
+
+It does not establish that the case is nowhere on campus. If staff transferred yesterday's items to a central office this morning, the room could be empty of red cases today even if this case was there yesterday. Check the transfer register.
+
+</details>
+:::
+
+## 9.7 Integrated practice
+
+Write your initial judgment before opening each additional record. When you revise, identify a sentence you can keep and a sentence you need to change.
+
+::: practice-box
+### Practice 11 · A quiet weekend
+
+A greenhouse manager checks a dashboard on Monday morning. No low-water warnings appear for the weekend. The report says, “Every time a tank ran low in last month's checks, the monitor sent a warning. All tanks must have stayed above the limit this weekend.”
+
+What would you want to verify before signing that report?
+
+<details>
+
+<summary>Additional record 1 · Last month's checks</summary>
+
+Staff measured the water level by hand at 200 scheduled checks and recorded the warning status at each check.
+
+| Water level       | Warning | No warning |   Total |
+|:------------------|--------:|-----------:|--------:|
+| Below limit       |       8 |          0 |       8 |
+| At or above limit |      12 |        180 |     192 |
+| **Total**         |  **20** |    **180** | **200** |
+
+</details>
+
+Write two sentences explaining the figures eight out of eight and eight out of twenty. Does the table give you a rule that the monitor can never miss a low reading?
+
+<details>
+
+<summary>Additional record 2 · Weekend operations</summary>
+
+The dashboard receives a report at the top of each hour. It displays only warnings. A separate connection record confirms delivery of every hourly reading on Saturday. The entire connection was down on Sunday. The monitor samples the water level only at the scheduled times.
+
+</details>
+
+Write a short Monday report. Address Saturday, Sunday and the possibility of a brief drop between checks. Name one record worth looking for next.
+
+<details>
+
+<summary>Hint</summary>
+
+Separate the times when the monitor looked from the times when the dashboard could receive an answer. Look at how many chances the monitor had to miss a low reading last month.
+
+</details>
+
+<details>
+
+<summary>Solution and sample report</summary>
+
+The monitor warned on all eight known low readings. Of the twenty warnings, eight coincided with low readings. The twelve other warnings do not contradict the first sentence. They occurred at acceptable levels.
+
+Eight successes in eight opportunities are encouraging. A monitor that occasionally misses a low reading could still have caught all eight. The historical result is a record of performance in those checks.
+
+“Saturday's delivered reports contained no low-water warnings. Past checks give us some reason to think levels were adequate at the scheduled readings, assuming comparable performance. Sunday's dashboard was disconnected. Neither day's dashboard rules out a short drop between hourly readings.”
+
+Look for Sunday readings stored locally. For a ten-minute drop entirely between hourly readings, even a complete copy of those readings would leave a gap. A separate continuously recording gauge could help with that question.
+
+</details>
+:::
+
+::: practice-box
+### Practice 12 · Back at the advising office
+
+The office manager still wants to enter two paper shortages in the maintenance report. Here is the original record.
+
+| Time      | Entry         |
+|:----------|:--------------|
+| 9:12 a.m. | Paper warning |
+| 9:14 a.m. | Paper warning |
+
+For this exercise, consider a shortage to be one continuous period with no paper in the tray. The technician confirms that a functioning printer always warns when the tray is empty. A jam can also trigger the warning with paper still in the tray.
+
+Write the shortest defensible description of the two entries. Give one way to get both entries without any shortage.
+
+<details>
+
+<summary>Additional record 1 · Scheduled checks</summary>
+
+Over the preceding term, staff checked the tray and the light at 200 scheduled times. They opened the tray regardless of whether the light was on. Each row of the underlying file describes one check.
+
+| Tray at check | Light on | Light off |   Total |
+|:--------------|---------:|----------:|--------:|
+| Empty         |       10 |         0 |      10 |
+| Paper present |       20 |       170 |     190 |
+| **Total**     |   **30** |   **170** | **200** |
+
+</details>
+
+The manager says, “It always warned when empty, so an empty tray is our best guess whenever the light is on.”
+
+Use the counts to explain what the manager gets right and what the manager overlooks. How does the frequency of empty trays among light-on checks compare with the frequency among all checks?
+
+<details>
+
+<summary>Additional record 2 · How entries are made</summary>
+
+The logger records the start of a warning and repeats the message every two minutes while the same warning remains active. A reset ends the warning and is always recorded. The complete log shows no reset between 9:12 and 9:14. The technician confirms these are the first and second entries for one continuous warning.
+
+</details>
+
+Can the office count two warning episodes? Can it count one verified shortage? Would the scheduled checks tell you the exact fraction of distinct warning episodes involving an empty tray?
+
+<details>
+
+<summary>Additional record 3 · The clerk's note</summary>
+
+“At 9:13 I opened the tray. There was a stack of paper inside. I saw a sheet caught in the feeder. At 9:15 I removed the sheet and the light went out.”
+
+Assume the clerk's observations are accurate. Nobody added or removed paper from the tray between 9:12 and 9:14, and the printer could not draw a sheet during that interval.
+
+</details>
+
+Write the maintenance entry now. State what you can establish about the tray during those two minutes and how strongly you would describe the jam as the explanation.
+
+<details>
+
+<summary>Solution and sample entry</summary>
+
+Initially we know only that the log contains two warning entries. A jam that persists for two minutes could produce both. A persistent shortage could also produce both.
+
+All ten empty-tray checks had the light on. Of the thirty light-on checks, only ten had an empty tray. An empty tray went from one in twenty checks overall to one in three checks with the light on. The light makes a shortage more plausible, yet paper was present in twice as many light-on checks as it was absent.
+
+The logging rule and the complete log establish one warning episode. At that point the number of verified shortages is still zero. That is a statement about what we have verified. An empty tray remains possible until the clerk's note arrives.
+
+A long warning can overlap several scheduled checks. A short one can fall between them. The table counts checks, so it cannot supply the exact fraction of distinct warning episodes involving a shortage. To answer that question, identify each episode once and verify the tray condition during it.
+
+A suitable entry after reading the note is “One continuous paper warning produced entries at 9:12 and 9:14. Paper was present throughout that interval. The clerk found a jammed sheet and the light went out when the sheet was removed at 9:15. The jam is the best-supported explanation.”
+
+The observation at 9:13 and the unchanged contents settle the tray question for those two minutes. Finding the jam and clearing it just as the light went out give us a good reason to attribute the warning to the jam. The record alone cannot exclude every other fault that might have cleared at the same time.
+
+</details>
+:::
+
+## 9.8 Summary and mastery checklist
+
+At the beginning of the chapter you had two lines in a log. The scheduled checks told you how seriously to take a warning. The logging instructions told you how many episodes the two lines represented. The clerk's note told you what was inside the tray. Each piece of evidence did a different job.
+
+Try the following tasks without opening a solution.
+
+- Turn a sentence containing *given* or *among* into a count out of a clearly named group.
+- Use one table to find the share of defects flagged and the share of flags that correspond to defects.
+- Distinguish the share of acceptable parts flagged from the share of flags that are false alarms.
+- Explain how a signal can favor a condition while the condition remains less common than its alternative.
+- Construct two batches with the same detection rates and different contents in the flagged bin.
+- Judge a missing signal by checking the opportunity to detect, the ability to detect and the route into the record.
+- Identify which new record warrants changing an earlier conclusion.
+
+**Before Blackboard practice**, consider one more report from the advising office. Its dashboard shows 40 fewer requests for appointments this week. The director thinks demand has fallen. A staff member suspects that some requests failed to reach the dashboard.
+
+Another analyst opens the same database, makes a new chart and confirms the decline. What uncertainty does that check address? What record would you seek if you wanted to tell the two explanations apart?
+
+<details>
+
+<summary>Check your answer</summary>
+
+The analyst gives us a check on the original calculation or display. A missing request could still be absent from both charts.
+
+Look for a separate record created when a student first submits a request, before it reaches the dashboard. Compare the same dates and use the same rules for repeat requests. If the separate record shows the usual volume while the dashboard count falls, we have a reason to investigate what happened between the two records.
+
+</details>
+
+Complete the Module 09 practice in Blackboard. For one missed question, name the records you included in your denominator. If the question concerned silence, describe what would have had to happen for the missing entry to appear.
+
+In Module 10 we will return to the two appointment counts. We will have to decide which check to make first and which parts of an explanation to revise when the result comes in.
+
+## 9.9 Optional reading · From counts to Bayesian reasoning
+
+::: reference-box
+**For future study.** The required work ends with the mastery checklist and Blackboard practice. The readings below are optional. You will not be assessed on the readings, probability notation or formal calculations.
+:::
+
+### Start with the way a problem is written
+
+**Gerd Gigerenzer and Ulrich Hoffrage.** [“How to Improve Bayesian Reasoning Without Instruction: Frequency Formats.”](https://eric.ed.gov/?id=EJ517158) *Psychological Review*, 1995. The [research paper](https://pure.mpg.de/pubman/item/item_2543495_5/component/file_2562163/GG_How_1995.pdf) is also available through the Max Planck Society.
+
+Try a small experiment before reading the opening examples. Write the factory problem on two cards.
+
+- On one card, write “One percent of parts are defective. The scanner flags 90% of defective parts and 10% of acceptable parts.”
+- On the other, write “Of 1,000 parts, ten are defective. The scanner flags nine defective parts and 99 acceptable parts.”
+
+Ask the same question on both cards. If you reach into the flagged bin, what fraction of the parts are defective? Notice which numbers you have to construct for yourself on the first card. This is a useful way into the authors' question about how the presentation of information affects reasoning.
+
+### Build a small model
+
+**Richard McElreath.** [*Statistical Rethinking: A Bayesian Course with Examples in R and Stan*](https://www.routledge.com/statistical-rethinking-a-bayesian-course-with-examples-in-r-and-stan/mcelreath/p/book/9780367139919). Second edition, CRC Press, 2020.
+
+Return to Chapter 2, “Small Worlds and Large Worlds,” and then explore Chapter 3, “Sampling the Imaginary.” As you become comfortable with basic probability and programming, try constructing an imaginary production line. Start with parts of known quality, give the scanner a rule for issuing flags and keep the results of each run.
+
+In the chapter we stipulated exact counts. In a simulation, a scanner that tends to catch nine defects in ten might catch eight in one small batch and all ten in another. Ask which features of your results come from the starting mix, which come from scanner performance and which vary across runs.
+
+One worthwhile change is to make the printer repeat every warning twice. How should you store the results if you want to count distinct problems? The way you represent an observation in the model matters as much as it did in the maintenance report.
+
+### Return to the logic of competing explanations
+
+**E. T. Jaynes.** [*Probability Theory: The Logic of Science*](https://assets.cambridge.org/97805215/92710/frontmatter/9780521592710_frontmatter.pdf). Edited by G. Larry Bretthorst, Cambridge University Press, 2003. The link opens the publisher's front matter and contents.
+
+After introductory probability, look at the beginning of Chapter 4, especially §§4.1–4.2. Keep the scanner and the two production lines in mind while reading about starting probabilities and the comparison of two hypotheses using an observation with two possible outcomes.
+
+There is a question worth carrying from Module 03 all the way to that reading. If a conclusion does not follow with certainty, what does the evidence still entitle us to say?
+
+The first factory bin gives us a concrete answer. A defect remains possible either way. Among unexamined parts on that line it occurs once in a hundred. Among flagged parts it occurs once in twelve. Calling the flag “proof” goes too far. Calling it “useless” loses information we have worked to obtain.
